@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free F&B Leakage Self-Check — TrueCount Bali</title>
+<style>
+  :root{--brand:#0891B2;--deep:#0E7490;--ink:#0F172A;--ink2:#475569;--muted:#64748B;--paper:#FCFCFB;--card:#fff;--line:#E2E8F0;--amber:#D97706;--good:#15803D;--warn:#B45309;--crit:#B91C1C}
+  *{box-sizing:border-box;margin:0}
+  body{font:16px/1.6 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+  .draft{background:#FEF3C7;color:#92400E;text-align:center;font-size:12.5px;padding:6px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(135deg,#0E7490,#123E4A);color:#fff;padding:34px 0;margin-bottom:0}
+  header .wrap{padding-top:0;padding-bottom:0}
+  .logo{font-weight:800;font-size:18px}.logo span{color:#67E8F9}
+  .logo small{display:block;font-size:10.5px;font-weight:600;color:#A5D8E2;letter-spacing:.08em;text-transform:uppercase}
+  h1{font-size:clamp(24px,4vw,34px);line-height:1.15;letter-spacing:-.02em;margin:16px 0 8px}
+  header p{color:#CFFAFE;max-width:60ch;font-size:16px}
+  main{padding:26px 0 70px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:16px 0;box-shadow:0 6px 24px rgba(15,23,42,.05)}
+  h2{font-size:18px;margin-bottom:4px}
+  .hint{color:var(--muted);font-size:13.5px;margin-bottom:14px}
+  label{display:block;font-weight:600;font-size:14px;margin:14px 0 5px}
+  input[type=number]{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:9px;font-size:16px;font-variant-numeric:tabular-nums}
+  input[type=range]{width:100%}
+  .rangeval{font-weight:700;color:var(--deep);font-variant-numeric:tabular-nums}
+  .checks{display:grid;gap:8px;margin-top:6px}
+  .chk{display:flex;align-items:flex-start;gap:11px;border:1px solid var(--line);border-radius:10px;padding:11px 13px;cursor:pointer;transition:border-color .12s,background .12s}
+  .chk:hover{border-color:var(--brand)}
+  .chk.on{border-color:var(--brand);background:#ECFEFF}
+  .chk input{margin-top:3px;width:18px;height:18px;flex:none}
+  .chk .t{font-size:14px}.chk .t b{display:block}.chk .t span{color:var(--muted);font-size:12.5px}
+  .btn{display:inline-block;background:var(--brand);color:#fff;border:none;font-weight:700;font-size:16px;padding:14px 26px;border-radius:10px;cursor:pointer;margin-top:18px}
+  .btn.ghost{background:transparent;color:var(--deep);border:1.5px solid var(--deep)}
+  #result{display:none}
+  .headline{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:center}
+  @media(max-width:640px){.headline{grid-template-columns:1fr}}
+  .bignum{font-size:clamp(30px,6vw,46px);font-weight:800;font-variant-numeric:tabular-nums;line-height:1.05}
+  .bignum small{display:block;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.03em;text-transform:uppercase;margin-bottom:4px}
+  .sub{color:var(--ink2);font-size:14px;margin-top:6px}
+  .meter{margin-top:6px}
+  .meter .bar{height:16px;border-radius:8px;background:linear-gradient(90deg,#15803D,#D97706,#B91C1C);position:relative}
+  .meter .pin{position:absolute;top:-6px;width:4px;height:28px;background:#0F172A;border-radius:2px;transform:translateX(-2px)}
+  .meter .lbl{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:5px}
+  .scoretag{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+  .equiv{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:14px}
+  .equiv div{background:#F8FAFC;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--ink2)}
+  .equiv b{display:block;font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .gaps{margin-top:8px}
+  .gap{display:flex;gap:11px;align-items:flex-start;padding:10px 0;border-top:1px solid #F1F5F9}
+  .gap .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--crit);color:#fff;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+  .gap.ok .n{background:var(--good)}
+  .gap .t b{display:block;font-size:14.5px}.gap .t span{color:var(--ink2);font-size:13px}
+  .cta{background:#0E7490;color:#fff;border-radius:14px;padding:22px}
+  .cta h2{color:#fff}.cta p{color:#CFFAFE;font-size:14.5px;margin:6px 0 4px;max-width:62ch}
+  .checklist{font-size:14px;color:var(--ink2)}
+  .checklist li{margin:6px 0}
+  .disclaimer{font-size:12px;color:var(--muted);margin-top:14px;line-height:1.5}
+  .disclaimer b{color:var(--ink2)}
+  .foot{border-top:1px solid var(--line);margin-top:34px;padding:22px 0;color:var(--muted);font-size:12.5px}
+  a{color:var(--deep)}
+  @media print{.draft,header,#inputs,.cta,.foot{display:none}#result{display:block!important}}
+</style>
+</head>
+<body>
+<div class="draft">DRAFT — local build for validation. Not published; contact fields intentionally omitted.</div>
+<header><div class="wrap">
+  <div class="logo">True<span>Count</span> Bali<small>Independent F&amp;B Cost Control</small></div>
+  <h1>How much is your kitchen quietly leaking?</h1>
+  <p>Answer 7 quick questions about your venue. In 30 seconds you'll get an <b style="color:#fff">estimate of your monthly F&amp;B leakage in rupiah</b> — and exactly which controls are letting it slip. Free. No email required to see your number.</p>
+</div></header>
+
+<main class="wrap">
+
+  <div class="card" id="inputs">
+    <h2>Your venue</h2>
+    <p class="hint">These are numbers you already know. Nothing is stored — the calculation runs entirely in your browser.</p>
+
+    <label for="rev">Monthly F&amp;B revenue (Rp)</label>
+    <input type="number" id="rev" inputmode="numeric" placeholder="e.g. 400000000" value="400000000">
+
+    <label for="fcpct">Estimated food cost — as % of food revenue <span class="rangeval" id="fcv">30%</span></label>
+    <input type="range" id="fcpct" min="22" max="45" value="30">
+    <p class="hint" style="margin-top:4px">Not sure? Leave it at 30% — the Bali mid-range. (Bar/beverage handled separately below.)</p>
+
+    <h2 style="margin-top:20px">Which of these do you do <em>consistently</em>?</h2>
+    <p class="hint">Tick only the ones that genuinely happen every week / every delivery. Be honest — the estimate is only as good as the answer.</p>
+    <div class="checks" id="checks"></div>
+
+    <button class="btn" id="calc">Show my leakage estimate →</button>
+  </div>
+
+  <div id="result">
+    <div class="card">
+      <div class="headline">
+        <div>
+          <div class="bignum" style="color:var(--crit)"><small>Estimated recoverable leakage</small><span id="perMonth">Rp 0</span> <span style="font-size:15px;color:var(--muted);font-weight:600">/ month</span></div>
+          <div class="sub" id="perYear"></div>
+        </div>
+        <div>
+          <div class="sub" style="margin-bottom:6px"><b>Leakage risk score</b> <span class="scoretag" id="scoreTag"></span></div>
+          <div class="meter">
+            <div class="bar"><div class="pin" id="pin"></div></div>
+            <div class="lbl"><span>Tight</span><span>Leaking</span><span>Bleeding</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="equiv" id="equiv"></div>
+      <p class="disclaimer" id="range"></p>
+    </div>
+
+    <div class="card">
+      <h2>Where it's most likely slipping</h2>
+      <p class="hint">Ranked by rupiah impact, based on the controls you're missing.</p>
+      <div class="gaps" id="gaps"></div>
+    </div>
+
+    <div class="card cta">
+      <h2>This is an estimate. Want the real number?</h2>
+      <p>The figure above is extrapolated from a published Bali benchmark. Your actual leakage could be lower — or a good deal higher. The only way to know is to count it. Our <b style="color:#fff">30-day Leakage Audit</b> (Rp 7.5M, fixed, prepaid, credited if you continue) turns this estimate into a measured number in <i>your</i> kitchen, with the causes named in rupiah.</p>
+      <a class="btn" href="../one_page_pilot_offer.html">See the 30-day audit →</a>
+      <a class="btn ghost" style="color:#fff;border-color:#67E8F9" href="#" id="printBtn">Print my result + free checklist</a>
+    </div>
+
+    <div class="card">
+      <h2>Your free gift: the 8-point receiving-audit checklist</h2>
+      <p class="hint">The single highest-ROI habit for most venues. Print it, tape it by the back door, and hand it to whoever receives deliveries.</p>
+      <ol class="checklist">
+        <li>Weigh every protein and seafood delivery — don't trust the invoice weight.</li>
+        <li>Count every case and unit against the PO <em>before</em> signing.</li>
+        <li>Check unit prices on the invoice against your last agreed price list.</li>
+        <li>Reject and note short-weight or off-spec items in writing, immediately.</li>
+        <li>Photograph the scale reading for high-value items (beef, prawns, truffle, spirits).</li>
+        <li>One named person receives — never "whoever is free".</li>
+        <li>Log rejections weekly; a supplier who's short twice is short on purpose.</li>
+        <li>Reconcile deliveries to POS usage weekly — the gap is your leak.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="foot">
+    TrueCount Bali · Independent F&amp;B Cost Control · Canggu — Seminyak — Uluwatu · This self-check is a free educational estimate, not an audit or a savings promise. Methodology &amp; sources in <a href="README.md">lead_magnet/README.md</a>. Draft — not deployed.
+  </div>
+</main>
+
+<script>
+// ---- controls with mitigation weights (sum = 13.6% = the published Bali "controls-not-executed" gap, E-008) ----
+const CONTROLS=[
+ {id:'counts', w:0.040, label:'Independent weekly stock counts', hint:'someone who does NOT order or cook counts the top SKUs every week'},
+ {id:'receiving', w:0.035, label:'Every delivery weighed & checked vs invoice', hint:'proteins weighed, prices checked against the agreed list'},
+ {id:'recipes', w:0.025, label:'Recipes costed at current prices', hint:'top sellers have a costed recipe card kept up to date'},
+ {id:'bar', w:0.020, label:'Spirits weighed / bar inventoried monthly', hint:'bottles weighed, pour cost tracked (imports make this costly to skip)'},
+ {id:'controller', w:0.016, label:'A dedicated cost controller', hint:'a full-time person who owns this — not the chef in spare minutes'},
+];
+const FLOOR=0.02; // even best-run venues lose ~2% — irreducible, not counted as recoverable
+const AUDIT_FEE=7500000, CTRL_SALARY=5500000;
+const fmt=n=>'Rp '+Math.round(n).toLocaleString('en-US');
+const fmtM=n=>{n=Math.round(n); if(n>=1e9)return 'Rp '+(n/1e9).toFixed(1)+'bn'; if(n>=1e6)return 'Rp '+(n/1e6).toFixed(1)+'M'; return 'Rp '+n.toLocaleString('en-US');};
+
+const checksEl=document.getElementById('checks');
+CONTROLS.forEach(c=>{
+  const d=document.createElement('label'); d.className='chk';
+  d.innerHTML=`<input type="checkbox" data-id="${c.id}"><span class="t"><b>${c.label}</b><span>${c.hint}</span></span>`;
+  d.querySelector('input').addEventListener('change',e=>d.classList.toggle('on',e.target.checked));
+  checksEl.appendChild(d);
+});
+const fc=document.getElementById('fcpct'), fcv=document.getElementById('fcv');
+fc.addEventListener('input',()=>fcv.textContent=fc.value+'%');
+
+document.getElementById('calc').addEventListener('click',()=>{
+  const rev=Math.max(0,+document.getElementById('rev').value||0);
+  const foodPct=(+fc.value)/100;
+  const foodCOGS=rev*foodPct;
+  const have={}; document.querySelectorAll('#checks input').forEach(i=>have[i.dataset.id]=i.checked);
+  let missing=0; const missList=[];
+  CONTROLS.forEach(c=>{ if(!have[c.id]){ missing+=c.w; missList.push(c); } });
+  const gapPct=missing;                       // recoverable gap %
+  const perMonth=foodCOGS*gapPct;
+  const perYear=perMonth*12;
+  const score=Math.round(gapPct/0.136*100);   // 0..100
+
+  document.getElementById('perMonth').textContent=fmt(perMonth);
+  document.getElementById('perYear').innerHTML=`<b>${fmt(perYear)}</b> a year at this rate — plus the ~2% every venue loses that no service can fully recover.`;
+  const tag=document.getElementById('scoreTag');
+  tag.textContent=score+' / 100';
+  tag.style.color = score>=60?'var(--crit)':score>=30?'var(--warn)':'var(--good)';
+  document.getElementById('pin').style.left=Math.min(98,Math.max(2,score))+'%';
+
+  // equivalences
+  const eq=document.getElementById('equiv');
+  const mo=perMonth>0?perYear/(CTRL_SALARY*12):0;
+  const audits=perMonth>0?perYear/AUDIT_FEE:0;
+  eq.innerHTML=`
+    <div><b>${mo.toFixed(1)}×</b> a full-time cost controller's annual salary, lost per year</div>
+    <div><b>${audits.toFixed(1)}×</b> the price of the 30-day audit, leaked every year</div>
+    <div><b>${(gapPct*100).toFixed(1)}%</b> of your food COGS, estimated recoverable</div>`;
+
+  // gaps
+  const gaps=document.getElementById('gaps');
+  if(!missList.length){
+    gaps.innerHTML=`<div class="gap ok"><div class="n">✓</div><div class="t"><b>You're running tighter than most Bali venues.</b><span>All five core controls are in place. The residual ~2% is normal shrink. An audit here is verification, not rescue — useful before you scale or add an outlet.</span></div></div>`;
+  } else {
+    missList.sort((a,b)=>b.w-a.w);
+    const fixes={counts:'Start with one independent count of your top-80 SKUs this week.',receiving:'Put a scale at the back door tomorrow and weigh every protein.',recipes:'Cost your 20 best-selling dishes at today\'s prices.',bar:'Weigh your spirits once — the number usually shocks owners.',controller:'You don\'t need a full hire — an outside service covers it part-time.'};
+    gaps.innerHTML=missList.map((c,i)=>`<div class="gap"><div class="n">${i+1}</div><div class="t"><b>${c.label} — missing</b><span>~${fmt(foodCOGS*c.w)}/mo at stake. ${fixes[c.id]}</span></div></div>`).join('');
+  }
+
+  // honest range + ICP note
+  const low=perMonth*0.5, high=perMonth*1.3;
+  let note=`<b>How this is estimated:</b> we scale the only published Bali benchmark — a Seminyak property measured with food cost 15.77% over standard when controls weren't executed (academic study, single property, medium confidence) — by which of the five controls you're missing, on a ${(foodPct*100).toFixed(0)}% food-cost base. A realistic range for your inputs is <b>${fmt(low)}–${fmt(high)}/month</b>. Bar/beverage leakage is on top of this and is often worse (import duties make a stolen bottle 2–4× costlier). This is an estimate for orientation, <b>not a measurement and not a promise</b> — the audit is what turns it into your real number.`;
+  if(rev>0 && rev<200000000) note+=` <br><br><b>Note:</b> at under Rp 200M/month you're below our typical client size — a lighter DIY self-audit (the checklist below) may be all you need right now.`;
+  document.getElementById('range').innerHTML=note;
+
+  document.getElementById('result').style.display='block';
+  document.getElementById('result').scrollIntoView({behavior:'smooth'});
+});
+document.getElementById('printBtn').addEventListener('click',e=>{e.preventDefault();window.print();});
+</script>
+</body>
+</html>

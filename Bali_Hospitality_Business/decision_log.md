@@ -260,4 +260,24 @@ used; work committed to branch `claude/bali-hospitality-b2b-iyg5m3`.
 
 ---
 
+## D-011 — Lead magnet added (top-of-funnel, reverse-magnet style)
+
+**Date:** 2026-07-13
+Added at the user's direction: a free interactive "F&B Leakage Self-Check"
+(`lead_magnet/index.html`, self-contained, offline) plus a funnel playbook
+(`lead_magnet/README.md`). Purpose: a warm top-of-funnel step BEFORE the paid
+30-day audit — it quantifies a venue's likely leakage in its own rupiah from a
+few inputs, then routes to the audit ("estimate → measured number"). Directly
+attacks the red team's cold-outreach / CAC concern (D-001 assumption) by
+delivering value before any ask. Methodology is anchored to E-008 (the 15.77%
+published benchmark) with control-weighted mitigation, a ±(50–130%) range, and
+explicit "estimate not measurement, not a savings promise" framing consistent
+with the project's honesty discipline. No deployment, no data capture, no
+tracking; marked DRAFT. Linked from index.html (Sales materials section).
+
+This is a strategic-overlay deliverable, not a change to the validated base
+recommendation; the winner and all base-case numbers stand.
+
+---
+
 (End of log.)
