@@ -235,4 +235,29 @@ cite the model figures. The winner still clears every gate with wide margin
 
 ---
 
-(Entries continue as the project progresses.)
+## D-010 — Definition-of-Done audit passed; project complete
+
+**Date:** 2026-07-13
+An independent auditor agent verified the finished project against the actual
+files on disk (not claims): all 18 spec deliverables present and non-empty;
+evidence quotas re-counted from the CSVs (156 signals / 109 operator-side /
+10 source categories / 39 locations — all quotas exceeded); all 5 CSVs parse
+cleanly (prospect list exactly 50 rows, tournament 20 concepts with three
+numeric judge totals each); all 12 Definition-of-Done items verifiable from
+index.html; all 21 unique local links resolve; all 5 HTML files fully
+self-contained (inline JS passes node --check); financial model sheets and
+formulas verified, and an independent recompute reproduced $39,174 / $64,569 /
+−$3,968 to the dollar; winner identity consistent across index.html, decision
+log, and business plan; guardrails held (no personal contact data collected;
+all outward-facing drafts marked not-deployed/not-distributed).
+
+**Verdict: PASS, zero blockers.** Two minor cosmetic notes; the missing DRAFT
+marker on one_page_pilot_offer.md was fixed in this commit. Per the spec's
+AUTONOMY RULE, completion is reported only now that the Definition of Done is
+satisfied and independently verified. Guardrail summary for the whole run:
+nothing published or deployed, no one contacted, no money spent, no paid APIs
+used; work committed to branch `claude/bali-hospitality-b2b-iyg5m3`.
+
+---
+
+(End of log.)

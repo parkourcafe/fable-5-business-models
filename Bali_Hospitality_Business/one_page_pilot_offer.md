@@ -1,5 +1,7 @@
 # The 30-Day Leakage Audit — TrueCount Bali
 
+> DRAFT — internal validation copy. Not distributed; contact details intentionally omitted until launch.
+
 **Independent F&B cost control for high-volume venues. Fixed fee. Prepaid. Credited if you continue.**
 
 ---
