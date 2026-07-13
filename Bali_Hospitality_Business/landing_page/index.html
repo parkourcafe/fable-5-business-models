@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueCount Bali — Independent F&B Cost Control</title>
+<style>
+  :root{--brand:#0891B2;--deep:#0E7490;--ink:#0F172A;--ink2:#475569;--muted:#64748B;--paper:#FCFCFB;--card:#fff;--line:#E2E8F0;--amber:#D97706}
+  *{box-sizing:border-box;margin:0}
+  body{font:16px/1.6 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+  .logo{font-weight:800;font-size:19px;letter-spacing:-.01em}
+  .logo span{color:var(--brand)}
+  .logo small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+  .cta{background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:8px;font-size:14.5px}
+  .cta.big{padding:14px 26px;font-size:16px}
+  .cta.ghost{background:transparent;color:var(--deep);border:1.5px solid var(--deep)}
+  .hero{padding:46px 0 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+  @media(max-width:820px){.hero{grid-template-columns:1fr}}
+  h1{font-size:clamp(28px,4.5vw,42px);line-height:1.15;letter-spacing:-.02em}
+  h1 em{color:var(--brand);font-style:normal}
+  .hero p{margin:16px 0 22px;color:var(--ink2);font-size:17.5px}
+  .heroCard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 8px 30px rgba(15,23,42,.06)}
+  .heroCard .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .heroCard .v{font-size:30px;font-weight:800;color:#B91C1C;font-variant-numeric:tabular-nums}
+  .heroCard .d{font-size:13px;color:var(--ink2)}
+  .heroCard hr{border:none;border-top:1px solid var(--line);margin:14px 0}
+  section{padding:34px 0}
+  h2{font-size:24px;letter-spacing:-.01em;margin-bottom:8px}
+  .lead{color:var(--ink2);max-width:640px}
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card h3{font-size:16.5px;margin-bottom:6px}
+  .card p{font-size:14.5px;color:var(--ink2)}
+  .num{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:13px;align-items:center;justify-content:center;margin-bottom:10px}
+  .band{background:#0E7490;color:#fff;border-radius:16px;padding:34px;margin:20px 0}
+  .band h2{color:#fff}
+  .band p{color:#CFFAFE}
+  .price{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:22px}
+  .tier{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;position:relative}
+  .tier.hot{border-color:var(--brand);box-shadow:0 8px 30px rgba(8,145,178,.12)}
+  .tier .pill{position:absolute;top:-11px;left:20px;background:var(--amber);color:#fff;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:10px}
+  .tier .p{font-size:26px;font-weight:800;margin:6px 0 2px}
+  .tier .per{color:var(--muted);font-size:13px}
+  .tier ul{margin:12px 0 0 18px;font-size:14px;color:var(--ink2)}
+  .tier li{margin:5px 0}
+  details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:8px 0}
+  summary{font-weight:600;cursor:pointer;font-size:15px}
+  details p{margin-top:8px;color:var(--ink2);font-size:14.5px}
+  .foot{border-top:1px solid var(--line);margin-top:40px;padding:24px 0;color:var(--muted);font-size:13px}
+  .evi{font-size:12px;color:var(--muted)}
+  .draft{background:#FEF3C7;color:#92400E;text-align:center;font-size:12.5px;padding:6px}
+</style>
+</head>
+<body>
+<div class="draft">DRAFT — local build for validation. Not published. Contact details intentionally omitted.</div>
+<div class="wrap">
+  <nav>
+    <div class="logo">True<span>Count</span> Bali<small>Independent F&amp;B Cost Control</small></div>
+    <a class="cta" href="#pilot">Book a Leakage Audit</a>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h1>Your POS says one number.<br>Your storeroom says another.<br><em>We measure the gap.</em></h1>
+      <p>Twice-weekly physical stock counts, bottle-weighed bar audits and a weekly
+      variance report in rupiah — done by independent outsiders, for less than the
+      cost controller you keep trying to hire.</p>
+      <a class="cta big" href="#pilot">Start with a 30-day audit</a>
+      &nbsp;&nbsp;<a class="cta big ghost" href="#how">How it works</a>
+    </div>
+    <div class="heroCard">
+      <div class="k">Published Bali benchmark</div>
+      <div class="v">+15.77%</div>
+      <div class="d">Actual food cost vs standard, measured at a Seminyak property when purchasing &amp; receiving controls weren't executed (published academic audit).</div>
+      <hr>
+      <div class="k">On Rp 90M/month food COGS</div>
+      <div class="v" style="color:var(--ink)">≈ Rp 11–12M</div>
+      <div class="d">of potential monthly leakage — most venues have never measured theirs.</div>
+    </div>
+  </div>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <p class="lead">Software computes what <i>should</i> have been used. Somebody independent has to count what <i>was</i>. That's us.</p>
+    <div class="grid3">
+      <div class="card"><span class="num">1</span><h3>We count</h3><p>Two scheduled site visits a week: physical count of your top-80 SKUs, receiving audits on delivery days, portioning spot checks. Bar stock is bottle-weighed on calibrated scales.</p></div>
+      <div class="card"><span class="num">2</span><h3>We reconcile &amp; attribute</h3><p>Your own POS export gives theoretical use. Our counts give reality. Every rupiah of gap is attributed: waste, portioning, receiving, or unexplained — priced at your latest invoices.</p></div>
+      <div class="card"><span class="num">3</span><h3>You act — privately</h3><p>A weekly variance report in rupiah, ranked by impact, delivered to the owner only. Written no-confrontation protocol: your team is never called out on the floor.</p></div>
+    </div>
+  </section>
+
+  <section id="pilot">
+    <div class="band">
+      <h2>The 30-Day Leakage Audit — Rp 7.5M, fixed, prepaid</h2>
+      <p style="max-width:660px;margin-top:8px">8 scheduled visits · full baseline and final counts · 3 weekly variance reports ·
+      top-20 recipes costed at current prices · final report with your top-10 fixes ranked in rupiah · owner debrief.
+      <b style="color:#fff">Credited in full if you continue. Pro-rata refund for any visit we miss.</b>
+      We promise the process — nobody honest guarantees a savings number before counting.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>After the audit: your ongoing cost-control department</h2>
+    <div class="price">
+      <div class="tier"><h3>Food tier</h3><div class="p">Rp 5.5M</div><div class="per">per outlet / month · prepaid</div>
+        <ul><li>2 site visits weekly — counts, receiving, portioning</li><li>Weekly theoretical-vs-actual variance report</li><li>Recipe costing kept current with supplier prices</li><li>Monthly menu-profitability review</li></ul></div>
+      <div class="tier hot"><span class="pill">MOST CHOSEN BY BEACH CLUBS</span><h3>Food + Bar tier</h3><div class="p">Rp 9M</div><div class="per">per outlet / month · prepaid</div>
+        <ul><li>Everything in Food tier</li><li>Monthly full bar inventory — spirits bottle-weighed</li><li>Pour-cost variance by category, dead-stock flags</li><li>Quarterly sealed quote comparison across licensed distributors</li></ul></div>
+      <div class="tier"><h3>One-time setup</h3><div class="p">Rp 5.5M</div><div class="per">credited from your audit fee</div>
+        <ul><li>Recipe &amp; bar database build (2–3 weeks)</li><li>Count sheets and variance workbook — yours to keep</li><li>UU PDP data-processing addendum</li></ul></div>
+    </div>
+    <p class="evi" style="margin-top:10px">Anchors: average Bali cost-controller salary ≈ Rp 5.1M/month before BPJS/THR, hotel-level roles Rp 7–15M (public job boards &amp; salary guides, 2025–26). Our fee includes the people, the scales, the templates, and the independence.</p>
+  </section>
+
+  <section>
+    <h2>Why independent beats in-house (and software)</h2>
+    <div class="grid3">
+      <div class="card"><h3>Nothing to protect</h3><p>Our counters have no relationships in your kitchen or bar. Findings don't bend to friendships — and can't be quietly negotiated away.</p></div>
+      <div class="card"><h3>Nothing to poach</h3><p>A good in-house controller gets hired away in months (you've seen the job boards). A service doesn't resign, and your system stays.</p></div>
+      <div class="card"><h3>Software's missing half</h3><p>ESB, Moka and majoo are excellent theoretical engines. We're the physical half: counts, weights, receiving reality. We make your dashboard true.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Questions owners ask</h2>
+    <details><summary>Will my staff feel accused?</summary><p>No. Counts are scheduled and escorted by your designated staffer. Findings go to you alone under a written protocol. What you do with them is your decision, made calmly, off the floor.</p></details>
+    <details><summary>Can you guarantee savings?</summary><p>No — and you should be suspicious of anyone who does. We guarantee a defined process: the visits, the counts, the reports, on schedule. The published Bali data says the gap is usually material; your own number is what the audit establishes.</p></details>
+    <details><summary>We already have a cost controller.</summary><p>Then you already believe in the function. We're the independent verification layer — many clients run both, or use us to cover the bar, receiving, or a second outlet the controller can't reach.</p></details>
+    <details><summary>Is our data safe?</summary><p>POS exports and invoices are processed under a signed UU PDP (Law 27/2022) addendum, stored access-controlled, and deleted within 14 days if you don't continue.</p></details>
+    <details><summary>Which areas do you serve?</summary><p>Canggu–Berawa–Pererenan, Seminyak–Petitenget, and Uluwatu–Bingin. High-volume restaurants and beach clubs doing Rp 200M+/month in F&amp;B.</p></details>
+  </section>
+
+  <div class="foot">
+    TrueCount Bali · Independent F&amp;B Cost Control · Canggu — Seminyak — Uluwatu<br>
+    Cost-control &amp; management-consulting services (KBLI 70209). Not a public-accounting, audit, or bookkeeping firm.
+    We never broker or resell alcohol; distributor comparisons are buyer-side advisory across licensed (SIUP-MB) channels only.<br>
+    <i>Local draft page. Not deployed, no analytics, no tracking, no contact form.</i>
+  </div>
+</div>
+</body>
+</html>

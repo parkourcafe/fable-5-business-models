@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueCount Bali — Sales Deck</title>
+<style>
+  :root{--brand:#0891B2;--deep:#0E7490;--ink:#0F172A;--ink2:#475569;--muted:#64748B;--paper:#FCFCFB;--line:#E2E8F0;--amber:#D97706;--crit:#B91C1C;--good:#15803D}
+  *{box-sizing:border-box;margin:0}
+  body{font:17px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#0B3B44;color:var(--ink)}
+  .slide{min-height:100vh;display:none;flex-direction:column;justify-content:center;padding:7vh 9vw;background:var(--paper)}
+  .slide.active{display:flex}
+  .slide.dark{background:linear-gradient(135deg,#0E7490,#123E4A);color:#fff}
+  .slide.dark .k,.slide.dark p{color:#CFFAFE}
+  .k{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand);margin-bottom:14px}
+  h1{font-size:clamp(30px,5vw,54px);line-height:1.1;letter-spacing:-.02em;max-width:22ch}
+  h2{font-size:clamp(24px,3.6vw,38px);letter-spacing:-.02em;margin-bottom:18px;max-width:26ch}
+  p{color:var(--ink2);max-width:64ch;font-size:clamp(15px,1.6vw,19px)}
+  .big{font-size:clamp(40px,7vw,84px);font-weight:800;color:var(--crit);font-variant-numeric:tabular-nums;line-height:1.05}
+  ul.clean{margin:14px 0 0 0;padding:0;list-style:none;max-width:70ch}
+  ul.clean li{padding:10px 0 10px 34px;position:relative;color:var(--ink2);font-size:clamp(15px,1.6vw,18px)}
+  ul.clean li::before{content:"✓";position:absolute;left:0;top:8px;width:24px;height:24px;border-radius:50%;background:var(--brand);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+  ul.x li::before{content:"✕";background:#94A3B8}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+  .dark .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2)}
+  .dark .card h3{color:#fff}.dark .card p{color:#CFFAFE}
+  .card h3{font-size:17px;margin-bottom:6px}
+  .card p{font-size:14.5px}
+  .card .p{font-size:26px;font-weight:800;color:var(--ink);margin:4px 0}
+  .dark .card .p{color:#fff}
+  table{border-collapse:collapse;margin-top:18px;font-variant-numeric:tabular-nums;background:#fff;border-radius:10px;overflow:hidden;font-size:clamp(13px,1.5vw,16px)}
+  th{background:#F1F5F9;text-align:left;padding:10px 16px;font-size:.85em;color:var(--muted)}
+  td{padding:10px 16px;border-top:1px solid var(--line)}
+  td.r,th.r{text-align:right}
+  .foot{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;font-size:12.5px;color:#94A3B8;background:rgba(11,59,68,.92);color:#A5D8E2}
+  .foot b{color:#fff}
+  button{background:#0891B2;border:none;color:#fff;font-weight:700;padding:6px 14px;border-radius:7px;cursor:pointer;font-size:13px}
+  .src{font-size:12px;color:var(--muted);margin-top:16px;max-width:80ch}
+  .dark .src{color:#8ED4E4}
+</style>
+</head>
+<body>
+
+<section class="slide dark active">
+  <div class="k" style="color:#7DD3FC">TrueCount Bali · Sales presentation · internal draft</div>
+  <h1>True<span style="color:#67E8F9">Count</span> Bali</h1>
+  <p style="font-size:clamp(18px,2.2vw,24px);margin-top:14px">Independent F&amp;B cost control for high-volume restaurants and beach clubs.<br>
+  <b style="color:#fff">Outsiders count. You decide.</b></p>
+</section>
+
+<section class="slide">
+  <div class="k">The problem</div>
+  <h2>Between your POS and your storeroom sits a gap nobody measures</h2>
+  <p>Theoretical use (what the POS says should have been consumed) and actual use (what physically left your stores) are different numbers in every venue. Waste, portioning drift, receiving shortfalls, theft — the gap has causes, and the causes have prices.</p>
+  <div class="big" style="margin-top:26px">+15.77%</div>
+  <p><b>Actual food cost vs standard</b>, measured at a Seminyak property in a published academic audit — attributed to purchasing/receiving/storage controls not being executed.</p>
+  <p class="src">Source: published PIB study of a Seminyak boutique property (evidence ledger E-008; single property, stated honestly). Operator corroboration: Bali cafe owner calling stock leakage his "biggest stress" (E-016).</p>
+</section>
+
+<section class="slide">
+  <div class="k">What it costs you</div>
+  <h2>Worked example — a Rp 400M/month venue</h2>
+  <table>
+    <tr><th>Line</th><th class="r">Amount</th></tr>
+    <tr><td>Food COGS (food share of a 32% combined COGS)</td><td class="r">Rp 90M / month</td></tr>
+    <tr><td>Gap if you match the published benchmark</td><td class="r"><b style="color:var(--crit)">Rp 11–12M / month</b></td></tr>
+    <tr><td>Recover half of it</td><td class="r"><b style="color:var(--good)">Rp 5.5–6M / month, every month</b></td></tr>
+    <tr><td>Food-tier service fee</td><td class="r">Rp 5.5M / month</td></tr>
+  </table>
+  <p style="margin-top:16px">At conservative recovery the service roughly pays for itself — and you keep 100% of everything above it. <b>Beach clubs run 3–8× this arithmetic against the same flat fee.</b> Your venue's real number is what the 30-day audit establishes; we don't pitch guarantees.</p>
+</section>
+
+<section class="slide">
+  <div class="k">Why it persists</div>
+  <h2>The three existing answers all leak</h2>
+  <div class="cols">
+    <div class="card"><h3>Hire a controller</h3><p>Rp 5.1M average salary (hotels: Rp 7–15M) + BPJS/THR + hiring time. One person, embedded in kitchen social networks, poachable in months — the job boards prove the churn.</p></div>
+    <div class="card"><h3>Buy software</h3><p>ESB / Moka / majoo compute <i>theoretical</i> cost brilliantly. None of them can walk into your cold room and weigh what's actually there. Garbage counts in, garbage insight out.</p></div>
+    <div class="card"><h3>Ask the chef</h3><p>Your chef is a chef, not an auditor — and is being asked to police their own team's variance. Independence isn't a nice-to-have; it's the mechanism.</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="k">The service</div>
+  <h2>Your cost-control department. Outsourced, independent, weekly.</h2>
+  <ul class="clean">
+    <li><b>2 site visits/week:</b> physical count of top-80 SKUs, receiving audit on a delivery day, portioning spot checks</li>
+    <li><b>Recipe costing:</b> top-20 sellers repriced against current supplier invoices</li>
+    <li><b>Weekly variance report in rupiah</b> from your own POS export — causes named: waste / portioning / receiving / unexplained</li>
+    <li><b>Bar module:</b> monthly bottle-weighed inventory, pour-cost variance, dead-stock flags, quarterly sealed distributor quote comparison (buyer-side only)</li>
+    <li><b>Owner-only reporting</b> — written protocol, zero floor confrontation</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <div class="k">The deliverable</div>
+  <h2>One page a week. Ranked in rupiah. Yours alone.</h2>
+  <div class="cols">
+    <div class="card"><h3>Total variance</h3><div class="p" style="color:var(--crit)">Rp 16.8M</div><p>found in demo month 1 — 13.1% of food COGS (sample data)</p></div>
+    <div class="card"><h3>Largest cause</h3><div class="p">Receiving</div><p>short-weight deliveries on 3 supplier lines — fixed with a scale at the door</p></div>
+    <div class="card"><h3>Week-4 trend</h3><div class="p" style="color:var(--good)">−45%</div><p>variance vs week 1 after fixes — the line going down is the product</p></div>
+  </div>
+  <p class="src">See the full sample report: <b>demo/index.html</b> (fictional data).</p>
+</section>
+
+<section class="slide dark">
+  <div class="k" style="color:#7DD3FC">The offer</div>
+  <h2>Start with the 30-Day Leakage Audit</h2>
+  <p style="font-size:clamp(17px,2vw,22px)"><b style="color:#fff">Rp 7,500,000 — fixed, prepaid.</b> 8 scheduled visits, baseline + final full counts, 3 weekly variance reports, top-20 recipes costed, final report with your top-10 fixes ranked by rupiah, owner debrief.</p>
+  <ul class="clean" style="margin-top:18px">
+    <li>Credited in full against setup if you continue</li>
+    <li>Pro-rata refund for any scheduled visit we miss; full refund below 80% completion</li>
+    <li>UU PDP data addendum signed before we touch a single export</li>
+    <li>We promise the process, never a savings number</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <div class="k">Ongoing pricing</div>
+  <h2>Less than the hire. More than the software. Independent, unlike both.</h2>
+  <div class="cols">
+    <div class="card"><h3>Food tier</h3><div class="p">Rp 5.5M<span style="font-size:13px;color:var(--muted)"> /outlet/mo</span></div><p>counts · receiving · variance reports · menu review</p></div>
+    <div class="card" style="border-color:var(--brand)"><h3>Food + Bar</h3><div class="p">Rp 9M<span style="font-size:13px;color:var(--muted)"> /outlet/mo</span></div><p>+ bottle-weighed bar audit, pour-cost variance, distributor benchmarking</p></div>
+    <div class="card"><h3>Setup</h3><div class="p">Rp 5.5M<span style="font-size:13px;color:var(--muted)"> one-time</span></div><p>recipe &amp; bar database build — credited from your audit fee</p></div>
+  </div>
+  <p class="src">Anchors: Bali cost-controller salaries Rp 5.1M avg / Rp 7–15M hotel-level before ~20% BPJS/THR burden (Indeed, BeBee, salary guides 2025–26); ESB software Rp 0.5–1.5M/outlet/mo (labor not included).</p>
+</section>
+
+<section class="slide">
+  <div class="k">Fit</div>
+  <h2>Built for venues where the gap is biggest</h2>
+  <ul class="clean">
+    <li>High-volume restaurants &amp; beach clubs — Rp 200M+/month F&amp;B</li>
+    <li>Canggu–Berawa–Pererenan · Seminyak–Petitenget · Uluwatu–Bingin</li>
+    <li>Running Moka / ESB / majoo (we work from your existing exports)</li>
+    <li>No full-time controller — or one you'd like independently verified</li>
+  </ul>
+  <ul class="clean x" style="margin-top:8px">
+    <li>Not for venues under Rp 200M/month — we'll say so and point you to a simpler fix</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <div class="k">Trust &amp; guardrails</div>
+  <h2>Independence, formalized</h2>
+  <ul class="clean">
+    <li>Findings to the owner only — written protocol in the agreement</li>
+    <li>No-confrontation field conduct; counts escorted by your designated staffer</li>
+    <li>UU PDP (27/2022) data addendum; data deleted in 14 days if you don't continue</li>
+    <li>Management-consulting services (KBLI 70209) — we are not an audit/bookkeeping firm and never present findings as an accounting opinion</li>
+    <li>Alcohol: buyer-side advisory only, across licensed SIUP-MB distributors — we never broker, import, or resell</li>
+  </ul>
+</section>
+
+<section class="slide dark">
+  <div class="k" style="color:#7DD3FC">Next step</div>
+  <h2>Two audit slots per month. Baseline takes half a day.</h2>
+  <p style="font-size:clamp(17px,2vw,22px)">Pick the delivery day that suits for the receiving audit, sign the one-page agreement and PDP addendum, prepay Rp 7.5M — and in 30 days you'll know your number.</p>
+  <p style="margin-top:18px;color:#A5F3FC"><i>Worst case: you buy proof your team runs a tight ship. Most owners have never had that either.</i></p>
+</section>
+
+<div class="foot">
+  <span><b>TrueCount Bali</b> · sales deck (internal draft — not for distribution until launch)</span>
+  <span><button onclick="nav(-1)">← Prev</button> <span id="pg" style="margin:0 10px"></span> <button onclick="nav(1)">Next →</button> <span style="margin-left:10px">(arrow keys work)</span></span>
+</div>
+
+<script>
+const slides=[...document.querySelectorAll('.slide')];let i=0;
+function show(n){i=(n+slides.length)%slides.length;slides.forEach((s,k)=>s.classList.toggle('active',k===i));document.getElementById('pg').textContent=(i+1)+' / '+slides.length;window.scrollTo(0,0);}
+function nav(d){show(i+d);}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' ')nav(1);if(e.key==='ArrowLeft')nav(-1);});
+show(0);
+</script>
+</body>
+</html>

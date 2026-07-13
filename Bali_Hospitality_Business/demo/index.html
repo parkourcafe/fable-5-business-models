@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueCount Bali — Product Demonstration (Sample Data)</title>
+<style>
+  :root{
+    --brand:#0891B2; --brand-deep:#0E7490; --ink:#0F172A; --ink2:#475569; --muted:#64748B;
+    --paper:#FCFCFB; --card:#FFFFFF; --line:#E2E8F0;
+    --c1:#0891B2; --c2:#D97706; --c3:#6D28D9; --c4:#BE185D;
+    --good:#15803D; --warn:#B45309; --crit:#B91C1C;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);padding-bottom:60px}
+  header{background:linear-gradient(135deg,#0E7490,#155E63);color:#fff;padding:26px 32px}
+  header h1{font-size:21px;font-weight:700}
+  header .tag{opacity:.85;font-size:13px;margin-top:4px}
+  .samplebanner{background:#FEF3C7;color:#92400E;font-size:13px;padding:8px 32px;border-bottom:1px solid #FDE68A}
+  main{max-width:1080px;margin:0 auto;padding:28px 24px}
+  h2{font-size:17px;margin:34px 0 6px}
+  h2:first-of-type{margin-top:0}
+  .sub{color:var(--muted);font-size:13px;margin-bottom:14px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:16px 0}
+  .tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+  .tile .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .tile .v{font-size:26px;font-weight:700;margin-top:4px;font-variant-numeric:tabular-nums}
+  .tile .d{font-size:12.5px;color:var(--ink2);margin-top:4px}
+  .v.crit{color:var(--crit)} .v.good{color:var(--good)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:14px 0;overflow-x:auto}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink2);margin:8px 0 2px}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .sw{width:11px;height:11px;border-radius:3px;display:inline-block}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+  th{color:var(--muted);font-weight:600;text-align:left;border-bottom:1px solid var(--line);padding:7px 10px;font-size:12.5px}
+  td{padding:7px 10px;border-bottom:1px solid #F1F5F9}
+  td.r,th.r{text-align:right}
+  .flag{font-size:11.5px;font-weight:600;padding:2px 7px;border-radius:10px}
+  .flag.crit{background:#FEE2E2;color:var(--crit)} .flag.warn{background:#FEF3C7;color:var(--warn)} .flag.ok{background:#DCFCE7;color:var(--good)}
+  #tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:12.5px;padding:7px 10px;border-radius:7px;opacity:0;transition:opacity .12s;z-index:10;max-width:260px}
+  .walk{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+  .walk div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:13.5px;color:var(--ink2)}
+  .walk div::before{counter-increment:s;content:counter(s);display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:12px;align-items:center;justify-content:center;margin-right:8px}
+  .walk b{color:var(--ink)}
+  svg text{font-family:inherit}
+  footer{max-width:1080px;margin:30px auto 0;padding:0 24px;color:var(--muted);font-size:12.5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>TrueCount Bali — Weekly Variance Report</h1>
+  <div class="tag">Independent F&amp;B cost control · Demo venue: <b>“Pantai Contoh Beach Club” (fictional)</b> · Period: Week 1–4 sample</div>
+</header>
+<div class="samplebanner">⚠ Product demonstration with <b>fictional sample data</b>. This is what a client's month-1 Leakage Audit report looks like. No real venue is depicted.</div>
+<main>
+
+  <h2>Month-1 headline</h2>
+  <div class="sub">Physical counts vs POS-theoretical usage, valued at current supplier prices (all figures IDR).</div>
+  <div class="tiles">
+    <div class="tile"><div class="k">Total variance found</div><div class="v crit">Rp 16.8M</div><div class="d">4.4% of F&amp;B revenue · 13.1% of food COGS</div></div>
+    <div class="tile"><div class="k">Largest cause</div><div class="v">Receiving</div><div class="d">Rp 6.1M — short-weight deliveries on 3 supplier lines</div></div>
+    <div class="tile"><div class="k">Bar pour cost gap</div><div class="v crit">+5.2 pts</div><div class="d">Actual 27.4% vs target 22.2% (bottle-weighed)</div></div>
+    <div class="tile"><div class="k">Recovered by week 4</div><div class="v good">Rp 4.9M/mo</div><div class="d">From fixes implemented weeks 2–3 (run-rate)</div></div>
+  </div>
+
+  <h2>Variance by cause, weekly</h2>
+  <div class="sub">Stacked weekly variance in Rp millions. Hover any segment for detail. Independent counts happen twice weekly — this is measured, not estimated.</div>
+  <div class="card">
+    <div class="legend" id="lg1"></div>
+    <svg id="stacked" width="100%" height="300" viewBox="0 0 960 300" role="img" aria-label="Stacked bar chart of weekly variance by cause"></svg>
+    <table id="stackedTable" style="margin-top:10px"></table>
+  </div>
+
+  <h2>Variance trend (total per week)</h2>
+  <div class="sub">The point of the service: the line goes down and stays down. Single series — Rp millions per week.</div>
+  <div class="card">
+    <svg id="trend" width="100%" height="240" viewBox="0 0 960 240" role="img" aria-label="Line chart of total weekly variance"></svg>
+  </div>
+
+  <h2>Top-10 SKU variance (week 4 count)</h2>
+  <div class="sub">Counted vs theoretical, valued at latest invoice price. “Unexplained” = shortfall after documented waste/comps.</div>
+  <div class="card">
+    <table>
+      <thead><tr><th>#</th><th>SKU</th><th>Unit</th><th class="r">Theoretical use</th><th class="r">Counted use</th><th class="r">Gap</th><th class="r">Value (Rp)</th><th>Cause</th><th>Status</th></tr></thead>
+      <tbody id="skuRows"></tbody>
+    </table>
+  </div>
+
+  <h2>Distributor quote comparison — top bar SKUs (quarterly)</h2>
+  <div class="sub">Sealed quotes across licensed (SIUP-MB) distributors. Buyer-side advisory only — you order directly from your chosen distributor.</div>
+  <div class="card">
+    <table>
+      <thead><tr><th>Bottle</th><th class="r">Your last invoice</th><th class="r">Best sealed quote</th><th class="r">Δ per bottle</th><th class="r">Monthly volume</th><th class="r">Monthly saving</th></tr></thead>
+      <tbody>
+        <tr><td>London dry gin 750ml (pour brand)</td><td class="r">Rp 495,000</td><td class="r">Rp 462,000</td><td class="r">−6.7%</td><td class="r">38</td><td class="r"><b>Rp 1,254,000</b></td></tr>
+        <tr><td>Blanco tequila 750ml</td><td class="r">Rp 610,000</td><td class="r">Rp 588,000</td><td class="r">−3.6%</td><td class="r">22</td><td class="r"><b>Rp 484,000</b></td></tr>
+        <tr><td>Prosecco DOC</td><td class="r">Rp 420,000</td><td class="r">Rp 419,000</td><td class="r">−0.2%</td><td class="r">60</td><td class="r">Rp 60,000</td></tr>
+        <tr><td>Local white rum 700ml</td><td class="r">Rp 205,000</td><td class="r">Rp 189,000</td><td class="r">−7.8%</td><td class="r">45</td><td class="r"><b>Rp 720,000</b></td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12.5px;color:var(--muted);margin-top:8px">Quarterly comparison; dispersion varies by SKU. If two consecutive quarters show &lt;3% dispersion on identical SKUs, we tell you and drop this module (kill-switch #5 in the business plan).</p>
+  </div>
+
+  <h2>What you're seeing — 6-step walkthrough</h2>
+  <div class="walk">
+    <div><b>We count.</b> Twice a week, scheduled, escorted: top-80 food SKUs and bottle-weighed bar stock. Independent people, calibrated scales.</div>
+    <div><b>We reconcile.</b> Your own POS export (Moka/ESB/majoo) gives theoretical use; our counts give actual. The gap is valued at your latest invoice prices.</div>
+    <div><b>We attribute.</b> Every rupiah of gap is assigned: waste (documented), portioning (spot-checked), receiving (audited on delivery days), or unexplained.</div>
+    <div><b>You act.</b> The report ranks fixes by rupiah impact. Findings go to the owner only — written protocol, no floor confrontation.</div>
+    <div><b>We re-count.</b> The next week proves whether the fix held. The trend line is the product: down, and staying down.</div>
+    <div><b>You keep the system.</b> Recipe database, count sheets, variance workbook — yours. If you later hire in-house, we hand over a working machine.</div>
+  </div>
+
+</main>
+<div id="tip"></div>
+<footer>TrueCount Bali · Independent F&amp;B Cost Control · Sample report for demonstration only — all data fictional. Built as a local demonstration; not deployed.</footer>
+<script>
+const CAUSES=["Waste (documented)","Portioning","Receiving","Unexplained"];
+const COLORS=["#0891B2","#D97706","#6D28D9","#BE185D"];
+const WEEKS=["Week 1","Week 2","Week 3","Week 4"];
+// Rp millions
+const DATA=[ [1.9,1.4,1.1,0.9], [1.6,1.3,0.8,0.6], [2.3,1.7,1.2,0.9], [1.1,0.9,0.7,0.4] ]; // per cause rows
+const tip=document.getElementById('tip');
+function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;tip.style.left=Math.min(e.clientX+14,window.innerWidth-270)+'px';tip.style.top=(e.clientY+14)+'px';}
+function hideTip(){tip.style.opacity=0;}
+const fmt=v=>'Rp '+v.toFixed(1)+'M';
+
+// legend
+document.getElementById('lg1').innerHTML=CAUSES.map((c,i)=>`<span><i class="sw" style="background:${COLORS[i]}"></i>${c}</span>`).join('');
+
+// stacked bars
+(function(){
+  const svg=document.getElementById('stacked');
+  const W=960,H=300,pad={l:46,r:16,t:14,b:30},iw=W-pad.l-pad.r,ih=H-pad.t-pad.b;
+  const totals=WEEKS.map((_,w)=>DATA.reduce((a,row)=>a+row[w],0));
+  const max=7, y=v=>pad.t+ih-(v/max)*ih;
+  let s='';
+  for(let g=0;g<=max;g+=1){const yy=y(g);s+=`<line x1="${pad.l}" y1="${yy}" x2="${W-pad.r}" y2="${yy}" stroke="#EEF2F6"/><text x="${pad.l-8}" y="${yy+4}" text-anchor="end" font-size="11" fill="#94A3B8">${g}</text>`;}
+  const bw=64, step=iw/WEEKS.length;
+  WEEKS.forEach((wk,w)=>{
+    const x=pad.l+step*w+(step-bw)/2; let acc=0;
+    DATA.forEach((row,c)=>{
+      const v=row[w], y1=y(acc+v), h=y(acc)-y1;
+      const r=(c===DATA.length-1)?4:0; // rounded only at data end (top segment)
+      s+=`<path d="M${x},${y1+h} L${x},${y1+r} Q${x},${y1} ${x+r},${y1} L${x+bw-r},${y1} Q${x+bw},${y1} ${x+bw},${y1+r} L${x+bw},${y1+h} Z" fill="${COLORS[c]}" stroke="#FCFCFB" stroke-width="2" data-tip="<b>${wk} · ${CAUSES[c]}</b><br>${fmt(v)} variance (${(v/totals[w]*100).toFixed(0)}% of week)"/>`;
+      acc+=v;
+    });
+    s+=`<text x="${x+bw/2}" y="${y(acc)-7}" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">${fmt(totals[w])}</text>`;
+    s+=`<text x="${x+bw/2}" y="${H-9}" text-anchor="middle" font-size="12" fill="#475569">${wk}</text>`;
+  });
+  svg.innerHTML=s;
+  svg.querySelectorAll('[data-tip]').forEach(el=>{el.addEventListener('mousemove',e=>showTip(e,el.dataset.tip));el.addEventListener('mouseleave',hideTip);});
+  // table view
+  const tb=document.getElementById('stackedTable');
+  tb.innerHTML='<thead><tr><th>Cause</th>'+WEEKS.map(w=>`<th class="r">${w}</th>`).join('')+'<th class="r">Total</th></tr></thead><tbody>'+
+    DATA.map((row,c)=>`<tr><td><i class="sw" style="background:${COLORS[c]};margin-right:6px"></i>${CAUSES[c]}</td>${row.map(v=>`<td class="r">${fmt(v)}</td>`).join('')}<td class="r"><b>${fmt(row.reduce((a,b)=>a+b,0))}</b></td></tr>`).join('')+
+    `<tr><td><b>Total</b></td>${WEEKS.map((_,w)=>`<td class="r"><b>${fmt(totals[w])}</b></td>`).join('')}<td class="r"><b>${fmt(totals.reduce((a,b)=>a+b,0))}</b></td></tr></tbody>`;
+})();
+
+// trend line (single series)
+(function(){
+  const svg=document.getElementById('trend');
+  const W=960,H=240,pad={l:46,r:20,t:16,b:30},iw=W-pad.l-pad.r,ih=H-pad.t-pad.b;
+  const totals=WEEKS.map((_,w)=>DATA.reduce((a,row)=>a+row[w],0));
+  const max=7,y=v=>pad.t+ih-(v/max)*ih,x=i=>pad.l+iw*(i/(WEEKS.length-1));
+  let s='';
+  for(let g=0;g<=max;g+=1){const yy=y(g);s+=`<line x1="${pad.l}" y1="${yy}" x2="${W-pad.r}" y2="${yy}" stroke="#EEF2F6"/><text x="${pad.l-8}" y="${yy+4}" text-anchor="end" font-size="11" fill="#94A3B8">${g}</text>`;}
+  s+=`<polyline fill="none" stroke="#0891B2" stroke-width="2" points="${totals.map((v,i)=>x(i)+','+y(v)).join(' ')}"/>`;
+  totals.forEach((v,i)=>{
+    s+=`<circle cx="${x(i)}" cy="${y(v)}" r="5" fill="#0891B2" stroke="#FCFCFB" stroke-width="2" data-tip="<b>${WEEKS[i]}</b><br>${fmt(v)} total variance"/>`;
+    s+=`<text x="${x(i)}" y="${y(v)-12}" text-anchor="middle" font-size="12" font-weight="${i===0||i===3?'600':'400'}" fill="#0F172A">${i===0||i===3?fmt(v):''}</text>`;
+    s+=`<text x="${x(i)}" y="${H-9}" text-anchor="middle" font-size="12" fill="#475569">${WEEKS[i]}</text>`;
+  });
+  s+=`<text x="${x(3)+2}" y="${y(totals[3])+22}" text-anchor="end" font-size="11.5" fill="#15803D" font-weight="600">−45% vs week 1</text>`;
+  svg.innerHTML=s;
+  svg.querySelectorAll('[data-tip]').forEach(el=>{el.addEventListener('mousemove',e=>showTip(e,el.dataset.tip));el.addEventListener('mouseleave',hideTip);});
+})();
+
+// SKU table
+const SKUS=[
+ ["Beef tenderloin","kg",118,131,"+13.0","3,120,000","Receiving","crit"],
+ ["Prawns U15","kg",74,81,"+7.0","1,890,000","Receiving","crit"],
+ ["Pour gin 750ml","btl",36,41,"+5.0","1,650,000","Unexplained","crit"],
+ ["Salmon fillet","kg",52,56,"+4.2","1,430,000","Portioning","warn"],
+ ["Chicken thigh","kg",210,224,"+14.0","980,000","Portioning","warn"],
+ ["Truffle oil 250ml","btl",9,12,"+3.0","870,000","Unexplained","crit"],
+ ["Avocado","kg",95,104,"+9.0","720,000","Waste (documented)","ok"],
+ ["Espresso beans","kg",38,41,"+3.0","540,000","Waste (documented)","ok"],
+ ["Cooking oil 18L","tin",14,15.5,"+1.5","525,000","Receiving","warn"],
+ ["Imported butter","kg",26,28,"+2.0","470,000","Portioning","warn"],
+];
+document.getElementById('skuRows').innerHTML=SKUS.map((r,i)=>
+ `<tr><td>${i+1}</td><td>${r[0]}</td><td>${r[1]}</td><td class="r">${r[2]}</td><td class="r">${r[3]}</td><td class="r">${r[4]} ${r[1]}</td><td class="r"><b>${r[5]}</b></td><td>${r[6]}</td><td><span class="flag ${r[7]}">${r[7]==='crit'?'Act now':r[7]==='warn'?'Watch':'Explained'}</span></td></tr>`).join('');
+</script>
+</body>
+</html>
