@@ -1,0 +1,237 @@
+{
+ "summary": "Legality hinges on founder status and sector. A B2B ops-services business (procurement/cost-control, revenue management, training, maintenance program management) mostly maps to low-risk KBLI codes (70209 management consulting; 81100 facilities support) needing only an NIB via OSS-RBA (now governed by PP 28/2025, which replaced PP 5/2021 in June 2025). Waste services (KBLI 38110/38120) and job training (KBLI 784xx) carry medium-high risk levels, verified standard certificates, environmental documents and regional permits. For an Indonesian citizen the venture is cheap and simple (PT Perorangan or local PT; the 0.5% final turnover tax survives for individuals/PT Perorangan but PP 20/2026 removed it for ordinary PT/CV from 22 April 2026). For a foreign founder, a compliant PT PMA requires >IDR 10bn investment commitment per KBLI (paid-up now IDR 2.5bn under BKPM Reg 5/2025) — far beyond a USD 10k budget — plus a work/investor KITAS. Nominee shareholding is void under Law 25/2007 Art. 33 and working on visit visas triggers deportation and up to 10-year bans (Law 63/2024), with active 2025-26 Bali enforcement sweeps. VAT registration is optional below IDR 4.8bn turnover; UU PDP 27/2022 fully applies to guest-data handling since October 2024.",
+ "requirements": [
+  {
+   "topic": "KBLI classification - management consulting",
+   "requirement": "KBLI 70209 (other management consultancy) covers procurement/cost-control, revenue-management and general advisory retainers. Classified LOW risk under OSS-RBA (NIB only, no further license) and 100% open to foreign ownership under the Positive Investment List (Perpres 10/2021 as amended by Perpres 49/2021).",
+   "applies_to": "Procurement/cost-control, revenue-management, general advisory models (both local PT and PT PMA)",
+   "source": "kbli.co.id setup guide; Cekindo KBLI guide; Putranto Alliance",
+   "source_url": "https://kbli.co.id/id/setup/consulting",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2025",
+   "notes": "One 2025 practice note reports Bali OSS/BKPM no longer accepts virtual-office addresses for new PMA registrations under 70209 - treat as UNVERIFIED practice signal; physical address advisable."
+  },
+  {
+   "topic": "KBLI classification - facilities/maintenance",
+   "requirement": "KBLI 81100 (combined facilities support) is reported 100% open to foreign shareholding and suits maintenance-program management without doing licensed construction work. Pure program-management/scheduling can also sit under 70209.",
+   "applies_to": "Maintenance program management model",
+   "source": "kbli.co.id; Emerhub classification page",
+   "source_url": "https://kbli.co.id/81100",
+   "status": "VERIFIED_SECONDARY",
+   "notes": "If the business self-performs MEP/electrical works, separate construction-services (SBU/SKK) licensing applies - not researched here."
+  },
+  {
+   "topic": "KBLI classification - waste services",
+   "requirement": "KBLI 38110 (non-hazardous waste collection) is NOT low risk: OSS shows medium-low to high risk depending on scale, requiring NIB plus Sertifikat Standar/izin, environmental document, and local-government operational permits. KBLI 38120 (hazardous/B3 waste) additionally needs KLHK (Ministry of Environment) permits and typically AMDAL - effectively out of reach for a 1-3 person startup. A 'waste compliance advisory' that does NOT physically haul waste can instead sit under 70209 consulting.",
+   "applies_to": "Waste/compliance service model",
+   "source": "izinku.co.id / sertifikasi.co.id / valprointertech KBLI 38110 pages; kbli.co.id 38120",
+   "source_url": "https://izinku.co.id/kbli/38110-pengumpulan-limbah-dan-sampah-tidak-berbahaya",
+   "status": "VERIFIED_SECONDARY",
+   "notes": "Advisory-only positioning avoids the licensing stack; physical hauling triggers it."
+  },
+  {
+   "topic": "Waste - regional permits (Bali)",
+   "requirement": "Private waste transport/management in Bali is additionally governed by regional rules: Bali Governor Regulation 47/2019 (source-separated waste management), Denpasar Perda 8/2023, Badung Perda 7/2013 - private operators generally need regency-level permits and/or cooperation agreements with the local waste authority (DLHK).",
+   "applies_to": "Waste/compliance service model if hauling or brokering hauling",
+   "source": "peraturan.bpk.go.id (Perda texts); dklh.baliprov.go.id (Pergub 47/2019); JDIH Denpasar",
+   "source_url": "https://jdih.denpasarkota.go.id/produk-hukum/peraturan-perundang-undangan/peraturan-daerah-kota-denpasar/peraturan-daerah-kota-denpasar-nomor-8-tahun-2023-tentang-penyelenggaraan-pengelolaan-sampah",
+   "status": "NEEDS_PROFESSIONAL_ADVICE",
+   "notes": "Regency practice (Badung vs Denpasar vs Gianyar) varies; confirm with DPMPTSP/DLHK before offering hauling."
+  },
+  {
+   "topic": "KBLI classification - training",
+   "requirement": "Private job-training providers (KBLI 78421-78429, e.g. 78429 covers K3, personal development, methodology training) are MEDIUM-HIGH risk: NIB plus a Standard Certificate verified by the Ministry of Manpower. For PMA, additional requirements include cooperation documents with an accredited training institution and registration of any special competency standards. Casual in-house workshops billed as consulting (70209) are commonly used to avoid this stack, but formal certificated training requires the LPK licensing.",
+   "applies_to": "Training service model",
+   "source": "Hukumonline klinik; OSS KBLI detail pages; Prolegal",
+   "source_url": "https://www.hukumonline.com/klinik/a/perizinan-berusaha-lembaga-pelatihan-kerja-swasta-lt663a21093bbba/",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2024"
+  },
+  {
+   "topic": "OSS-RBA licensing framework",
+   "requirement": "All models require an NIB (Business Identification Number) via oss.go.id. Risk-based licensing is now governed by PP 28/2025 (promulgated 5 June 2025, full OSS implementation from 5 October 2025), which revoked PP 5/2021, expanded covered sectors 16->23, and added SLAs plus fictitious-positive automatic approval.",
+   "applies_to": "All business types",
+   "source": "WIYASA Law; ARMA Law; Gaffar & Co; BDO; oss.go.id",
+   "source_url": "https://wiyasalaw.co.id/2025/09/08/indonesias-game-changing-government-regulation-no-28-of-2025-a-new-era-in-risk-based-business-licensing/",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2025-06-05",
+   "notes": "One source states OSS adopts the KBLI 2025 code table from mid-June 2026 - re-check current code numbering at registration."
+  },
+  {
+   "topic": "PT PMA capital",
+   "requirement": "PT PMA minimum total investment remains > IDR 10 billion per 5-digit KBLI per project location (excluding land/buildings), tracked via quarterly LKPM reporting. BKPM Regulation 5/2025 reduced minimum PAID-UP capital from IDR 10bn to IDR 2.5bn; remainder of the 10bn is an investment-realization commitment. Multiple KBLI codes multiply the commitment.",
+   "applies_to": "Foreign founder (PT PMA) for any model",
+   "source": "A&O Shearman; LMI Consultancy; Cekindo; ptpmaindonesia.com",
+   "source_url": "https://www.aoshearman.com/en/insights/risk-based-licensing-bkpm-regulation-5-2025-consolidates-and-clarifies-the-2021-regime",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2025",
+   "notes": "Could not fetch BKPM primary text (403); figure corroborated across 4+ independent advisory/law-firm sources. IDR 10bn is roughly USD 610k - incompatible with a USD 10k budget."
+  },
+  {
+   "topic": "Foreign work authorization (KITAS)",
+   "requirement": "A foreigner actively working in the venture needs either (a) E23 Work KITAS sponsored by an Indonesian-registered company, requiring RPTKA approval and DKP-TKA levy of USD 100/month (USD 1,200/yr), or (b) E28A Investor KITAS, which requires personal shareholding of at least IDR 10 billion in a PT PMA and a Director/Commissioner seat (exempt from RPTKA/DKP-TKA). Governed by Permenkumham 22/2023 as amended by 11/2024 and 3/2025.",
+   "applies_to": "Foreign founder or foreign staff, all models",
+   "source": "Emerhub; XPND; Kusuma Law Firm; employsome",
+   "source_url": "https://emerhub.com/indonesia/apply-investor-kitas/",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2025"
+  },
+  {
+   "topic": "Illegal work on visit visas",
+   "requirement": "Working (even unpaid, even remotely for the venture) on a tourist visa, VOA, or business visit visa is illegal. Immigration Law 63/2024 raised entry bans to up to 10 years (extendable another 10); 2025-26 Bali enforcement includes unannounced sweeps of coworking spaces/villas and social-media-tip-driven inspections. E33G remote-worker KITAS explicitly prohibits earning from any Indonesian entity or selling services to local clients - it cannot be used to run a Bali-facing B2B service.",
+   "applies_to": "Foreign founder, all models",
+   "source": "PNB Immigration Law Firm; Bali Business Consulting; Emerhub E33G guide; Fragomen",
+   "source_url": "https://www.pnbimmigrationlawfirm.com/deportation-from-indonesia-reentry-ban-2025/",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2025"
+  },
+  {
+   "topic": "Nominee prohibition",
+   "requirement": "Nominee shareholding agreements (local holding shares 'on behalf of' a foreigner) are expressly prohibited and null-and-void under Law 25/2007 on Investment, Article 33(1)-(2), reinforced by Law 40/2007 Art. 48; the beneficial owner has no legal standing, and false-document exposure under Criminal Code Art. 263 is possible.",
+   "applies_to": "Foreign founder considering a 'local PT with side agreement' - all models",
+   "source": "Kusuma Law Firm; BP Lawyers; ASEAN Briefing (statute: Law 25/2007, available at peraturan.bpk.go.id)",
+   "source_url": "https://kusumalawfirm.com/article/legal-risks-of-nominee-shareholder-arrangements-in-indonesia/",
+   "status": "VERIFIED_SECONDARY"
+  },
+  {
+   "topic": "Corporate income tax",
+   "requirement": "Standard CIT is a flat 22% on net taxable income. Article 31E: resident companies with gross turnover <= IDR 50bn get a 50% rate reduction on the portion of taxable income attributable to the first IDR 4.8bn of turnover (effective ~11% on that slice).",
+   "applies_to": "Any PT (local or PMA) above the final-tax regime",
+   "source": "PwC Tax Summaries Indonesia",
+   "source_url": "https://taxsummaries.pwc.com/indonesia/corporate/taxes-on-corporate-income",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2025-2026"
+  },
+  {
+   "topic": "0.5% final tax (PP 55/2022 as amended by PP 20/2026)",
+   "requirement": "PP 55/2022 gave businesses with turnover <= IDR 4.8bn a 0.5% final tax on gross turnover (PT: 3 years, CV/firma/koperasi: 4 years; individuals: first IDR 500m exempt). PP 20/2026 (effective 22 April 2026) narrowed eligibility to individual taxpayers (now without time limit), PT Perorangan (single-person companies) and cooperatives - ordinary PTs and CVs are EXCLUDED, and 'independent professional services' (consultants, lawyers, trainers, etc.) are excluded as pekerjaan bebas. A new ordinary PT (local or PMA) should therefore budget for normal CIT with Art. 31E relief, not 0.5%.",
+   "applies_to": "All models; decisive for local-founder structure choice",
+   "source": "pajak.go.id articles on PP 20/2026; Hukumonline; Ortax; CNBC Indonesia; Kemenkeu opini",
+   "source_url": "https://www.pajak.go.id/en/node/119950",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2026-04-22",
+   "notes": "pajak.go.id/kemenkeu pages corroborate but full official text not fetched (403 via proxy); confirm transition rules for PTs already in the regime with a tax advisor."
+  },
+  {
+   "topic": "VAT / PPN",
+   "requirement": "PKP (VAT-collector) registration is mandatory only once gross turnover exceeds IDR 4.8bn/fiscal year (PMK 197/2013); below that it is optional. Statutory VAT rate is 12% from 1 Jan 2025, but PMK 131/2024 sets the tax base at 11/12 of the sales value for non-luxury goods/services, keeping the EFFECTIVE rate at 11% for B2B services; the full 12% applies only to defined luxury goods. B2B hotel clients generally prefer PKP vendors that can issue faktur pajak.",
+   "applies_to": "All models",
+   "source": "EY Indonesia Tax Alert on PMK 131/2024; RSM Indonesia; LMI",
+   "source_url": "https://www.ey.com/en_id/technical/tax-alerts/pmk-131-new-calculation-of-vat-payable",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2025-01"
+  },
+  {
+   "topic": "Minimum wage Bali 2026",
+   "requirement": "Effective 1 Jan 2026: UMP Bali IDR 3,207,459/month (+7.04% vs 2025's IDR 2,996,561); UMK Badung IDR 3,791,002.57 (+7.2% vs 2025's IDR 3,534,338.88) - highest in Bali and the relevant rate for Seminyak/Canggu/Nusa Dua operations. Denpasar and other regencies have their own (lower) UMK.",
+   "applies_to": "All models employing staff in Badung/Denpasar",
+   "source": "Kompas; Antara Bali; Databoks (Governor decrees)",
+   "source_url": "https://databoks.katadata.co.id/en/employment/statistics/69533224de5da/2026-minimum-wages-in-bali-badung-regency-is-the-highest",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2026-01-01"
+  },
+  {
+   "topic": "BPJS social security",
+   "requirement": "Mandatory enrollment of employees: BPJS Kesehatan 5% of wages (4% employer / 1% employee, wage cap IDR 12,000,000). BPJS Ketenagakerjaan: JHT 5.7% (3.7% employer / 2% employee), JKK 0.24%-1.74% employer (0.24% for low-risk services), JKM 0.3% employer, JP 3% (2% employer / 1% employee, wage cap IDR 10,547,400 from March 2025). Employer add-on cost for an office-services firm is roughly 10-11% of payroll.",
+   "applies_to": "All models with employees",
+   "source": "InCorp; Procapita; XPND BPJS guides",
+   "source_url": "https://indonesia.incorp.asia/blogs/bpjs-indonesia/",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2025"
+  },
+  {
+   "topic": "UU PDP data protection",
+   "requirement": "Law 27/2022 (UU PDP) has been fully enforceable since 17 Oct 2024. A service provider processing hotel-guest or client-employee personal data (e.g. revenue-management systems ingesting PMS/booking data) is a data controller/processor: lawful basis, purpose limitation, security measures, breach notification, data-subject rights, processor contracts; DPO required for large-scale/systematic monitoring or sensitive data. Sanctions up to 2% of annual revenue plus criminal provisions (up to 6 years). Enforcement currently sits with Komdigi; the dedicated PDP agency is still being established (target 2026).",
+   "applies_to": "Revenue-management and any model touching guest PII",
+   "source": "DLA Piper Data Protection Laws of the World; ASEAN Briefing; ABNR",
+   "source_url": "https://www.dlapiperdataprotection.com/index.html?t=law&c=ID",
+   "status": "VERIFIED_SECONDARY",
+   "pub_date": "2025-2026"
+  },
+  {
+   "topic": "Food safety - SLHS",
+   "requirement": "If the venture handles/prepares food (e.g. procurement service extending into catering, or training kitchens producing food for sale under KBLI 56290 jasa boga), an SLHS (Sertifikat Laik Higiene Sanitasi) from the local health office via OSS is required: lab tests (water, food samples, equipment, food-handler swabs), hygiene-sanitation (HSM) training certificates for owner and handlers, site inspection; valid 3 years. Pure procurement brokering without physical food handling does not trigger it.",
+   "applies_to": "Procurement model only if physically handling food; training model if running food-production training with sales",
+   "source": "Kemenkes TPM portal; sippn.menpan.go.id service standard; legalitas.org",
+   "source_url": "https://tpm.kemkes.go.id/rbi/web/",
+   "status": "VERIFIED_SECONDARY"
+  },
+  {
+   "topic": "Environmental permits",
+   "requirement": "Under PP 22/2021 environmental approval is a prerequisite to business licensing, tiered by impact: SPPL (self-declaration, automatic in OSS) for low-impact office-based services - which covers consulting/revenue-management/training models; UKL-UPL for medium impact (e.g. waste transfer/depot operations); AMDAL for high impact (waste treatment facilities). OSS assigns the instrument automatically from KBLI + scale data.",
+   "applies_to": "All models; SPPL for office-based, UKL-UPL/AMDAL if physical waste operations",
+   "source": "CRPG explainers on PP 22/2021; Cekindo; SSEK",
+   "source_url": "https://crpg.info/sppl-explained-indonesias-simplified-environmental-compliance-for-low-impact-business-activities-under-pp-22-2021/",
+   "status": "VERIFIED_SECONDARY"
+  },
+  {
+   "topic": "LKPM investment reporting",
+   "requirement": "PMA companies (and non-small local companies) must file quarterly LKPM investment-realization reports through OSS; the IDR 10bn PMA commitment is monitored against these filings, and non-reporting triggers warnings/sanctions.",
+   "applies_to": "PT PMA (all models); larger local PTs",
+   "source": "kbli.co.id; ptpmaindonesia.com; BKPM Reg 5/2025 commentary",
+   "source_url": "https://ptpmaindonesia.com/pt-pma-capital-requirements/",
+   "status": "VERIFIED_SECONDARY"
+  },
+  {
+   "topic": "Labor supply / outsourcing (KBLI 78xxx)",
+   "requirement": "If the model evolves into placing/supplying workers into hotels (alih daya), that is KBLI 78101/78300 - medium-high risk, Standard Certificate verified by Ministry of Manpower, and subject to outsourcing rules under the Job Creation regime. Open to PMA in principle but with the full IDR 10bn/KBLI commitment. A managed-service model where staff remain employed by the provider and deliver a defined service output is the cleaner framing but the outsourcing rules can still bite - get advice before staffing-heavy designs.",
+   "applies_to": "Any model that stations personnel inside client hotels",
+   "source": "SSEK; Conventus Law; kbli.co.id 78300",
+   "source_url": "https://ssek.com/blog/setting-up-a-foreign-owned-outsourcing-company-in-indonesia/",
+   "status": "VERIFIED_SECONDARY"
+  }
+ ],
+ "structure_options": [
+  {
+   "option": "PT Perorangan (single-person limited company)",
+   "who_can_use": "Indonesian citizen only (1 founder, 17+, one per person per year); micro/small criteria - capital <= IDR 5bn",
+   "capital_requirement": "No minimum; founder sets capital (micro <= IDR 1bn / small IDR 1-5bn); no notarial deed needed - registration cost is trivial (well under USD 100 + NIB free)",
+   "pros": "Cheapest and fastest legal wrapper; limited liability; under PP 20/2026 retains the 0.5% final turnover tax (individuals now without time limit); fits the USD 10k budget with room to spare",
+   "cons": "Cannot have a foreign shareholder ever (conversion to ordinary PT required to take investment); credibility with corporate hotel clients may be lower; must convert once it outgrows small-business criteria; cannot sponsor a foreign worker in practice"
+  },
+  {
+   "option": "Ordinary local PT (PMDN)",
+   "who_can_use": "Two or more Indonesian shareholders (100% Indonesian-owned)",
+   "capital_requirement": "Authorized capital freely determined by founders (post-Omnibus), min 25% paid up; setup via notary + OSS typically USD 300-1,000 in fees",
+   "pros": "Full access to all KBLI codes including licensed ones (waste, training LPK); can contract with international hotel groups; can in principle sponsor an E23 work KITAS for a foreign hire; no FDI capital floor",
+   "cons": "PP 20/2026 removed the 0.5% final-tax option for ordinary PTs from 22 Apr 2026 - normal bookkeeping and 22% CIT (with Art. 31E ~11% on first IDR 4.8bn slice) applies; more compliance (notary, articles, annual GMS); any disguised foreign beneficial ownership is a void nominee structure"
+  },
+  {
+   "option": "PT PMA (foreign direct investment company)",
+   "who_can_use": "Foreign founder (1-100% foreign shareholding) in KBLI codes open on the Positive Investment List (70209, 81100 are 100% open; 38xxx/784xx open but heavily licensed)",
+   "capital_requirement": "Investment plan > IDR 10bn (~USD 610k) per 5-digit KBLI per location (excl. land/buildings); paid-up minimum IDR 2.5bn (~USD 152k) per BKPM Reg 5/2025; quarterly LKPM reporting against the commitment",
+   "pros": "Only fully legal vehicle for foreign ownership and control; enables E28A Investor KITAS (if IDR 10bn personal shares) or E23 Work KITAS self-sponsorship; 100% ownership available for the consulting/facilities codes",
+   "cons": "Categorically incompatible with a <= USD 10,000 budget - the paid-up floor alone is ~15x the budget; multi-KBLI models multiply the commitment; Bali reportedly no longer accepts virtual-office addresses for new consulting PMAs (unverified practice note)"
+  },
+  {
+   "option": "Foreign founder without own entity (interim/alternative paths)",
+   "who_can_use": "Foreign founder unwilling/unable to fund a PT PMA",
+   "capital_requirement": "None locally, but no local legal operating capacity either",
+   "pros": "Legally clean options exist: (1) be employed by an existing licensed Indonesian company (client or partner sponsors E23 KITAS with RPTKA + USD 1,200/yr DKP-TKA); (2) remain offshore and license IP/playbooks to a genuinely Indonesian-owned PT that operates locally, with arm's-length contracts; (3) E33G remote-worker KITAS to reside in Bali while serving ONLY non-Indonesian clients",
+   "cons": "Option 2 means no equity control and real counterparty risk (and must not shade into a nominee arrangement); E33G cannot invoice a single Indonesian hotel; any hands-on work in Bali without a work-authorizing KITAS is deportable regardless of where revenue lands"
+  }
+ ],
+ "red_flags": [
+  "Nominee shareholding: putting shares in an Indonesian name 'on behalf of' a foreign founder is expressly void under Law 25/2007 Art. 33; the foreigner has zero enforceable rights and faces false-statement criminal exposure. This is the single most common illegal structure in Bali SMEs - do not use it, including 'loan agreement + share pledge' dressings, which courts have unwound.",
+  "Working on tourist/VOA/business visit visas: pitching clients, managing staff, or delivering services in Bali without a work-authorizing KITAS is deportable; Law 63/2024 allows re-entry bans up to 10 years (extendable), and 2025-26 immigration sweeps in Bali specifically target foreigners offering unlicensed services (tip-offs and social media monitored).",
+  "Using the E33G remote-worker visa while serving Bali hotels: E33G prohibits receiving income from any Indonesian entity - invoicing local hospitality clients on it is a visa violation even if billed offshore.",
+  "Operating in licensed sectors on a bare NIB: physically collecting/hauling waste (KBLI 38110/38120) without the verified Standard Certificate, environmental document, and regency permits, or running certificated training without Ministry-of-Manpower-verified LPK licensing, is unlicensed operation subject to administrative shutdown under PP 28/2025's sanction toolkit.",
+  "Hazardous (B3) waste handling of any kind - used cooking oil is a gray zone but B3 streams (batteries, chemicals, clinical) require KLHK permits and are not feasible for this venture size; do not 'informally' take them from hotel clients.",
+  "Misusing the 0.5% final tax after PP 20/2026: an ordinary PT (local or PMA) continuing to self-assess 0.5% final tax after 22 April 2026 is non-compliant; consultants' independent professional income is also excluded as pekerjaan bebas.",
+  "Paying staff below UMK Badung (IDR 3,791,002.57/month in 2026) or skipping BPJS enrollment - both are enforceable employer violations and common inspection findings.",
+  "Handling hotel guest PII (PMS exports, booking data) without UU PDP basics (lawful basis, processor agreement, security, breach response) - enforceable since Oct 2024 with sanctions up to 2% of annual revenue.",
+  "Understating the PMA investment plan or filing cosmetic LKPM reports to 'meet' the IDR 10bn commitment - BKPM cross-checks and can revoke licenses."
+ ],
+ "evidence_gaps": [
+  "Primary regulation texts could not be fetched directly (pajak.go.id, BKPM, A&O Shearman pages returned 403 via the proxy); key figures (BKPM Reg 5/2025 IDR 2.5bn paid-up; PP 20/2026 eligibility) are corroborated across 4+ independent advisory/law-firm sources but should be confirmed against peraturan.bpk.go.id texts by counsel.",
+  "PP 20/2026 transition rules for ordinary PTs that were already inside their 3-year 0.5% window before 22 April 2026 were not confirmed - material to a local-PT structure formed in 2024-2025.",
+  "Exact KBLI mapping for a procurement/cost-control managed service (70209 vs 82110 office administrative services vs a trading code if the provider takes title to goods) was not verified; taking title to F&B supplies would pull in wholesale-trade KBLI 46xxx with different rules.",
+  "Whether a small LOCAL PT can sponsor an E23 Work KITAS in practice (informal DPMPTSP/Manpower minimum-capital expectations for sponsor companies, often cited around IDR 1bn+ paid-up) was not verified.",
+  "Precise current OSS risk level for KBLI 38110 at micro/small scale in Bali (sources ranged from medium-low to high depending on scale/location) and the concrete Badung/Denpasar procedure for private waste-transporter permits/cooperation agreements need local confirmation.",
+  "2026 UMK figures were confirmed for Badung and the provincial UMP only; Denpasar/Gianyar/Tabanan exact UMK values were not collected.",
+  "The reported Bali ban on virtual-office addresses for new consulting PMA registrations is from a single secondary source (kbli.co.id) - UNVERIFIED.",
+  "Possible KBLI 2020 -> KBLI 2025 code migration in OSS from mid-June 2026 (one secondary source) was not verified and could change code numbers cited here.",
+  "No 2026-specific check on whether the PMK 131/2024 effective-11% VAT mechanism has been further amended after early 2025.",
+  "The new 2025 investment rules flagged by Herbert Smith Freehills Kramer ('New Indonesian Investment Rules 2025') were not reviewed in detail for any changes to the Positive Investment List treatment of the relevant KBLI codes."
+ ]
+}

@@ -67,4 +67,38 @@ in this project.
 
 ---
 
+---
+
+## D-004 — Phase 1 evidence collection completed and quota-verified
+
+**Date:** 2026-07-13
+**Method:** 14 agents (9 research lanes incl. wildcard, 1 completeness critic,
+4 gap-fill agents), ~620 live web searches/fetches, ~1.23M tokens.
+
+**Results vs spec quotas:**
+- 156 unique pain signals collected (quota ≥60) → `research_evidence.csv` / `pain_signals.csv`
+- 109 flagged operator-side (quota ≥20)
+- 10 distinct source categories (quota ≥3): job ads, industry associations,
+  government/official, news media, academic, forums, supplier sites, software
+  review sites, operator interviews/blogs, OTA/review platforms
+- Areas covered: all six named clusters + East Bali (Amed/Candidasa), North Bali
+  (Lovina/Buleleng), Nusa Penida/Lembongan (justified by evidence found there)
+- Confidence mix: 61 HIGH, 87 MEDIUM, 6 LOW, 2 UNVERIFIED (labeled per spec)
+- 145 competitor/substitute records → `research/competitors_phase1.csv`
+
+**Critic verdict:** PASS_WITH_GAPS. Critic flagged ~13 semantically near-duplicate
+signals (e.g. villa discount spiral recorded twice; Suwung landfill closure recorded
+with conflicting dates across two lanes). Even discounting all 13, quotas hold
+(143 ≥ 60). The conflicting Suwung dates are carried into Phase 3 validation as an
+open verification item rather than silently reconciled. Critic's four gap requests
+(willingness-to-pay pricing evidence; under-covered segments; East/North Bali;
+operator payment evidence) were executed as gap-fill agents before closing the phase.
+
+**Storage decision:** raw agent JSON archived at `research/phase1_raw.json` for
+traceability; downstream agents consume `research/lane_summaries.md` (digest),
+`pain_signals.csv`, and `research/competitors_phase1.csv` by reading files rather
+than receiving pasted context, to keep evidence verbatim and auditable.
+
+---
+
 (Entries continue as the project progresses.)
