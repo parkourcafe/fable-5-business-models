@@ -280,4 +280,39 @@ recommendation; the winner and all base-case numbers stand.
 
 ---
 
+## D-011 — Post-delivery strategic layer: reverse lead magnets + wedge addendum
+
+**Date:** 2026-07-13 (follow-on work after the base project passed DoD)
+At the user's direction, two strategic layers were added on top of the validated
+base case (which remains authoritative and unchanged):
+
+1. **Reverse lead magnets** (`lead_magnet/`): a free funnel that precedes the paid
+   audit, directly relaxing the cold-outreach weakness (D-001). Two self-contained,
+   offline artifacts: `index.html` (Leakage Self-Check — quantifies estimated
+   leakage in the owner's own rupiah) and `menu_margin_xray.html` (Menu Margin
+   X-Ray — works from the venue's own menu, the stronger "you built this for me"
+   reverse magnet). Both are labeled ESTIMATES (category benchmarks, not the
+   venue's real recipes) to preserve the project's honesty discipline; the paid
+   audit remains what turns estimates into measured numbers. Playbook + cold-email
+   sequence in `lead_magnet/README.md`.
+
+2. **Wedge → data → AI-platform addendum** (`strategy_addendum_wedge_to_platform.md`
+   + `financial_model_wedge.xlsx`): reframes the service as Phase 1 of a larger
+   play — earn trust, accumulate a cross-venue cost dataset, then (gated on demand)
+   build a benchmarking layer and AI modules. Explicitly does NOT project platform
+   revenue (that would be the "platform before demand" anti-pattern); phases 2–3 are
+   governed optionality with go/no-go signals. The one honestly quantifiable change
+   — warm distribution via an existing ecosystem + the lead-magnet funnel — is
+   modeled: **ColdBase $39,174 → WarmDist $64,515 founder cash over 24 months
+   (+$25,341 / ≈65%), after a modeled 10% channel rev-share**, breakeven month 4 vs
+   5, 16 vs 8 clients by m24. Python-verified; the base workbook is left untouched
+   for comparison. The addendum also flags the independence tension (bundling into a
+   venue-facing parent erodes the neutrality that IS the product) with mitigations.
+
+These are strategic overlays; the base recommendation and all base-case numbers
+stand exactly as validated. Guardrails unchanged: nothing published/deployed/
+contacted, no spend, no paid APIs.
+
+---
+
 (End of log.)
