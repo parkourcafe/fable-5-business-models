@@ -219,4 +219,20 @@ CSS-level identity (palette + wordmark), landing page copy, no logo iterations.
 
 ---
 
+## D-009 — Financial model built; upside reconciled downward
+
+**Date:** 2026-07-13
+`financial_model.xlsx` implements the C-03 dossier cases with all red-team
+corrections (controller pay Rp9.6M loaded; converting clients pay the audit fee
+once with setup credited — no double-counted one-time revenue; downside honors
+the kill-switch with a pilot refund and month-12 wind-down). Computed outputs
+(Python-verified, since spreadsheet formulas aren't evaluated at build time):
+Base **$39,174** / Upside **$64,569** / Downside **−$3,968** founder cash over
+24 months; cumulative breakeven month 5 (base) / 4 (upside). The dossier's
+$74.7k upside was reduced ~$10k by the corrections; all project documents now
+cite the model figures. The winner still clears every gate with wide margin
+(base ≈ 4x the $10k budget in 24-month founder cash; floor ≈ −$4k).
+
+---
+
 (Entries continue as the project progresses.)
