@@ -280,21 +280,19 @@ recommendation; the winner and all base-case numbers stand.
 
 ---
 
-## D-011 — Post-delivery strategic layer: reverse lead magnets + wedge addendum
+## D-012 — Second reverse lead magnet + wedge→platform strategic addendum
 
-**Date:** 2026-07-13 (follow-on work after the base project passed DoD)
-At the user's direction, two strategic layers were added on top of the validated
+**Date:** 2026-07-13 (follow-on after D-011's first lead magnet)
+Extends D-011 with two further strategic-overlay layers on top of the validated
 base case (which remains authoritative and unchanged):
 
-1. **Reverse lead magnets** (`lead_magnet/`): a free funnel that precedes the paid
-   audit, directly relaxing the cold-outreach weakness (D-001). Two self-contained,
-   offline artifacts: `index.html` (Leakage Self-Check — quantifies estimated
-   leakage in the owner's own rupiah) and `menu_margin_xray.html` (Menu Margin
-   X-Ray — works from the venue's own menu, the stronger "you built this for me"
-   reverse magnet). Both are labeled ESTIMATES (category benchmarks, not the
-   venue's real recipes) to preserve the project's honesty discipline; the paid
-   audit remains what turns estimates into measured numbers. Playbook + cold-email
-   sequence in `lead_magnet/README.md`.
+1. **Second reverse lead magnet** (`lead_magnet/menu_margin_xray.html`): the
+   stronger "you built this for me" variant — Menu Margin X-Ray works from the
+   venue's own menu (per-dish food-cost/margin estimate, margin-killers vs hidden
+   heroes) rather than manual inputs. Labeled an ESTIMATE (category benchmarks,
+   not the venue's real recipes); routes to the paid audit for the measured number.
+   Cold-email sequence added to `lead_magnet/README.md`. (The first magnet, the
+   Leakage Self-Check, was logged in D-011.)
 
 2. **Wedge → data → AI-platform addendum** (`strategy_addendum_wedge_to_platform.md`
    + `financial_model_wedge.xlsx`): reframes the service as Phase 1 of a larger
