@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu Margin X-Ray — TrueCount Bali</title>
+<style>
+  :root{--brand:#0891B2;--deep:#0E7490;--ink:#0F172A;--ink2:#475569;--muted:#64748B;--paper:#FCFCFB;--card:#fff;--line:#E2E8F0;--amber:#D97706;--good:#15803D;--warn:#B45309;--crit:#B91C1C}
+  *{box-sizing:border-box;margin:0}
+  body{font:16px/1.6 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+  .draft{background:#FEF3C7;color:#92400E;text-align:center;font-size:12.5px;padding:6px}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(135deg,#0E7490,#123E4A);color:#fff;padding:32px 0}
+  .logo{font-weight:800;font-size:18px}.logo span{color:#67E8F9}
+  .logo small{display:block;font-size:10.5px;font-weight:600;color:#A5D8E2;letter-spacing:.08em;text-transform:uppercase}
+  h1{font-size:clamp(23px,4vw,32px);line-height:1.15;letter-spacing:-.02em;margin:14px 0 8px}
+  header p{color:#CFFAFE;max-width:64ch;font-size:15.5px}
+  main{padding:24px 0 70px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 6px 24px rgba(15,23,42,.05)}
+  h2{font-size:18px;margin-bottom:4px}
+  .hint{color:var(--muted);font-size:13px;margin-bottom:12px}
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+  input[type=text],input[type=number],select{padding:9px 11px;border:1px solid var(--line);border-radius:8px;font-size:14.5px;font-family:inherit}
+  input.venue{font-size:16px;font-weight:600;padding:10px 13px;width:min(360px,100%)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th{text-align:left;color:var(--muted);font-size:12px;font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}
+  td{padding:5px 8px;border-bottom:1px solid #F1F5F9;vertical-align:middle}
+  td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+  .row-dish{width:38%} .row-dish input{width:100%}
+  .row-cat select{width:100%}
+  .row-price input{width:120px;text-align:right}
+  .del{background:none;border:none;color:var(--muted);cursor:pointer;font-size:16px}
+  .btn{display:inline-block;background:var(--brand);color:#fff;border:none;font-weight:700;font-size:15px;padding:11px 20px;border-radius:9px;cursor:pointer}
+  .btn.big{font-size:16px;padding:14px 26px;margin-top:12px}
+  .btn.ghost{background:transparent;color:var(--deep);border:1.5px solid var(--deep)}
+  .btn.link{background:none;color:var(--deep);border:none;font-weight:600;cursor:pointer;padding:6px 4px;font-size:13.5px}
+  #result{display:none}
+  .insights{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:6px 0 4px}
+  .ins{background:#F8FAFC;border:1px solid var(--line);border-radius:11px;padding:14px 16px}
+  .ins .k{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .ins .v{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:2px}
+  .ins .d{font-size:12.5px;color:var(--ink2);margin-top:3px}
+  .flag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:10px;white-space:nowrap}
+  .flag.crit{background:#FEE2E2;color:var(--crit)}.flag.warn{background:#FEF3C7;color:var(--warn)}.flag.ok{background:#DCFCE7;color:var(--good)}
+  .cta{background:#0E7490;color:#fff;border-radius:14px;padding:22px}
+  .cta h2{color:#fff}.cta p{color:#CFFAFE;font-size:14.5px;margin:6px 0 4px;max-width:64ch}
+  .disclaimer{font-size:12px;color:var(--muted);margin-top:14px;line-height:1.5}.disclaimer b{color:var(--ink2)}
+  .foot{border-top:1px solid var(--line);margin-top:32px;padding:20px 0;color:var(--muted);font-size:12.5px}
+  a{color:var(--deep)}
+  @media print{.draft,header,#builder,.cta,.foot,.del,.btn.link{display:none}#result{display:block!important}}
+</style>
+</head>
+<body>
+<div class="draft">DRAFT — local build for validation. Not published; a real reverse-magnet would auto-load the venue's menu from a link.</div>
+<header><div class="wrap">
+  <div class="logo">True<span>Count</span> Bali<small>Independent F&amp;B Cost Control</small></div>
+  <h1>Menu Margin X-Ray</h1>
+  <p>We estimate the food cost and gross margin of every dish on your menu, then flag the ones quietly eating your profit — and the hidden heroes you should be pushing. Built from your menu. 60 seconds. Free.</p>
+</div></header>
+
+<main class="wrap">
+
+  <div class="card" id="builder">
+    <div class="toolbar">
+      <input type="text" class="venue" id="venue" placeholder="Venue name (e.g. Pantai Contoh Beach Club)" value="Pantai Contoh Beach Club">
+    </div>
+    <p class="hint">In the live version we auto-load your menu from a GoFood / website link. For this demo, a sample beach-club menu is pre-filled — edit prices, categories, or add your own dishes.</p>
+    <table>
+      <thead><tr><th class="row-dish">Dish</th><th class="row-cat">Category</th><th class="row-price r">Menu price (Rp)</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div style="margin-top:10px">
+      <button class="btn link" id="add">+ Add dish</button>
+      <button class="btn link" id="sample">↺ Reset to sample menu</button>
+    </div>
+    <button class="btn big" id="run">Run the margin x-ray →</button>
+  </div>
+
+  <div id="result">
+    <div class="card">
+      <h2 id="rTitle">Margin x-ray</h2>
+      <p class="hint">Estimated using category food-cost benchmarks for Bali venues. Sorted worst margin first.</p>
+      <div class="insights" id="insights"></div>
+      <table style="margin-top:10px">
+        <thead><tr><th>Dish</th><th>Category</th><th class="r">Price</th><th class="r">Est. food cost</th><th class="r">Margin</th><th class="r">Margin %</th><th>Flag</th></tr></thead>
+        <tbody id="rrows"></tbody>
+      </table>
+      <p class="disclaimer" id="method"></p>
+    </div>
+
+    <div class="card cta">
+      <h2>This is an estimate from your menu. The leak is bigger than the menu shows.</h2>
+      <p>Menu margin is only the theoretical picture. The money actually walks out through over-portioning, receiving short-weights, waste and bar shrinkage — none of which a menu reveals. Our <b style="color:#fff">30-day Leakage Audit</b> (Rp 7.5M, fixed, prepaid, credited if you continue) measures your real food cost per dish and finds the gap, in rupiah, in your kitchen.</p>
+      <a class="btn" href="../one_page_pilot_offer.html">See the 30-day audit →</a>
+      <a class="btn ghost" style="color:#fff;border-color:#67E8F9" href="index.html">Try the Leakage Self-Check →</a>
+    </div>
+  </div>
+
+  <div class="foot">
+    TrueCount Bali · Independent F&amp;B Cost Control · Canggu — Seminyak — Uluwatu · Free educational estimate from category benchmarks, not your real recipes and not a savings promise. Methodology in <a href="README.md">lead_magnet/README.md</a>. Draft — not deployed.
+  </div>
+</main>
+
+<script>
+// Category -> typical Bali food-cost % (mid-band). Editable per row via the dropdown.
+const CATS={
+ 'Beef / steak':0.40,'Seafood / prawns':0.38,'Poultry / pork':0.32,'Pasta / risotto':0.22,
+ 'Pizza':0.25,'Burger / sandwich':0.33,'Salad / bowl':0.28,'Small plate / side':0.26,
+ 'Dessert':0.20,'Cocktail':0.24,'Wine (glass)':0.40,'Beer / soft':0.22};
+const SAMPLE=[
+ ['Wagyu striploin 200g','Beef / steak',385000],
+ ['Grilled tiger prawns','Seafood / prawns',245000],
+ ['Truffle tagliatelle','Pasta / risotto',165000],
+ ['Margherita pizza','Pizza',115000],
+ ['Wagyu smash burger','Burger / sandwich',145000],
+ ['Poke bowl','Salad / bowl',135000],
+ ['Sunset spritz','Cocktail',135000],
+ ['Espresso martini','Cocktail',145000],
+ ['House red (glass)','Wine (glass)',110000],
+ ['Bintang','Beer / soft',55000],
+ ['Chocolate fondant','Dessert',95000]];
+const fmt=n=>'Rp '+Math.round(n).toLocaleString('en-US');
+const pct=n=>(n*100).toFixed(0)+'%';
+const rowsEl=document.getElementById('rows');
+
+function optionHtml(sel){return Object.keys(CATS).map(c=>`<option${c===sel?' selected':''}>${c}</option>`).join('');}
+function addRow(name='',cat='Small plate / side',price=''){
+  const tr=document.createElement('tr');
+  tr.innerHTML=`<td class="row-dish"><input type="text" value="${name.replace(/"/g,'&quot;')}" placeholder="Dish name"></td>
+    <td class="row-cat"><select>${optionHtml(cat)}</select></td>
+    <td class="row-price r"><input type="number" inputmode="numeric" value="${price}" placeholder="0"></td>
+    <td><button class="del" title="remove">✕</button></td>`;
+  tr.querySelector('.del').addEventListener('click',()=>tr.remove());
+  rowsEl.appendChild(tr);
+}
+function loadSample(){rowsEl.innerHTML='';SAMPLE.forEach(s=>addRow(...s));}
+document.getElementById('add').addEventListener('click',()=>addRow());
+document.getElementById('sample').addEventListener('click',loadSample);
+loadSample();
+
+document.getElementById('run').addEventListener('click',()=>{
+  const venue=document.getElementById('venue').value.trim()||'your venue';
+  const data=[];
+  rowsEl.querySelectorAll('tr').forEach(tr=>{
+    const name=tr.querySelector('.row-dish input').value.trim();
+    const cat=tr.querySelector('.row-cat select').value;
+    const price=+tr.querySelector('.row-price input').value||0;
+    if(name&&price>0){const fc=CATS[cat];const cost=price*fc;data.push({name,cat,price,fc,cost,margin:price-cost,mpct:1-fc});}
+  });
+  if(!data.length){alert('Add at least one dish with a price.');return;}
+  data.sort((a,b)=>a.mpct-b.mpct); // worst margin first
+
+  const blended=data.reduce((s,d)=>s+d.cost,0)/data.reduce((s,d)=>s+d.price,0);
+  const killers=data.filter(d=>d.fc>=0.35);
+  const heroes=[...data].sort((a,b)=>b.mpct-a.mpct).filter(d=>d.fc<=0.26).slice(0,5);
+  const worst=data[0];
+
+  document.getElementById('rTitle').textContent='Margin x-ray — '+venue;
+  document.getElementById('insights').innerHTML=`
+    <div class="ins"><div class="k">Blended menu food cost</div><div class="v" style="color:${blended>0.32?'var(--crit)':'var(--good)'}">${pct(blended)}</div><div class="d">theoretical, price-weighted across ${data.length} items</div></div>
+    <div class="ins"><div class="k">Margin killers (food cost ≥35%)</div><div class="v" style="color:var(--crit)">${killers.length}</div><div class="d">${killers.slice(0,3).map(d=>d.name).join(', ')||'none'}</div></div>
+    <div class="ins"><div class="k">Push these heroes</div><div class="v" style="color:var(--good)">${heroes.length}</div><div class="d">${heroes.slice(0,3).map(d=>d.name).join(', ')||'none'}</div></div>`;
+
+  document.getElementById('rrows').innerHTML=data.map(d=>{
+    const f=d.fc>=0.35?'crit':d.fc>=0.30?'warn':'ok';
+    const lbl=f==='crit'?'Margin killer':f==='warn'?'Watch':'Hero';
+    return `<tr><td>${d.name}</td><td>${d.cat}</td><td class="r">${fmt(d.price)}</td><td class="r">${fmt(d.cost)}</td><td class="r">${fmt(d.margin)}</td><td class="r">${pct(d.mpct)}</td><td><span class="flag ${f}">${lbl}</span></td></tr>`;
+  }).join('');
+
+  document.getElementById('method').innerHTML=`<b>How this is estimated:</b> each dish is assigned a typical Bali food-cost % for its category (steak ~40%, seafood ~38%, pasta ~22%, cocktails ~24%, etc.), then margin = price − (price × food-cost %). These are <b>category benchmarks, not ${venue}'s real recipes</b> — your actual costs depend on your suppliers, portions and waste, which is exactly what the audit measures. Worst-margin dish here: <b>${worst.name}</b> at ~${pct(worst.fc)} food cost. This is an orientation estimate, <b>not a measurement and not a savings promise</b>.`;
+
+  document.getElementById('result').style.display='block';
+  document.getElementById('result').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>

@@ -91,7 +91,36 @@ business is built on.
   (the ICP skews expat-owned, so English-first is defensible, but a bilingual
   version widens reach).
 
+## Reverse lead magnet (stronger variant): Menu Margin X-Ray
+
+`menu_margin_xray.html` applies the "reverse lead magnet" pattern more fully than
+the Self-Check: instead of asking the owner to input numbers, it works from the
+**venue's own menu** (in the live version, auto-loaded from a GoFood / website
+link; in this demo, a sample beach-club menu is pre-filled and editable). It
+estimates per-dish food cost and gross margin from Bali category benchmarks,
+flags the **margin-killers** (food cost ≥35%) and the **hidden heroes** to push,
+and shows a blended menu food-cost %. Then it routes to the audit with an honest
+handoff: *"menu margin is only the theoretical picture — the real leak (portioning,
+receiving, waste, bar shrink) is what the audit measures."*
+
+Why this is the strongest opener for cold outreach: input is essentially zero
+(their menu link), the output is unmistakably *theirs* (their real dishes), and it
+sits exactly on the pain TrueCount sells against. Cold-email sequence:
+
+1. *"Noticed your menu on GoFood. I ran a quick margin x-ray over it — 5 dishes
+   look like they're pulling your profit down. OK if I send the breakdown for your
+   menu?"* → reply.
+2. *"Here's the x-ray on your menu — top-5 margin-killers and 5 under-pushed heroes.
+   The real per-dish cost we measure in the 30-day audit. 15-min call?"*
+
+**Honesty guardrail (same discipline):** the x-ray uses category benchmarks, NOT
+the venue's real recipes/portions/suppliers — the page says so plainly and frames
+the number as orientation, not measurement. A fake-custom "analysis" is the exact
+thing the cold-email market already learned to detect; the value has to be real
+(their actual menu, honest benchmarks) or the technique backfires.
+
 ## Files
 
-- `index.html` — the interactive lead magnet (open in any browser; fully offline).
+- `index.html` — Leakage Self-Check lead magnet (open in any browser; offline).
+- `menu_margin_xray.html` — Menu Margin X-Ray reverse lead magnet (offline).
 - `README.md` — this playbook.
