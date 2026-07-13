@@ -144,4 +144,79 @@ alternates if a fatal flaw emerges in validation.
 
 ---
 
+## D-006 — Two execution incidents during Phases 2–3 (recovered, no data loss)
+
+**Date:** 2026-07-13
+1. Tournament run 1 lost 3 agents (investor judge, 2 skeptics) to a session usage
+   limit; resumed from workflow cache after the 05:00 UTC reset — all 12 agents
+   completed, every concept scored by all three judges.
+2. Validation run 1: all three dossier agents were blocked by a safety classifier
+   ("output schema too large to classify safely"). Fixed by flattening the dossier
+   schema into markdown-string fields (same 20 items); resumed from cache (legal
+   agent replayed free). No content was lost; the incident cost one retry cycle.
+
+---
+
+## D-007 — Phase 3 validation results and WINNER SELECTION: C-03
+
+**Date:** 2026-07-13
+**Inputs:** three 20-item validation dossiers with live re-verification of all
+skeptic open items (`top_three_analysis.md`), three independent red-team audits
+(`red_team_report.md`), legal deep dive (`legal_and_regulatory_review.md`).
+
+**Red-team verdicts:** all three GO_WITH_CONDITIONS, none with an unresolved
+fatal flaw. Corrected 24-month founder-cash pictures:
+- C-03: base ≈ $41k, upside ≈ $75k, honest downside ≈ −$4k (red team corrected
+  the dossier's −$800); durable, non-event-driven demand; arithmetic reproduces.
+- C-10: dossier base $47.9k, but red team found the pre-Aug-1 panic already
+  harvested, 52% of revenue in an unevidenced monitoring retainer (already
+  automated by VillaTax software at $29/mo), zero-churn assumption invalid —
+  realistic base $25–35k with event-decay risk.
+- C-16: dossier base $21.8k invalidated by red team (contradicts its own
+  kill-switch; 12x expected-loss arithmetic error in the ROI pillar; zero
+  observed willingness-to-pay for waste paperwork; trains its own replacement).
+
+**Winner-selection gate applied to C-03 (spec WINNER SELECTION):**
+| Criterion | Result |
+|---|---|
+| Score ≥ 75/100 | PASS — 77.0 (highest in field) |
+| Evidence from ≥ 3 source categories | PASS — job ads, academic study (E-008), operator forum (E-016), vendor pricing pages, salary guides, news |
+| Recurring and expensive problem | PASS — weekly COGS variance; venues continuously fund cost-control headcount |
+| Clearly identifiable paying buyer | PASS — venue owner (often expat) / GM; owner-only reporting protocol |
+| Measurable financial value | PASS — IDR-quantified variance vs venue's own baseline; corrected food-only ROI stated honestly (1.05–1.6x, pilot must prove per-venue) |
+| Credible 30-day pilot | PASS — prepaid Rp7.5M fixed-fee leakage audit, process-promise only |
+| No unresolved fatal legal/operational risk | PASS with GATE 0 — red team: unresolved_fatal = FALSE. The founder-status flaw is CONDITIONAL and resolvable: proceed only as Indonesian citizen (PT Perorangan, KBLI 70209) or with a genuine Indonesian operating co-founder; foreign-solo path is explicitly NOT viable within budget |
+
+**DECISION: C-03 — fractional F&B cost-control bureau — is the winner.**
+Rationale vs runners-up: highest score; the only finalist whose demand is durable
+rather than enforcement-event-driven; cleanest legal profile per the legal agent;
+best risk-adjusted 24-month founder cash after red-team corrections; downside
+bounded at roughly −$4k against a $10k budget; the paid pilot itself is the
+demand test (analogy-based willingness-to-pay is the key residual risk, and it
+is resolved for ~$300 of outreach cost within 4 weeks by the kill threshold).
+
+**Red-team conditions ADOPTED into the plan (binding):**
+1. GATE 0: resolve founder legal structure before any spend beyond ~$500.
+2. Kill threshold enforced verbatim: <3 prepaid audits from 30 documented
+   pitches in weeks 1–4 → stop.
+3. Customer-ROI math re-based on FOOD-ONLY COGS (no food+bev conflation);
+   beverage module sold as differentiator, never the ROI headline.
+4. Plan capped at 8–10 clients / 3-person team; 12-client case is upside only.
+5. Controllers paid above freelance-equivalent (≥ Rp8M/mo loaded), staggered
+   client assignments, owner-only reporting.
+6. Downside case restated at −$4,000 (honest floor incl. wind-down).
+7. Rolling pitch-list maintained from month 1 (treadmill management).
+
+---
+
+## D-008 — Company name and brand budget
+
+**Date:** 2026-07-13
+Name: **TrueCount Bali** (descriptor: "Independent F&B Cost Control"). Practical,
+bilingual-friendly, communicates the core mechanism (independent physical
+counts). Brand work is capped per spec at ~10% effort: one name, one simple
+CSS-level identity (palette + wordmark), landing page copy, no logo iterations.
+
+---
+
 (Entries continue as the project progresses.)
