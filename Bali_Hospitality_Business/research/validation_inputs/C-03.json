@@ -1,0 +1,111 @@
+{
+ "concept": {
+  "id": "C-03",
+  "name": "CostControl Bureau — fractional food & beverage cost controller for beach clubs and high-volume restaurants",
+  "one_liner": "A shared cost-control team doing what the 100+ advertised Bali cost-controller vacancies do — weekly stock counts, recipe/HPP costing, theoretical-vs-actual variance, menu re-pricing — plus a bar module (bottle-weighing audits, pour-cost variance, quarterly benchmarking of alcohol buying across licensed distributors) for venues too small or stretched to staff it.",
+  "target_segment": "High-volume standalone restaurants and beach clubs (Canggu/Berawa, Seminyak, Uluwatu)",
+  "buyer": "Owner (often expat) or finance manager; head chef and bar manager are operational counterparts",
+  "business_model": "Per client: 2 scheduled site visits/week (physical stock count of top-80 food SKUs, receiving audit, portioning spot checks) plus remote work: recipe cards costed against current supplier prices, weekly theoretical-vs-actual variance report from the venue's existing POS exports (Moka/ESB/majoo), monthly menu-profitability review. Optional beverage tier: monthly full bar inventory (bottle weighing of spirits, wine/beer/RTD counts), pour-cost variance by category, dead-stock flags, and quarterly sealed quote comparison of the venue's purchase list across SIUP-MB licensed distributors — strictly buyer-side advisory across legal channels, never touching importation. One controller handles 4-5 venues. Bluetooth scale + Excel/Sheets only.",
+  "revenue_model": "Per-outlet monthly retainer tiered by scope (food-only vs food+bar) + one-time setup fee for the recipe/bar database build; optional success fee on negotiated distributor savings",
+  "evidence_ids": [
+   "E-018",
+   "E-016",
+   "E-008",
+   "E-025",
+   "E-024",
+   "E-015",
+   "E-013",
+   "E-122"
+  ],
+  "existing_competitors": "Full-time cost controllers (Rp5-7M/month salary — the substitute); ESB Core ERP (Rp200-499k+/outlet/month, requires data discipline SMEs lack); MarketMan/Apicbase ($149-249/location, no Bahasa or local service); Bali F&B consultants (Richard Gillet, Cakap — project-based); no bar-specific provider (Sculpture Hospitality/Bevinco absent from Bali). Nobody sells the recurring human+method service at outlet scale.",
+  "differentiation": "Cost control in Bali is a discipline problem, not a tooling problem: an external team that physically shows up twice a week is more durable than software or a poachable FTE. Cheaper than a dedicated controller, fraud-resistant because counts are done by outsiders, works with whatever POS the venue already pays for — and covers beverage, where COGS per SKU is 5-20x food, shrinkage is endemic and distributor price opacity (40-150% duties, oligopoly) is unbenchmarked.",
+  "pilot_shape_30d": "Week 1: sell a fixed-fee 'leakage audit' (Rp7.5M) to 3 venues — one full stock count (food and/or weighed bar inventory), recipe costing of top-20 sellers, variance quantified in IDR, distributor quote comparison on top-20 bottles where bar is in scope. Weeks 2-4: weekly cadence, 3 variance reports, re-priced menu. Convert to retainer with audit fee credited. Target venues currently advertising cost-controller vacancies (live intent signal).",
+  "est_startup_cost_usd": 4500,
+  "est_monthly_price_usd": "USD 300-630/outlet/month (Rp5-10M) depending on food-only vs food+bar scope — at/below the Rp5-7M controller salary it substitutes, above the MarketMan $199-249 software anchor because it includes labor; setup fee USD 300-500",
+  "risks": [
+   "ESB is aggressively evangelizing this exact pain in Bali with cheap integrated software — must position as complement ('we make your ESB/Moka data true'), not competitor",
+   "Findings often implicate kitchen/bar staff — politically explosive engagements can end abruptly",
+   "Owner may judge a Rp4-8M/month human FTE 'good enough'; win on fraud-independence and no-turnover",
+   "Bar-specific loss magnitude in Bali is inferred from general leakage evidence, not directly documented — pilot must prove the IDR number fast",
+   "High venue churn in Canggu/Seminyak shortens customer lifetime; keep onboarding cost near zero"
+  ],
+  "reject_flags": [],
+  "merged_from": [
+   "CostControl Bureau — fractional cost controller for beach clubs and high-volume restaurants",
+   "PourCost — beverage-program profitability service for beach clubs"
+  ]
+ },
+ "ranking": {
+  "id": "C-03",
+  "name": "CostControl Bureau — fractional food & beverage cost controller for beach clubs and high-volume restaurants",
+  "avg": 77,
+  "judgeTotals": [
+   81,
+   75,
+   75
+  ],
+  "allFlags": [],
+  "hardReject": false,
+  "comments": [
+   "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Theft and pour-cost bleed keep beach-club owners awake; 100+ live cost-control vacancies (E-018) are buying intent you can call today. Outsider counts beat a poachable, corruptible FTE; priced against salaries, the audit pilot closes fast with expat owners. Some contracts die when findings hit the chef.",
+   "[skeptical-cfo] Best cash case: 100+ live vacancies (E-018) prove budget already allocated; Rp7.5M audit converts fast; one controller at Rp6M serving 4-5 venues paying Rp5-10M each is real ~65-70% gross margin. Discount for staff-implication blowups and Canggu venue mortality.",
+   "[conservative-investor] Best boring-cash profile in the field: 100+ live cost-control vacancies (E-018) are a warm target list, leakage is quantified (E-008, E-016), and the Rp7.5M audit converts fast. Docked for ESB's cheap software push, Canggu venue churn, and hands-on delivery needing an Indonesian structure."
+  ]
+ },
+ "skeptic_report": {
+  "concept_id": "C-03",
+  "evidence_checks": [
+   {
+    "claim": "E-018: 100+ live cost-control vacancies in Bali prove buying intent and provide a warm target list",
+    "result": "PARTLY_CONFIRMED",
+    "source_url": "https://id.indeed.com/q-cost-control-l-bali-lowongan.html",
+    "notes": "Live check July 2026: Indeed pages showing '100+ Cost Control Jobs' for Bali/Denpasar exist and are current, and named F&B vacancies are real (Grand Hyatt, Payogan Villa Resort via HHRMA, Lolas Cantina per ledger). BUT the 100+ is a loose keyword aggregate spanning hotel accounting/finance/purchasing roles across industries; curated board BeBee lists only 6-7 cost-control roles in Bali (bebee.com/id/jobs/role/cost-control/bali). Sustained hiring demand: real. 'Call 100 venues today': inflated roughly 10x. Also many advertisers are chain hotels (Hyatt) outside the target segment who will never outsource."
+   },
+   {
+    "claim": "Substitute anchor: full-time Bali cost controller costs Rp5-7M/month, so Rp5-10M/outlet retainer prices at/below the substitute",
+    "result": "PARTLY_CONFIRMED",
+    "source_url": "https://gajiberkala.com/gaji-cost-control-hotel-kunci-sukses-penghematan-biaya-di-hotel/",
+    "notes": "The lane digest itself admits the Rp4-8M band is 'my estimate, unverified'. Live sources: salary blog cites Rp7-15M/month for hotel cost control; BeBee estimates Rp114.7-182.3M/year (Rp9.5-15M/month) for Bali; Indeed salary page blocked (403). No verified figure for what a standalone Canggu restaurant pays (likely Rp4-6M for a junior). Error direction mostly favors the concept — the substitute may cost MORE than assumed — but the price ceiling for small venues is genuinely unverified, and fully-loaded cost (BPJS, THR) of the venture's own controllers (~Rp7.5-9M) narrows margin if clients only pay Rp5M."
+   },
+   {
+    "claim": "No recurring fractional cost-control or bar-inventory-audit competitor operates in Bali (Sculpture Hospitality/Bevinco absent; local consultants are project-based)",
+    "result": "CONFIRMED",
+    "source_url": "https://www.sculpturehospitality.com/",
+    "notes": "Live searches found only project-based Bali consultants (The Cakap Group, Richard Gillet, Asen, Elevation Canggu, Sugar Head) — none advertise recurring weekly counts/variance retainers. Sculpture Hospitality (370+ franchise offices, 33-35 countries) shows no Indonesia/Bali presence. Nearest recurring specialist found is GCC/India-based fbcostcontrol.com. Double edge: the format is proven profitable globally for 30+ years (supports viability), but zero Bali provider also means zero proof any Bali venue will pay for OUTSOURCED cost control rather than an in-house hire — the core demand assumption is untested."
+   },
+   {
+    "claim": "ESB is aggressively evangelizing this pain in Bali with cheap integrated software (Rp200-499k+/outlet/month) — the main competitive threat",
+    "result": "CONFIRMED",
+    "source_url": "https://www.esb.id/id/pricing",
+    "notes": "ESB Bali push confirmed (Kopdar Racik Bisnis F&B, Bali, 25 June 2026, with Kopi Jenar owner testimonial — which is also the concept's own E-016 leakage evidence, i.e. the flagship pain anecdote was resolved by ESB software, not by a human service). Current pricing found live: POS Lite Rp500k, Standard Rp1M, Premium Rp1.5M/outlet/month — somewhat above the concept's Rp200-499k anchor, but still ~10x below the proposed Rp5-10M retainer. ESB does not do physical counts or bottle weighing, so 'complement' positioning is credible; the risk is owner budget perception, not feature overlap."
+   },
+   {
+    "claim": "Leakage magnitude: actual food cost runs ~15% over standard at independent Bali properties (E-008), and bar losses are material",
+    "result": "PARTLY_CONFIRMED",
+    "source_url": "https://ojs-journey.pib.ac.id/index.php/art/article/download/118/144",
+    "notes": "E-008 is a single academic case study (Hotel Vila Lumbung, Seminyak; 15.77% actual-vs-standard gap; publication date UNKNOWN, MEDIUM confidence) plus parallel Politeknik theses. Directionally credible but one property, hotel not beach club, and no Bali venue anywhere quantifies its losses in IDR publicly. Bar-specific Bali shrinkage: zero direct evidence — the concept itself concedes this. E-024 (Indonesia-wide warung HPP mispricing) and E-015 (coffee bean inflation) are context padding, not demand evidence. The ROI number the pitch depends on must be manufactured in the first pilots."
+   },
+   {
+    "claim": "Beverage module premise: 40-150% duties, distributor oligopoly, and unbenchmarked price opacity create negotiable savings across SIUP-MB distributors (E-013/E-122)",
+    "result": "PARTLY_CONFIRMED",
+    "source_url": "https://ilaglobalconsulting.com/get-alcohol-license-bali-indonesia/",
+    "notes": "Duty structure (~90% wine, ~150% spirits, venue markups 200-300%) is consistently reported across vendor guides and Wine Australia's export guide — the cost pain is real. But both cited rows are vendor-sourced (MEDIUM confidence), and critically there is NO evidence of how much price dispersion exists between licensed distributors for identical SKUs; excise+duty are fixed costs all distributors pass through, so the negotiable margin may be thin. The success-fee-on-savings revenue line is speculative. Buyer-side advisory across legal channels avoids licensing traps — correctly scoped."
+   }
+  ],
+  "fatal_flaws": [
+   "CONDITIONAL ON FOUNDER STATUS: if the founder is a foreigner without existing work authorization, this concept is undeliverable within the $10k budget — the delivery IS physical presence (stock counts, receiving audits, on-site selling) in Badung, exactly what 2025-26 immigration sweeps target; PT PMA paid-up floor (~IDR 2.5bn) is ~15x budget, nominee structures are void, and E33G bars invoicing Indonesian clients. The concept only survives with an Indonesian founder (PT Perorangan, KBLI 70209) or a genuine Indonesian operating co-founder from day 1 — a structure decision, not a bolt-on fix."
+  ],
+  "nonfatal_concerns": [
+   "Zero direct evidence any Bali venue currently pays for OUTSOURCED cost control — every observed spend is on FTE hires or one-off consultants; the whitespace may partly reflect a preference to keep theft-sensitive data in-house. The Rp7.5M paid audit is the cheap test, but set a kill threshold (e.g. <3 audits sold from 30 pitches in weeks 1-4).",
+   "The judges' '100+ warm leads' framing is inflated ~10x by Indeed keyword counting; the real curated pipeline is single-digit vacancies plus cold outreach, and pitching 'don't fill your vacancy, hire us' to a venue already committed to an FTE is a harder conversion than presented.",
+   "Churn stack: Canggu/Seminyak venue mortality, engagements dying when findings implicate the chef or bar manager (judge-acknowledged), and clients absorbing the method after 6 months then downgrading. LTV likely 6-12 months; the model must make money on the audit+setup alone.",
+   "Own-staff fragility: the venture hires from the same scarce, poachable controller pool it sells against; a trained multi-venue controller is a perfect FTE hire for any client. 1-3 person team means one resignation stalls 4-5 accounts.",
+   "Variance analysis requires recipe databases and clean purchase data; venues buying via WhatsApp/cash markets without invoices degrade the product to stock-counts-only, undermining the differentiating theoretical-vs-actual report. Setup fee must genuinely cover 2-3 weeks of database build per client.",
+   "Receivables risk with stressed venues (documented Bali payment-discipline problems, e.g. Rp6bn service-charge arrears at flagship properties) — require prepaid monthly retainers.",
+   "Distributor quote-comparison savings are unproven; treat the beverage benchmarking as a differentiator and retention hook, not a success-fee revenue line, until pilot data shows real inter-distributor dispersion.",
+   "ESB budget-anchor effect: owners comparing Rp500k-1.5M software vs Rp5-10M service need the fraud-independence and labor-inclusion argument made explicitly; expect ESB to add 'stock opname service' partners if the niche proves out."
+  ],
+  "verdict": "PROCEED_WITH_CAUTION",
+  "rationale": "This concept survives genuine attack better than expected. Live checks confirm the whitespace (no recurring cost-control or bar-audit provider in Bali; the format is 30-years proven globally via Sculpture Hospitality), confirm ESB as complement-priced rather than substitute, and confirm sustained hiring demand — though the '100+ warm leads' claim is ~10x inflated keyword counting and the salary anchor is unverified (error direction favors the concept). Economics work at small scale within $10k; the 30-day paid audit is a near-free demand test. Two gates: (1) it requires a compliant Indonesian operating structure — a foreign founder without work rights cannot deliver it; (2) nobody in Bali demonstrably pays for outsourced cost control yet, so sell 3 audits before spending anything else."
+ }
+}

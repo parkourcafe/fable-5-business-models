@@ -1,0 +1,2182 @@
+{
+ "rawConceptCount": 24,
+ "field": [
+  {
+   "id": "C-01",
+   "name": "PurchasingDesk Bali — fractional purchasing manager for boutique hotels",
+   "one_liner": "An outsourced purchasing department that runs supplier tenders, weekly market-list repricing, 3-quote comparisons and receiving spot-audits for independent boutique hotels at half the cost of the in-house headcount they already pay for.",
+   "target_segment": "Independent boutique hotels (10-50 rooms, Kuta/Seminyak/Ubud/Uluwatu)",
+   "buyer": "Owner or GM (who currently funds purchasing/cost-control salaries); Financial Controller signs off",
+   "business_model": "Managed service by 1 founder + 1-2 Indonesian purchasing professionals (hired from the same HHRMA talent pool hotels recruit from). Per client: supplier file rebuilt with 3 quotes per top-50 SKU, weekly repriced market list, PO/receiving spot checks 2x/week on site, monthly savings report. One team serves 6-10 hotels on a route. No software — Google Sheets templates, WhatsApp ordering on the hotel's own accounts (kickback-resistant because quotes are documented). KBLI 70209-compatible; local PT / PT Perorangan structure.",
+   "revenue_model": "Monthly retainer per property, 3-month minimum; optional bonus of 10% of documented year-1 savings vs baseline invoice prices",
+   "evidence_ids": [
+    "E-001",
+    "E-002",
+    "E-008",
+    "E-010",
+    "E-098",
+    "E-087"
+   ],
+   "existing_competitors": "In-house purchasing staff (Rp4-10M/month — the real competitor); Ventara (margin-based distributor, est. 2023, unverified scale); ESB Goods marketplace; traditional distributors (Cahaya Boga Utama, Puri Pangan) who benefit from opacity; VHP/PowerPro purchasing modules that fail from delayed data input (E-009). No neutral buyer-side purchasing service in 145 competitor rows.",
+   "differentiation": "Buyer-side and neutral — earns nothing from suppliers, unlike Ventara/distributors, so the 15-20% opacity margin goes to the client; cheaper than the 2-4 FTEs hotels now employ; human service beats the documented shelfware fate of purchasing software (E-009); savings measured against the hotel's own prior invoices, giving provable ROI.",
+   "pilot_shape_30d": "Week 1: free 2-hour 'purchasing leak check' on last 3 months of supplier invoices for 5 target hotels (PHRI/BHA contacts and HHRMA-advertised properties). Weeks 2-4 for 2-3 signed pilots: rebuild top-50 SKU price file with 3 quotes each, retender produce/dry goods/chemicals, install receiving checklist, deliver savings memo. Paid pilot ~Rp10M for the month, converting to retainer.",
+   "est_startup_cost_usd": 6000,
+   "est_monthly_price_usd": "USD 450-750/property/month (Rp7-12M) — below one senior purchasing FTE (Rp4-10M/month + burden, E-001), far below IDR 10-60M/month consulting anchors; MarketMan $199-249/location caps the software substitute",
+   "risks": [
+    "Purchasing staff resist because opacity protects informal supplier commissions — must sell to owners/GMs, not the purchasing department",
+    "Price volatility (chili +96% YoY, fuel, rupiah) makes savings attribution noisy; requires like-for-like SKU baselining discipline",
+    "Client concentration: losing 2 of 8 route hotels breaks route economics; low-season budget cuts hit discretionary vendors first",
+    "Foreign founder cannot legally deliver hands-on without a work-authorizing structure; needs Indonesian founder/partner via PT Perorangan or local PT"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-02",
+   "name": "Bali F&B Buying Club — group purchasing organization for restaurant groups",
+   "one_liner": "A negotiation-only GPO that pools the purchasing volume of 2+ outlet restaurant groups to tender contracts with distributors — locking prices, quality specs and credit terms — paid by membership fee plus a share of verified savings, never touching inventory.",
+   "target_segment": "Restaurant groups with 2+ outlets (Seminyak/Canggu/Uluwatu, e.g., the 8 Degree Projects profile)",
+   "buyer": "Group founder/operations director or head-office purchasing manager",
+   "business_model": "Founder aggregates member groups' top-100 shared SKUs (produce, proteins, dairy, dry goods, packaging), runs quarterly sealed tenders across distributors (Cahaya Boga Utama, Puri Pangan, Sukanda Djaya, Indoguna, Happy Farm), signs framework price agreements with quality specs and delivery SLAs, audits member invoices monthly against contract prices. Members keep ordering directly from winning suppliers on their own credit terms — the GPO carries zero inventory and zero receivables, explicitly avoiding the Eden Farm working-capital trap.",
+   "revenue_model": "Membership fee per group per month + 20-25% of documented savings vs each member's trailing-90-day baseline prices; possible later disclosed supplier-side listing fees",
+   "evidence_ids": [
+    "E-115",
+    "E-116",
+    "E-086",
+    "E-011",
+    "E-119",
+    "E-005"
+   ],
+   "existing_competitors": "No GPO in the 145-competitor scan. Adjacent: Ventara (takes distribution margin instead of sharing savings), ESB Goods marketplace (Bali liquidity unproven), Food Market Hub (Malaysia, no Bali ops), BRCA association (supplier intros only, <Rp300k/month), in-house purchasing clerks (~Rp3.5M/month).",
+   "differentiation": "Only aggregation model that is asset-light and buyer-aligned: no inventory, no receivables, no distributor margin. Distributors accept committed volume from creditworthy Western-run groups. Savings-share pricing means members risk almost nothing — directly answering the digest's finding that groups spend on people, not software.",
+   "pilot_shape_30d": "Weeks 1-2: recruit 3-4 founding groups (≈10-20 outlets) via BRCA and direct approach to named Seminyak/Canggu groups; collect 90 days of invoices under NDA; build shared SKU basket in Sheets. Weeks 3-4: first tender on 30 high-volume SKUs, first framework agreement signed, member price cards published. Founding-member fee Rp5M covers the pilot month.",
+   "est_startup_cost_usd": 5000,
+   "est_monthly_price_usd": "USD 200-350/group/month membership (anchored between BRCA's <Rp300k fee and a Rp3.5M purchasing clerk) plus 20-25% of verified savings — a group at Rp500M/month COGS saving 7% yields ~USD 550-700/month savings-share",
+   "risks": [
+    "Small addressable market (dozens of true groups in Bali; critic flagged restaurant-group segment as evidence-thin) caps revenue without expansion",
+    "Distributors may quietly rebate members directly to break the pool; member purchasing staff may resist for kickback reasons",
+    "Savings verification disputes if members substitute SKUs or quality specs drift; needs rigorous like-for-like baselining",
+    "Free-rider problem: members can take negotiated prices then quit — mitigate with 6-month terms tied to contract access"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-03",
+   "name": "CostControl Bureau — fractional food & beverage cost controller for beach clubs and high-volume restaurants",
+   "one_liner": "A shared cost-control team doing what the 100+ advertised Bali cost-controller vacancies do — weekly stock counts, recipe/HPP costing, theoretical-vs-actual variance, menu re-pricing — plus a bar module (bottle-weighing audits, pour-cost variance, quarterly benchmarking of alcohol buying across licensed distributors) for venues too small or stretched to staff it.",
+   "target_segment": "High-volume standalone restaurants and beach clubs (Canggu/Berawa, Seminyak, Uluwatu)",
+   "buyer": "Owner (often expat) or finance manager; head chef and bar manager are operational counterparts",
+   "business_model": "Per client: 2 scheduled site visits/week (physical stock count of top-80 food SKUs, receiving audit, portioning spot checks) plus remote work: recipe cards costed against current supplier prices, weekly theoretical-vs-actual variance report from the venue's existing POS exports (Moka/ESB/majoo), monthly menu-profitability review. Optional beverage tier: monthly full bar inventory (bottle weighing of spirits, wine/beer/RTD counts), pour-cost variance by category, dead-stock flags, and quarterly sealed quote comparison of the venue's purchase list across SIUP-MB licensed distributors — strictly buyer-side advisory across legal channels, never touching importation. One controller handles 4-5 venues. Bluetooth scale + Excel/Sheets only.",
+   "revenue_model": "Per-outlet monthly retainer tiered by scope (food-only vs food+bar) + one-time setup fee for the recipe/bar database build; optional success fee on negotiated distributor savings",
+   "evidence_ids": [
+    "E-018",
+    "E-016",
+    "E-008",
+    "E-025",
+    "E-024",
+    "E-015",
+    "E-013",
+    "E-122"
+   ],
+   "existing_competitors": "Full-time cost controllers (Rp5-7M/month salary — the substitute); ESB Core ERP (Rp200-499k+/outlet/month, requires data discipline SMEs lack); MarketMan/Apicbase ($149-249/location, no Bahasa or local service); Bali F&B consultants (Richard Gillet, Cakap — project-based); no bar-specific provider (Sculpture Hospitality/Bevinco absent from Bali). Nobody sells the recurring human+method service at outlet scale.",
+   "differentiation": "Cost control in Bali is a discipline problem, not a tooling problem: an external team that physically shows up twice a week is more durable than software or a poachable FTE. Cheaper than a dedicated controller, fraud-resistant because counts are done by outsiders, works with whatever POS the venue already pays for — and covers beverage, where COGS per SKU is 5-20x food, shrinkage is endemic and distributor price opacity (40-150% duties, oligopoly) is unbenchmarked.",
+   "pilot_shape_30d": "Week 1: sell a fixed-fee 'leakage audit' (Rp7.5M) to 3 venues — one full stock count (food and/or weighed bar inventory), recipe costing of top-20 sellers, variance quantified in IDR, distributor quote comparison on top-20 bottles where bar is in scope. Weeks 2-4: weekly cadence, 3 variance reports, re-priced menu. Convert to retainer with audit fee credited. Target venues currently advertising cost-controller vacancies (live intent signal).",
+   "est_startup_cost_usd": 4500,
+   "est_monthly_price_usd": "USD 300-630/outlet/month (Rp5-10M) depending on food-only vs food+bar scope — at/below the Rp5-7M controller salary it substitutes, above the MarketMan $199-249 software anchor because it includes labor; setup fee USD 300-500",
+   "risks": [
+    "ESB is aggressively evangelizing this exact pain in Bali with cheap integrated software — must position as complement ('we make your ESB/Moka data true'), not competitor",
+    "Findings often implicate kitchen/bar staff — politically explosive engagements can end abruptly",
+    "Owner may judge a Rp4-8M/month human FTE 'good enough'; win on fraud-independence and no-turnover",
+    "Bar-specific loss magnitude in Bali is inferred from general leakage evidence, not directly documented — pilot must prove the IDR number fast",
+    "High venue churn in Canggu/Seminyak shortens customer lifetime; keep onboarding cost near zero"
+   ],
+   "reject_flags": [],
+   "merged_from": [
+    "CostControl Bureau — fractional cost controller for beach clubs and high-volume restaurants",
+    "PourCost — beverage-program profitability service for beach clubs"
+   ]
+  },
+  {
+   "id": "C-04",
+   "name": "PlateMargin — food-waste-to-profit program for independent resorts",
+   "one_liner": "A PLEDGE-style food-waste reduction program (baseline audit, kitchen SOPs, daily waste tracking, buffet re-engineering) sold P&L-first to independent 4-star resorts that can't afford LightBlue — paid from documented COGS savings while shrinking the organic waste stream the new regulations make expensive.",
+   "target_segment": "Independent resorts (80+ rooms with buffet/banquet operations, Badung/Sanur/Nusa Dua fringe)",
+   "buyer": "GM, with Executive Chef and Financial Controller as co-sponsors",
+   "business_model": "12-week program per resort: weeks 1-2 baseline (kitchen scales + waste-log sheets at each disposal point, photo documentation), weeks 3-10 interventions (production planning vs occupancy forecast, batch cooking, buffet dish resizing, prep-trim SOPs, SOS donation routing), weeks 11-12 verified savings report. Then ongoing monitoring retainer: monthly waste audit + KPI report tied to the resort's KLH/SE 9/2025 waste-management-plan paperwork. Measurement kit is scales + laminated logs. Deliberately NOT a hauler: zero waste transported, no KBLI 38110 licensing.",
+   "revenue_model": "Fixed program fee + 20% of verified 12-month food-cost savings, then monthly monitoring retainer; compliance-documentation annex makes it sticky",
+   "evidence_ids": [
+    "E-021",
+    "E-022",
+    "E-028",
+    "E-023",
+    "E-129",
+    "E-031"
+   ],
+   "existing_competitors": "LightBlue/The PLEDGE (chain-priced, certified the Hyatts — validates the model, ignores independents); Eco-Mantra (luxury sustainability consultancy); SOS Indonesia (free surplus rescue — a partner); waste haulers (ecoBali, Urban Compost Rp200-750k/month) who charge to remove waste but don't reduce it.",
+   "differentiation": "Only P&L-first (not sustainability-first) waste program priced for independents; rides a regulatory tailwind competitors don't monetize — prevention shrinks both COGS and the newly mandatory processing burden. The Hyatt case (~USD 85k/property saved) gives a borrowed, credible ROI story with named Bali properties.",
+   "pilot_shape_30d": "Approach 6-8 independent resorts via PHRI Badung/BHA (both actively coordinating waste responses) with a 4-week paid 'baseline + quick wins' engagement at Rp20M: 2-week measured baseline, buffet re-engineering on the 3 worst meal periods, projected annual savings memo, compliance-annex draft. Convert to full 12-week program + retainer.",
+   "est_startup_cost_usd": 5500,
+   "est_monthly_price_usd": "Program USD 1,300-1,900 one-time (Rp20-30M) + 20% of verified savings (Hyatt benchmark implies USD 20k-85k/property/year potential); monitoring retainer USD 250-400/month",
+   "risks": [
+    "Savings attribution noisy with occupancy swings — must normalize per cover/occupied room, agreed in writing upfront",
+    "Enforcement whiplash (Suwung deadlines moved 4 times) could deflate the compliance urgency that accelerates sales",
+    "Chef resistance: waste findings read as criticism of the kitchen; requires GM sponsorship and blame-free framing",
+    "Resort sales cycle (GM + owner + controller) is slower than the 30-day window; pipeline must start with association intros, not cold calls"
+   ],
+   "reject_flags": [
+    "30-day-paid-pilot-doubtful: generator-admitted risk that resort-tier multi-stakeholder sales cycles exceed the pilot window unless association introductions are already warm"
+   ],
+   "merged_from": []
+  },
+  {
+   "id": "C-05",
+   "name": "UtilityGuard — portfolio energy & water cost-reduction and utility-compliance service for villa management companies",
+   "one_liner": "A no-savings-no-fee utility audit plus ongoing consumption-monitoring and well/tariff-compliance service across a villa management company's whole portfolio — attacking B-2 tariffs 40% above large users, pool-equipment waste, leaks, trucked-water spend and SIPA/groundwater-tax exposure, while giving the manager a transparent cost story for distrustful owners.",
+   "target_segment": "Villa management companies (20-150 villas under management, Canggu/Uluwatu/Seminyak)",
+   "buyer": "Villa management company owner/operations director (one buyer covers dozens of villas)",
+   "business_model": "Per-villa baseline audit: PLN tariff-class check, kWh/occupied-night benchmarking across the portfolio, AC condition/servicing cadence, pool-pump sizing and run-time timers, leak/pressure test, water source mix vs Rp200-300k/5,000L trucked water, plus SIPA well-permit and groundwater-tax paperwork status and blackout-readiness checks (genset test log, UPS on POS). Quick wins implemented through the manager's existing maintenance crews; bigger retrofits (inverter AC, solar) specified and tendered to third-party vendors for a fee — nothing installed in-house. Monthly: meter readings collected by villa staff via WhatsApp into our sheet, outlier villas flagged, owner-facing utility report generated. Boutique hotels (15-60 rooms) are the documented second market once the method is proven, using the same audit + gain-share mechanics.",
+   "revenue_model": "Audit fee per villa + monthly monitoring fee per villa (charged to the management company, passed to owners) + 20-25% of verified year-1 savings on implemented measures + tender-management fees on retrofits",
+   "evidence_ids": [
+    "E-077",
+    "E-078",
+    "E-079",
+    "E-072",
+    "E-073",
+    "E-085",
+    "E-082",
+    "E-080",
+    "E-081",
+    "E-076",
+    "E-114"
+   ],
+   "existing_competitors": "Eco-Mantra (luxury resorts, claims US$5.5M saved for Bali hotels — validates savings, ignores villas and the 15-60-room tier); solar EPCs/ESCOs (Bali Solar, SUN Energy, SES — sell equipment, not neutral audits); pool/AC vendors selling more servicing (Rp1.5-2M/month pool subscriptions); tanker-water suppliers; in-house maintenance teams and chief engineers (reactive, no benchmarking). No portfolio-level utility benchmarking service in the competitor scan.",
+   "differentiation": "Sells to ONE buyer controlling many villas (solves the fragmented-long-tail CAC problem that kills villa-facing vendors); vendor-neutral with no equipment to sell; cross-portfolio kWh-per-occupied-night benchmark is data no single villa or vendor has; bundles the SIPA/groundwater-tax compliance upkeep no energy vendor touches; doubles as an owner-trust/transparency product for managers accused of markup opacity (E-085); gain-share makes it near-riskless for squeezed operators.",
+   "pilot_shape_30d": "Week 1: sign 1-2 villa management companies for a paid 10-villa pilot (Rp2.5M/villa audit fee). Weeks 2-3: audits + timers/setpoint changes via their crews, well-permit paperwork status per villa. Week 4: portfolio report ranking villas by kWh/occupied-night, quantified savings plan, owner-facing summary PDFs. Convert to monthly monitoring across the full portfolio.",
+   "est_startup_cost_usd": 7000,
+   "est_monthly_price_usd": "Audit USD 120-160/villa one-time; monitoring USD 10-20/villa/month (a 60-villa portfolio = USD 600-1,200/month per client) + 20-25% of verified savings — anchored under existing per-villa service norms (pool care Rp1.5-2M/mo, maintenance plans Rp2-5M/mo)",
+   "risks": [
+    "Savings partly behavioral ('turn off the AC') — depends on villa staff compliance the service doesn't control; needs a pre-agreed normalization formula for the gain-share",
+    "Managers may see an independent utility report as exposing their own markup practices — sell to transparent, data-led operators first",
+    "Requires one genuinely competent technical hire in a market with documented technician scarcity (E-083)",
+    "Registering previously unlicensed wells triggers new groundwater tax — clients may prefer ignorance (SIPA amnesty lapsed March 2026)",
+    "Net-metering abolition and PLN quota politics weaken the solar upsell; keep the model audit/monitoring-led, not retrofit-led"
+   ],
+   "reject_flags": [],
+   "merged_from": [
+    "UtilityGuard — portfolio energy & water cost-reduction service for villa management companies",
+    "Utility Watchdog: Water & Energy Cost/Compliance Retainer"
+   ]
+  },
+  {
+   "id": "C-06",
+   "name": "Penida Supply Line — consolidated procurement runs for Nusa Penida resorts",
+   "one_liner": "A twice-weekly consolidated buying-and-freight service that purchases resort supplies from Denpasar wholesalers as the resorts' agent and moves them across on booked cargo slots — replacing 5-day truck queues, 2-4x island prices and ad-hoc small-boat transfers for Nusa Penida's booming resort cluster.",
+   "target_segment": "Independent resorts and boutique hotels on Nusa Penida (including pre-opening properties)",
+   "buyer": "Resort owner/GM or pre-opening purchasing lead (chief accountant at larger properties)",
+   "business_model": "Buying agent, not reseller: resorts submit weekly order lists (F&B, cleaning/amenities, maintenance materials); the service buys against 3-quote comparisons at Denpasar/Klungkung wholesalers using client prepayments (zero receivables, zero owned inventory — avoiding the Eden Farm working-capital trap), consolidates loads, books ro-ro/cargo-boat space in scheduled slots, delivers to the resort door with cool-boxes for chilled items. Weather-buffer stock recommendations included. 1 coordinator in Denpasar + 1 on-island runner + rented truck space.",
+   "revenue_model": "Service fee of 8-12% on invoiced purchase value + flat per-trip freight coordination fee; monthly minimum per resort",
+   "evidence_ids": [
+    "E-145",
+    "E-146",
+    "E-147",
+    "E-149",
+    "E-155"
+   ],
+   "existing_competitors": "Informal middlemen with boat relationships (opaque markups, no quality control); The Island Fresh (produce-only, own-farm, Lembongan); resorts' own staff doing mainland runs; the capacity-constrained subsidized ferry itself. No consolidated B2B supply service on the islands per the gap-fill research.",
+   "differentiation": "First organized, transparent-fee supply line under a 2-4x island price umbrella — even after a 10% fee, landed cost beats island purchases and self-run mainland trips; prepay+agent structure keeps it asset-light where every prior Indonesian supply-platform failure was working-capital-driven; route density compounds with each new resort.",
+   "pilot_shape_30d": "Week 1: visit the 8-10 operating/pre-opening Penida resorts (HHRMA Nusa Penida tags); sign 3 for a 4-week pilot at Rp3M/month service minimum + 10% fee, prepaid. Weeks 2-4: twice-weekly consolidated runs, published landed-cost comparisons vs island prices per delivery. Success metric: 15%+ landed savings and zero stock-out days.",
+   "est_startup_cost_usd": 8000,
+   "est_monthly_price_usd": "USD 250-800/resort/month in fees (10% on typical Rp40-120M monthly order volume) — priced far inside the 2-4x island premium so the client's net position is positive from delivery one",
+   "risks": [
+    "Weather halts crossings for days — schedule buffers and dry-stock recommendations required; margins absorb idle trips",
+    "Government actively adding ferry trips and ports (trial June 2026); the queue pain could ease within 2-4 years — treat as a wedge, not a 10-year moat",
+    "Small total market (~10-20 serious resorts); revenue ceiling without Lembongan/Ceningan expansion",
+    "Entrenched boat middlemen and desa adat port dynamics require careful local partnership; the on-island hire must be from the island",
+    "Chair note: verify whether recurring freight coordination for a fee requires JPT (freight-forwarding) licensing — not covered in the legal lane"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-07",
+   "name": "StockTrue — inventory-system implementation and data-ops bureau for restaurant groups",
+   "one_liner": "A done-for-you implementation and monthly data-hygiene service that makes the F&B software Bali groups already buy (ESB Core, Moka, majoo) actually produce true recipe costs and variance numbers — the BPO layer for the documented reason these systems become shelfware.",
+   "target_segment": "Restaurant groups with 2+ outlets already running (or buying) ESB/Moka/majoo POS stacks",
+   "buyer": "Group operations director or finance lead; POS vendor account managers as channel partners",
+   "business_model": "Setup engagement per group: full ingredient master and sub-recipe database with current supplier prices, configuration of the inventory/HPP module of whichever system the group owns, count sheets and receiving workflows, staff training in Bahasa. Then a monthly data-ops retainer: analyst ingests purchase invoices, updates ingredient prices, runs month-end variance per outlet, flags recipe drift — the exact 'delayed data input' failure documented for installed systems (E-009). Positioned as implementation partner to ESB, which has no dedicated Bali onboarding for Western-run venues per the competitor scan.",
+   "revenue_model": "One-time implementation fee per group + per-outlet monthly data-ops subscription; potential referral commissions from POS vendors",
+   "evidence_ids": [
+    "E-009",
+    "E-016",
+    "E-017",
+    "E-025",
+    "E-115"
+   ],
+   "existing_competitors": "ESB's own onboarding (Jakarta-centric); POS resellers (hardware-focused); F&B consultants (one-off projects, no recurring data ops); in-house admin staff (the people whose delayed input causes the failure). MarketMan charges $500 setup for software-only — no local labor attached.",
+   "differentiation": "Rides incumbent software instead of fighting it — ESB's aggressive Bali push generates a stream of new installs that will fail without this layer; vendor-agnostic across the fragmented POS landscape; recurring revenue attaches to a subscription the client already pays; bilingual (English owner / Bahasa staff) delivery answers a gap the competitor scan flags explicitly.",
+   "pilot_shape_30d": "Week 1: partner conversation with ESB's Bali team + pick 2 groups from the BRCA/expat network with stalled inventory modules. Weeks 2-4: paid rescue implementation (Rp15M) on one flagship outlet per group — rebuild recipes, run first true month-end variance report showing the leak in IDR. Convert to group-wide rollout + monthly data-ops.",
+   "est_startup_cost_usd": 4000,
+   "est_monthly_price_usd": "USD 125-190/outlet/month data-ops (Rp2-3M — below C-03's full-service tier since counts are done by client staff) + implementation USD 950-1,600 per group; anchored against MarketMan $199-249/location+$500 setup and ESB's Rp200-499k tiers",
+   "risks": [
+    "Platform dependence: ESB could build in-house onboarding or resent a third party monetizing its gaps — stay multi-vendor (Moka, majoo, iSeller)",
+    "Data-ops quality depends on clients sending invoices/counts on time — the same discipline problem one layer up; contract must define inputs",
+    "Lower price point means volume (30+ outlets) needed for meaningful profit",
+    "Willingness to pay for software-adjacent services is the least-evidenced of the cost-lane concepts (no Bali group publicly pays for inventory tools) — pilot must validate fast"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-08",
+   "name": "RevDesk Bali — fractional revenue-management desk for boutique hotels",
+   "one_liner": "A flat-fee pooled revenue-management desk giving 10-40-room independent boutique hotels weekly pricing, OTA extranet management and parity policing at one-third the cost of a Bali consultant and one-tenth the cost of an in-house hire.",
+   "target_segment": "Independent boutique hotels (10-40 rooms) in Canggu, Ubud, Seminyak, Uluwatu",
+   "buyer": "Owner or GM (the person currently posting HHRMA revenue-manager job ads)",
+   "business_model": "1 founder + 1-2 experienced Balinese revenue analysts, each carrying 8-12 properties. Work is done inside each hotel's EXISTING channel manager and OTA extranets (SiteMinder, BookAndLink, ChannelManager.co.id) plus spreadsheets: weekly rate updates, promotion calendar, comp-set spot checks, monthly on-site bilingual RevPAR review. No software built; no system migration required.",
+   "revenue_model": "Monthly retainer tiered by room count, month-to-month (no lock-in), plus optional success bonus of 5% of RevPAR uplift vs agreed same-month-last-year baseline",
+   "evidence_ids": [
+    "E-047",
+    "E-048",
+    "E-096",
+    "E-044",
+    "E-050",
+    "E-045"
+   ],
+   "existing_competitors": "ZUZU Hospitality (bundle with documented Capterra complaints about lock-in), BookAndLink ServiceKu, Bali Cabin (25+ properties), The Percentage, Dijiwa-tier consultants at IDR 10-60M/month, DIY on OTA extranets",
+   "differentiation": "Published flat IDR pricing in the gap between channel-manager subscriptions (Rp269k-1.1M/month) and consultants (IDR 10M+/month); no lock-in vs ZUZU's disputed contracts; works on the hotel's existing stack; bilingual reporting; boutique-only focus.",
+   "pilot_shape_30d": "Rp5M 30-day pilot: week 1 audit of rates, parity, channel mix and promotion setup from the hotel's own extranet logins; weeks 2-4 daily rate management via extranets and WhatsApp tracked in a shared Google Sheet; day 30 RevPAR report vs same month last year and go/no-go on a Rp6-9M/month retainer.",
+   "est_startup_cost_usd": 4000,
+   "est_monthly_price_usd": "USD 350-600/month per property (IDR 5.5-9.5M) — below the documented IDR 10-20M/month floor for boutique revenue consulting, above the Rp269k-1.1M channel-manager anchor which buys software but not decisions",
+   "risks": [
+    "Brutally low software price anchors compress perceived value; must sell against the IDR 278M/yr hire, not against SaaS",
+    "ZUZU or BookAndLink/tripla can bundle human revenue service at scale if the segment proves out",
+    "Uplift hard to prove in an oversupplied discounting market — churn risk if baseline comparisons are contested (STR data quality documented as unreliable, E-139/E-140)",
+    "Scaling bottlenecked by hiring scarce revenue talent — the same shortage customers face",
+    "Foreign founder needs a compliant local structure (KBLI 70209 via local PT / PT Perorangan); PT PMA is budget-incompatible"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-09",
+   "name": "Direct Desk — after-hours WhatsApp booking-conversion pod for villa managers",
+   "one_liner": "An outsourced bilingual reservations pod that answers every WhatsApp/Instagram inquiry across a villa management company's portfolio within 5 minutes from 07:00-23:00 and closes direct bookings with card payment links instead of scam-tainted bank transfers.",
+   "target_segment": "Villa management companies (20-100+ villas) in Canggu, Uluwatu, Seminyak, Ubud",
+   "buyer": "Villa management company owner/operations head",
+   "business_model": "A shared pod of 2-3 trained reservation agents on an off-the-shelf WhatsApp Business API shared inbox (Qontak/Qiscus), with per-portfolio scripts, live rate sheets, and payment links generated from the CLIENT'S own gateway (Kovena/Pivot/Xendit) so the service never touches guest funds. Every inquiry, response time and outcome logged for the SLA report.",
+   "revenue_model": "Base retainer per portfolio (sized by villa count) + 5% commission on direct bookings the pod closes — framed as one-third of the 15-25% the same booking costs on an OTA",
+   "evidence_ids": [
+    "E-051",
+    "E-052",
+    "E-046",
+    "E-044",
+    "E-049"
+   ],
+   "existing_competitors": "Qontak/Qiscus (WhatsApp software only, no hospitality service layer), in-house reservation agents (~Rp4-6M/month each, one shift, one company), Alpha Digital's AI-agent offering, villa managers' own stretched teams",
+   "differentiation": "Humans with an audited 5-minute SLA plus a trusted card-payment close — the two documented conversion killers solved together; one pod spans a whole portfolio for less than one single-shift in-house hire; pay tied to converted bookings makes ROI arithmetic explicit (5% vs 15-25% OTA).",
+   "pilot_shape_30d": "30-day pilot with one manager's portfolio: pod takes over evenings (17:00-23:00) and weekends only; Rp4M pilot fee + 5% of direct bookings closed; every inquiry logged with response time and outcome; day-30 report compares conversion vs the prior month's own logs.",
+   "est_startup_cost_usd": 5000,
+   "est_monthly_price_usd": "USD 250-450/month base per portfolio + 5% of closed direct bookings; base anchored just above one fully-loaded UMK-Badung reservation agent (~USD 230/month, single shift) while delivering 16h/day coverage; ~6 closed 3-night bookings/month adds ~USD 280",
+   "risks": [
+    "Attribution disputes over which bookings the pod 'closed' — needs a clean logging protocol agreed upfront",
+    "Meta per-conversation API costs and BSP fees erode margin at high inquiry volume",
+    "Guest PII handling triggers UU PDP obligations (processor agreement, security) — enforceable since Oct 2024",
+    "Client can poach the playbook in-house once trained; mitigate with pooled-cost advantage",
+    "Indonesian travelers are the world's most OTA-loyal (16.5% direct) — the direct-shift ceiling is real; target the foreign-guest WhatsApp funnel where the pain is documented"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-10",
+   "name": "Relist & Defend — portfolio licensing health-check, OTA delisting rescue and permit-watch for villa management companies",
+   "one_liner": "Portfolio-scale service that audits every villa's permit stack (PBG/SLF, zoning, NIB/KBLI, UKL-UPL/SPPL, SIPA, waste plan, pondok wisata), rushes at-risk villas through compliant registration before the 1-August-2026 nine-platform delisting of ~1,600 unlicensed accommodations, then monitors listings and renewals monthly so distribution never silently dies.",
+   "target_segment": "Villa management companies (Canggu/Pererenan/Umalas, the Bukit) whose portfolios contain unlicensed or partially-licensed villas",
+   "buyer": "Villa management company CEO/ops director (accountable to owners for OTA revenue and portfolio risk)",
+   "business_model": "Two-speed managed paperwork + monitoring service: (1) urgent pre-deadline triage — audit each listing's licensing status against the Kemenpar/OTA compliance drive and run registrations through OSS in partnership with a licensed Indonesian notary/licensing bureau (they do the regulated work; we do triage, data assembly and OTA-side verification); (2) full traffic-light permit dossier per villa against a fixed checklist, with remediation quotes from licensed partners, then a monthly retainer: 'delisting watch' checking every listing stays live and bookable across the nine OTAs, renewal calendar, regulation-change alerts, re-verification after works. Spreadsheet + document scans; zero software build; KBLI 70209-compatible.",
+   "revenue_model": "Fixed per-villa audit fee + registration/remediation package fees (margin above partner notary/OSS costs, referrals disclosed) + monthly portfolio monitoring retainer after the deadline",
+   "evidence_ids": [
+    "E-054",
+    "E-092",
+    "E-045",
+    "E-109",
+    "E-100",
+    "E-141",
+    "E-035",
+    "E-080",
+    "E-128"
+   ],
+   "existing_competitors": "Emerhub, Synergy Pro, balivisa.co and similar licensing consultancies — transactional, package-on-request pricing, selling owner-by-owner rather than portfolio-scale, stopping at the permit without verifying the OTA listing outcome or offering monitoring; notaris/PPAT offices; VMCs' ad-hoc lawyer relationships.",
+   "differentiation": "Distribution-first framing: the deliverable is 'your villa stays bookable on Booking/Airbnb/Traveloka', verified monthly — not just a certificate. Fixed per-listing pricing and portfolio economics (one contract covers 30-100 villas where incumbents quote each owner separately). Post-Bingin, 'our portfolio is dossier-verified' is a marketable claim to owners and OTAs; the productized audit (fixed checklist, 10 villas in two weeks) is unlike bespoke consulting.",
+   "pilot_shape_30d": "Immediately monetizable because the deadline lands inside the window (~3 weeks out): Rp750k/villa rapid compliance audit across 2-3 managers' portfolios in weeks 1-2; urgent OSS registration filings for at-risk villas in weeks 2-4 (Rp2-4M/villa package incl. partner notary fees); free delisting-watch through August as the conversion hook to the monitoring retainer. Larger full-dossier engagements (10 villas, Rp40-60M) follow for portfolios wanting complete permit stacks.",
+   "est_startup_cost_usd": 3500,
+   "est_monthly_price_usd": "USD 150-460/villa one-off depending on scope (delisting triage vs full permit dossier) + USD 12-25/villa/month monitoring (a 30-villa portfolio ≈ USD 370-750/month recurring); anchored against Emerhub/Synergy Pro package pricing and the ~Rp10M CHSE-type property audit precedent",
+   "risks": [
+    "Enforcement whiplash is Bali's documented pattern (waste deadlines slipped 4 times) — if the delisting is postponed or soft, urgency evaporates and the business falls back on the monitoring retainer",
+    "Demand is episodic around the deadline; 24-month profit requires converting rescue clients into monitoring + adjacent services",
+    "Some villas are unlicensable (zoning violations) — scope engagements to avoid paid failures; never promise outcomes; ostrich effect (VMCs may prefer not to document problems they can't fix)",
+    "Regulated legal/notarial work must sit with licensed Indonesian professionals; the service is triage + project management, and a foreign founder needs a compliant local structure",
+    "Licensing consultancies could copy portfolio pricing quickly — window advantage is weeks, not quarters"
+   ],
+   "reject_flags": [],
+   "merged_from": [
+    "Relist & Defend — OTA delisting-rescue and distribution-compliance service",
+    "Villa License Health-Check & Permit Dossier Service"
+   ]
+  },
+  {
+   "id": "C-11",
+   "name": "30-Night Desk — long-stay conversion service for oversupplied villa portfolios",
+   "one_liner": "A success-fee demand desk that converts a villa manager's worst shoulder-season inventory into 1-6-month stays for remote workers, relocators and retreat organizers at a commission less than half the OTA rate.",
+   "target_segment": "Villa management companies in oversupplied Canggu/Pererenan, Uluwatu and Ubud",
+   "buyer": "Villa management company CEO (keeps their management fee; buys occupancy)",
+   "business_model": "Demand-side only — no leases, no property control: repackage selected villas as monthly-stay products (utility-inclusive pricing guidance, house rules, minimum-stay terms), distribute through long-stay channels (Airbnb monthly-discount settings, expat/KITAS-holder Facebook groups, relocation agents, coworking communities, retreat organizers), pre-qualify tenants, hand signed contracts back to the manager who continues operating the villa.",
+   "revenue_model": "One-time portfolio onboarding fee + 6% success fee on the value of signed long-stay contracts (vs 15-25% OTA commission on the same nights)",
+   "evidence_ids": [
+    "E-045",
+    "E-092",
+    "E-140",
+    "E-139",
+    "E-054"
+   ],
+   "existing_competitors": "Informal Facebook long-stay listings, generalist local rental agents, Villa Finder (short-stay commission marketplace with conflicting incentives), Bukit Vista-type managers (short-stay optimizers, 15-20% share) — nobody sells long-stay fill as a B2B service to managers",
+   "differentiation": "Pays only on filled nights (zero-risk for a margin-squeezed buyer); works portfolio-scale through the manager rather than competing for the owner relationship; longer stays cut the manager's turnover/housekeeping cost while 6% undercuts every alternative demand channel.",
+   "pilot_shape_30d": "Take the 10-15 lowest-occupancy villas from one manager: Rp5M setup covers repricing to monthly-stay products and channel launch (Airbnb monthly settings, 6-8 expat/relocation channels, direct outreach to retreat organizers); target 3-5 signed monthly contracts inside 30 days at 6% of contract value; tracked in a shared pipeline sheet.",
+   "est_startup_cost_usd": 2500,
+   "est_monthly_price_usd": "USD 300 one-time onboarding per portfolio + 6% of contract value; a single Rp30M/month villa contract yields ~USD 110/month while it runs — 10 concurrent contracts ≈ USD 1,100/month per client portfolio; anchored under OTA 15-25% and villa-manager 15-25% shares",
+   "risks": [
+    "Long-stay demand depth unproven relative to the oversupply — pilot must validate fill rates before scaling promises",
+    "Incentive friction: monthly rates dilute the manager's percentage take vs nightly pricing; sell strictly against EMPTY nights",
+    "Success-fee revenue is lumpy and collection depends on stressed operators paying — documented receivables risk",
+    "Monthly stays still require pondok wisata/licensing compliance and tenancy paperwork; tenant-quality disputes can burn the manager relationship",
+    "Villa Finder-derived distress magnitudes are single-vendor data (critic-flagged); target Canggu/Pererenan where supply growth is independently corroborated",
+    "Chair note: verify whether fee-based tenancy intermediation triggers property-brokerage registration (Permendag P4 rules) — not covered in the legal lane"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-12",
+   "name": "Arrival Upsell Desk — done-for-you pre-arrival ancillary sales for independent resorts",
+   "one_liner": "A revenue-share service that works each resort's next-14-days arrivals list over WhatsApp and email, pre-selling transfers, spa, dinners and room upgrades that front desks demonstrably fail to sell at check-in.",
+   "target_segment": "Independent resorts (50-150 rooms) with owned spa/F&B/transfer inventory in Legian/Sanur/Nusa Dua/Ubud",
+   "buyer": "GM (with F&B and spa department heads as sponsors)",
+   "business_model": "Agents run standardized pre-arrival outreach from the resort's own daily arrivals export (PMS/channel-manager report emailed to a secured inbox under a data-processing agreement) — no system integration. Offer menus built with each department at set prices; confirmed upsells logged to a shared sheet and fulfilled by the resort; monthly reconciliation drives the rev-share invoice.",
+   "revenue_model": "Small monthly base + 20% of tracked incremental ancillary revenue",
+   "evidence_ids": [
+    "E-055",
+    "E-051",
+    "E-048",
+    "E-101"
+   ],
+   "existing_competitors": "Oaky (software, needs PMS/email maturity many independents lack, euro pricing, already installed at one Bali resort — validating the pain), global upsell SaaS with no local presence, in-house guest-relations teams doing ad-hoc WhatsApp blasts",
+   "differentiation": "Zero integration burden (works from an arrivals export), WhatsApp-native and bilingual where global tools are email-first, rev-share aligned so the GM risks almost nothing, and can include commissioned third-party inventory (tours, transfers) the resort doesn't own — a margin stream software vendors can't operate.",
+   "pilot_shape_30d": "One resort, 30 days: Rp3M setup (offer menu design, scripts, DPA, tracking sheet), then daily outreach to all arrivals with 20% rev-share on confirmed upsells; day-30 report on attachment rate and revenue per guest touched vs the prior month's ancillary baseline.",
+   "est_startup_cost_usd": 3500,
+   "est_monthly_price_usd": "USD 200/month base + 20% rev-share; if performance reaches even the bottom of Oaky's claimed EUR 35/guest-touched band on ~500 monthly arrivals at 10% engagement, service revenue is ~USD 400-1,200/month/property — validate against pilot actuals, not vendor claims",
+   "risks": [
+    "Guest PII under UU PDP — mandatory processor agreement, secure handling, breach response; a leak is business-ending",
+    "Brand/spam risk: scripts and frequency must be GM-approved or guest complaints kill the contract",
+    "Attribution/reconciliation disputes over what counts as 'incremental' — define baseline in the contract",
+    "Chains use corporate tools; addressable market is independents only, and department fulfillment failures land on the service's reputation",
+    "Oaky-style vendor economics are unverified marketing — price the pilot so the base fee covers cost even at low attachment"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-13",
+   "name": "Leak Audit — OTA commission, parity and VCC receivables recovery for boutique hotels",
+   "one_liner": "A monthly forensic audit that finds and recovers the cash boutique hotels silently lose to uncharged OTA virtual credit cards, mis-calculated commissions, and wholesale rates undercutting their own website.",
+   "target_segment": "Independent boutique hotels (15-60 rooms) with 60-80% OTA-sourced revenue",
+   "buyer": "Owner or financial controller",
+   "business_model": "Standardized monthly service: reconcile OTA booking reports against bank settlements to surface uncharged/expired VCCs and missing remittances; verify commission calculations against contract terms; spot-check parity on Google Hotels/metasearch and trace undercutting to specific wholesale contracts; then run the disputes with OTA market managers and wholesalers on the hotel's behalf. Tools: spreadsheets, the hotel's own extranet/bank access, manual metasearch checks — no software build.",
+   "revenue_model": "Fixed monthly audit retainer + 15% contingency on cash actually recovered",
+   "evidence_ids": [
+    "E-053",
+    "E-050",
+    "E-044",
+    "E-008"
+   ],
+   "existing_competitors": "Lighthouse (parity-monitoring SaaS, USD pricing, no hands-on recovery), Kovena/Pivot (fix VCC processing forward but don't chase the historical backlog), general accountants who don't know OTA mechanics — nobody in the competitor ledger sells recovery-as-a-service in Bali",
+   "differentiation": "Contingency pricing ('we win when you find money') makes ROI literal cash — the most measurable outcome in the commercial lane; combines finance reconciliation with OTA-mechanics expertise that neither accountants nor marketing agencies hold; the audit also feeds an anonymized benchmark that compounds as a sales asset.",
+   "pilot_shape_30d": "One-off 'leak audit' product: Rp5M for a 6-month lookback across all OTA statements, VCC/settlement reconciliation and a current parity snapshot, delivered in 2-3 weeks with a findings memo; 15% contingency on recoveries then executed; hotels with material findings convert to the monthly retainer.",
+   "est_startup_cost_usd": 2000,
+   "est_monthly_price_usd": "USD 300/month retainer (Rp5M) + 15% of recovered funds — well below the IDR 10-20M/month consultant floor; recovering even 2% of a Rp500M/month OTA revenue stream returns Rp10M against a Rp5M fee",
+   "risks": [
+    "Total recoverable leakage per hotel is unquantified in the evidence base — the first 5 audits ARE the market test; if median findings are small, reposition as prevention monitoring",
+    "Requires access to bank statements and extranets — a high-trust sale with PDP/confidentiality obligations; expect slow first closes",
+    "OTAs can stonewall disputes; recovery timelines stretch contingency cash flow",
+    "Clean-book hotels churn after one cycle — retainer must bundle ongoing parity policing and VCC monitoring to stay recurring",
+    "Parity root causes (recycled wholesale rates) are partly outside anyone's control — promise detection and dispute execution, never parity itself"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-14",
+   "name": "Owner-Trust Audit — independent booking-revenue verification for villa managers",
+   "one_liner": "A monthly independent reconciliation of every booking across OTA extranets, calendars and owner statements that lets honest villa management companies PROVE no channel hijacking — and use the verified badge to win owners from rivals who can't.",
+   "target_segment": "Villa management companies (mid-tier, 20-80 villas) competing for owner mandates",
+   "buyer": "Villa management company CEO/BD lead (buys owner retention and acquisition ammunition)",
+   "business_model": "Per-villa monthly audit with read-only access: cross-check OTA extranet booking reports, iCal/calendar blocks and payment inflows against the owner statement; flag unexplained blocked nights and unreported bookings; issue an independently-verified monthly owner statement plus an annual 'Verified Manager' badge and methodology page the client markets with. Pure checklist + spreadsheet service — no software.",
+   "revenue_model": "Per-villa monthly verification fee billed to the management company + annual badge/methodology license",
+   "evidence_ids": [
+    "E-094",
+    "E-093",
+    "E-085",
+    "E-092"
+   ],
+   "existing_competitors": "Nobody sells independent verification; substitutes are self-reported owner dashboards (Bukit Vista's BV-GO), monthly photo reports, Trustpilot reviews and brand reputation (Elite Havens) — all self-attested, which is precisely the credibility gap",
+   "differentiation": "Independence IS the product: a manager's own dashboard can't prove honesty. Per-villa cost is trivial against what it protects — retaining one Rp1B-gross villa is worth ~Rp200M/yr in fees to a 20% manager. First mover sets the standard and the badge accumulates network value.",
+   "pilot_shape_30d": "One mid-size manager, 10-20 villas, Rp300k/villa for one monthly cycle: reconcile the prior month end-to-end, deliver owner-facing verified statements and a findings memo; success metric = the manager sends verified statements to owners and cites the badge in at least one owner-acquisition pitch.",
+   "est_startup_cost_usd": 2000,
+   "est_monthly_price_usd": "USD 20-25/villa/month — a 50-villa manager pays USD 1,000-1,250/month, under 1% of its fee revenue on the same portfolio; anchored against BRCA-type association dues for credibility spend and the 15-25% fee stream the badge defends",
+   "risks": [
+    "Self-selection shrinks the market to honest managers — but they are exactly the buyers who monetize proof; TAM must support ~30-50 clients",
+    "Requires read-only extranet/calendar credentials — security and PDP handling must be immaculate; one mishandled credential ends the franchise",
+    "Verification is only as complete as the channels disclosed — scope claims as 'verified across disclosed channels' to avoid liability",
+    "Badge credibility is chicken-and-egg pre-track-record; borrow trust via a published methodology and association endorsement",
+    "An association (or Villa Finder/BookAndLink) could launch a competing seal; speed and audit rigor are the moat"
+   ],
+   "reject_flags": [
+    "weak-measurable-customer-roi: the value delivered is trust/owner-retention, not directly attributable cash; even the pilot's success metric is non-financial — closest of the field to tripping the 'no measurable customer ROI' criterion"
+   ],
+   "merged_from": []
+  },
+  {
+   "id": "C-15",
+   "name": "Badge Sherpa — OTA sustainability-certification sprints for boutique hotels",
+   "one_liner": "Fixed-fee, cohort-based project management that carries boutique hotels from zero to a Booking.com-recognized third-party sustainability certification (Green Key/Sustonica class), recycling the waste/energy/water compliance work Bali law now forces them to do anyway into badge and search-filter visibility.",
+   "target_segment": "Independent boutique hotels (15-60 rooms) in Badung/Ubud already under waste-compliance pressure and competing on OTAs",
+   "buyer": "Owner/GM (dual motive: OTA visibility and regulatory cover)",
+   "business_model": "Productized certification project office: gap assessment against the chosen scheme's checklist, policy/SOP and documentation pack in Bahasa + English, evidence collection (the waste-sorting logs, energy/water tracking and plastic-elimination steps SE 9/2025 and KLH enforcement already require), coordination of the waste/energy vendors the hotel must engage anyway, staff briefing, application filing and audit-day preparation with the certifier — run in cohorts of 3-5 hotels to share templates and site-visit logistics, 4-6 weeks per property. We are the sherpa, not the certifier — no accreditation needed on our side. Annual retainer maintains records for re-audit; renewals are the recurring tail.",
+   "revenue_model": "Fixed per-property project fee staged on milestones + annual renewal/maintenance retainer; certifier fees billed at cost",
+   "evidence_ids": [
+    "E-040",
+    "E-041",
+    "E-029",
+    "E-046",
+    "E-032",
+    "E-034",
+    "E-039"
+   ],
+   "existing_competitors": "Eco-Mantra (luxury-tier sustainability consultancy — doesn't scale down), BeCause (data platform partnered with Booking.com — a channel, not a hands-on preparer), the certifiers themselves (audit-only, no implementation hand-holding), generic compliance consultants — the mid-market implementation layer is empty per the competitor ledger",
+   "differentiation": "Only mid-market-priced implementation offer; explicitly stacks two budgets (mandatory waste compliance + OTA marketing) into one project; cohort model cuts per-hotel cost below any bespoke consultancy; deliverable is a live badge on the hotel's OTA listing — visible, checkable, commercial. Green Key's Bali beachhead (Mercure Sanur) legitimizes the ask.",
+   "pilot_shape_30d": "Paid gap-assessment sprint: Rp4-10M per hotel for a 3-5 hotel cohort — on-site checklist audit, scheme comparison (cost/timeline/OTA recognition), certification roadmap with costed vendor list and evidence-collection templates, first cohort's applications submitted by day 30; converts to the full Rp12-45M implementation package.",
+   "est_startup_cost_usd": 2750,
+   "est_monthly_price_usd": "Per-project USD 750-2,750/property (Rp12-45M depending on scope, anchored to the ~Rp10M/property CHSE precedent operators protested-but-paid) + renewal retainer USD 40-90/month; certifier fees pass-through",
+   "risks": [
+    "Certifier fees and timelines for Bali properties are unverified (explicit evidence gap) — must be scoped with certifiers before selling outcomes",
+    "Per-project revenue is mostly non-recurring; 24-month profit depends on cohort throughput (~2 cohorts/quarter for 2 people) plus renewals",
+    "Booking.com/BeCause and government programs could subsidize the certification pathway and crowd out paid help; Booking.com changed badge policy once already (2024)",
+    "Small Bali TAM for certification alone (chains use corporate programs) — works best as an upsell layer on waste-compliance services",
+    "Speed to the BHA/PHRI channel is the only defense against haulers or Eco-Mantra bundling it downmarket"
+   ],
+   "reject_flags": [
+    "unverified-customer-roi: the 5-8% certified-rate-premium claim is unverified aggregator content and certifier costs/timelines are unconfirmed — revenue-side ROI rests on badge/filter visibility (E-040) rather than a quantified uplift, brushing the 'no measurable customer ROI' criterion"
+   ],
+   "merged_from": [
+    "Badge Sprint — OTA sustainability-certification sprint for boutique hotels",
+    "OTA Sustainability Badge Sherpa"
+   ]
+  },
+  {
+   "id": "C-16",
+   "name": "Waste Compliance Officer-as-a-Service for restaurant groups",
+   "one_liner": "Outsourced waste-compliance department for multi-outlet restaurant groups in Badung/Denpasar: sorting SOPs, licensed-processor contracts, weigh logs and an inspection-ready monthly dossier — so the group's licenses survive the KLH/Badung crackdown.",
+   "target_segment": "Restaurant groups (2+ outlets) in Badung/Denpasar (Canggu, Seminyak, Kuta corridors)",
+   "buyer": "Group owner / group operations director (holder of the NIB and license risk)",
+   "business_model": "Managed service by a 2-3 person team (compliance lead + field assistant): per-outlet baseline waste audit, 3-4-stream sorting station setup and staff training, contracting licensed organic processors (Urban Compost, Magi Farm, ecoBali/Waste4Change) on the client's behalf, monthly weigh/manifest logging in spreadsheets, WhatsApp escalation line, and a monthly compliance dossier formatted for KLH/Satpol PP/Badung inspections. Founder never hauls or processes waste (no KBLI 38xxx license needed); operates under KBLI 70209 consulting via a local PT/PT Perorangan.",
+   "revenue_model": "Setup fee (~Rp5M/outlet) + monthly retainer per outlet (Rp1.5-2.5M); optional inspection-day representation add-on",
+   "evidence_ids": [
+    "E-117",
+    "E-128",
+    "E-137",
+    "E-034",
+    "E-124",
+    "E-126",
+    "E-127",
+    "E-036",
+    "E-138"
+   ],
+   "existing_competitors": "ecoBali/Waste4Change (hauling + reporting, opaque B2B pricing), Urban Compost and Magi Farm (organic offtake only, capacity-constrained), Astamanah Liang (hauler content-marketing compliance), Eco-Mantra (luxury-tier consultancy), informal/banjar haulers at Rp200-500k/pickup now non-compliant by default.",
+   "differentiation": "Nobody sells vendor-neutral compliance orchestration to the mid-market: haulers sell trucks, Eco-Mantra sells luxury consulting, associations only warn. We sit on the client's side — verifying where waste actually goes (E-127's trust gap), keeping the paper trail KLH inspectors ask for, covering all outlets under one contract with one buyer.",
+   "pilot_shape_30d": "One group with 3-5 outlets, Rp15-25M: week 1 waste audit + gap report per outlet vs SE 9/2025; weeks 2-3 sorting stations, printed SOPs, staff training, processor contracts signed; week 4 first monthly compliance dossier (photos, weigh logs, manifests, processor certificates) delivered to the owner. WhatsApp + Google Sheets + a Rp500k hanging scale per outlet.",
+   "est_startup_cost_usd": 4000,
+   "est_monthly_price_usd": "USD 275-460 per group/month (3 outlets x Rp1.5-2.5M) plus ~USD 300/outlet setup; anchored between existing hauler fees (Rp200-750k) and one compliance FTE (Badung UMK Rp3.53M/month)",
+   "risks": [
+    "Enforcement fizzle: 44 of 298 sanctioned businesses still defiant in June 2026 with no reported closures; if sanctions soften, urgency collapses",
+    "Processor capacity bottleneck: if Urban Compost/Magi Farm waitlists grow, the compliance promise cannot be honored downstream",
+    "Desa adat/banjar collection politics can block or double-charge street by street",
+    "Client substitution: a group can assign the task to an existing Rp3.5M/month staffer once SOPs exist — mitigate by owning processor relationships and dossier format",
+    "Foreign founder cannot deliver hands-on without a work KITAS; requires Indonesian founder/co-founder structure"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-17",
+   "name": "Organics Cluster Broker & Hub Operator for hotel clusters",
+   "one_liner": "Neutral broker and operations manager for hotel clusters already pooling money for Rp150-400M organic-waste machines: run the vendor bake-off, structure the cost split, then manage the shared hub month-to-month for a per-hotel fee.",
+   "target_segment": "Independent boutique hotels and mid-scale resorts in Seminyak/Kuta/Legian pooling via PHRI-coordinated clusters",
+   "buyer": "Hotel GMs/owners acting through a PHRI-coordinated hotel cluster (one lead hotel signs)",
+   "business_model": "Two-stage service by 1-2 people: (1) paid feasibility + collective procurement — waste volumetrics per hotel, shortlist and bake-off of machine vendors (the credibility gap BHA is trying to fill), siting on a member hotel's land, iuran cost-split model, contract negotiation; (2) recurring hub operations management — operator hiring/training (operators employed by the cluster, not us), SOPs, maintenance calendar, per-hotel intake logs, monthly compliance reports, compost offtake arrangements. We never own the machine, land or waste — hotels do, matching the capex structure they already chose.",
+   "revenue_model": "Fixed feasibility/procurement fee per cluster (Rp30-50M) + disclosed vendor-side commission where offered + monthly ops-management retainer of Rp2-4M per participating hotel",
+   "evidence_ids": [
+    "E-031",
+    "E-090",
+    "E-129",
+    "E-032",
+    "E-037",
+    "E-118",
+    "E-138"
+   ],
+   "existing_competitors": "Machine vendors selling direct (conflicted advice), ecoBali (collection, not shared-asset operation), ITDC's estate-wide system (Nusa Dua enclave only), Eco-Mantra (luxury engineering consultancy), government TPS3R/free-composter programs (partial substitute).",
+   "differentiation": "Only neutral party in a transaction where every current actor is conflicted: vendors want to sell iron, haulers want tonnage, associations can convene but not execute. Converts an awkward one-off group capex into a managed utility with per-hotel accountability — and the Rp30-50M fee is 10-20% of the capex mistake it prevents.",
+   "pilot_shape_30d": "Paid feasibility sprint for one 5-8 hotel cluster (Rp30-50M): waste weighing at each property for 2 weeks, machine vendor RFQ and reference checks, siting and cost-split proposal, draft inter-hotel agreement. Deliverable is a decision pack the cluster votes on; ops retainer starts at machine commissioning.",
+   "est_startup_cost_usd": 3500,
+   "est_monthly_price_usd": "USD 1,850-3,050 one-off per cluster feasibility + USD 125-250 per hotel/month ops retainer (a 6-hotel cluster ≈ USD 750-1,500/month); anchored to the Rp150-400M capex hotels already pool and PHRI's own 'too expensive per hotel' framing",
+   "risks": [
+    "Association-mediated sales are slow and political",
+    "Machine underperformance (odor, breakdowns, throughput) lands on us reputationally even though hotels own it",
+    "Government-subsidized composters/TPS3R expansion could absorb demand",
+    "Suwung deadline has slipped four times — another postponement drains urgency mid-sale",
+    "Small number of viable clusters caps the market; must convert into per-hotel retainers to scale revenue"
+   ],
+   "reject_flags": [
+    "30-day-paid-pilot-doubtful: generator-admitted dependence on catching a PHRI cluster already mid-decision; multi-hotel association-mediated group sales realistically exceed the 30-day window"
+   ],
+   "merged_from": []
+  },
+  {
+   "id": "C-18",
+   "name": "BNSP 50%+1 Certification Compliance Manager for boutique hotels",
+   "one_liner": "Keeps boutique hotels legally compliant with the mandatory 50%+1 BNSP staff-certification rule: certificate registry, expiry and turnover tracking, and batch scheduling into licensed LSPs at 10+ pax group rates.",
+   "target_segment": "Independent boutique hotels (20-80 staff) in Badung and Ubud",
+   "buyer": "HR manager / owner (compliance and licensing exposure)",
+   "business_model": "A 1-2 person compliance desk: audit every employee's BNSP certificate status against the 50%+1 requirement (PP 24/2023), maintain a spreadsheet registry with 3-year expiry and turnover tracking, pool staff from multiple client hotels into 10+ pax batches with BNSP-licensed LSPs to capture group rates, coordinate scheme selection and exam-day logistics, and alert clients to government-subsidized batches. We never assess or train — LSPs assess, licensed partner trainers prep — so no LPK/LSP license is required; pure KBLI 70209 coordination.",
+   "revenue_model": "Monthly retainer per property (Rp1.5-2.5M) + transparent per-head coordination margin on batches (~Rp150-250k/head, funded by the 1-9 pax vs 10+ pax rate spread)",
+   "evidence_ids": [
+    "E-060",
+    "E-132",
+    "E-133",
+    "E-041",
+    "E-071",
+    "E-067"
+   ],
+   "existing_competitors": "LSP Pariwisata Bali / LSP Pariwisata Bali Internasional (assessment monopoly, but they sell exams, not employer-side compliance management), Duta Academy-type training brokers (Java-based, transactional), periodic government-subsidized certification batches, BHA/IHGMA episodic member programs.",
+   "differentiation": "LSPs are the counterparty, not the manager: no one tracks a hotel's rolling compliance percentage as staff churn (20%+/year), batches multiple small hotels to hit the 10+ pax price break, or times certifications around subsidized rounds. Demand aggregator on the hotel's side — LSPs gain fuller exam batches, so they cooperate rather than compete.",
+   "pilot_shape_30d": "One 30-50 staff hotel, Rp7.5-15M: week 1 workforce certificate audit + compliance-gap report; weeks 2-4 first 10-pax batch contracted with an LSP at group rate and executed or scheduled; deliverables are the registry spreadsheet, a 24-month certification calendar, and documented savings vs solo-rate certification.",
+   "est_startup_cost_usd": 3000,
+   "est_monthly_price_usd": "USD 90-155 per property/month retainer plus ~USD 10-15/head batch margin (a 40-staff client certifying 15 heads/yr ≈ USD 140-230/month blended); anchored to Duta Academy's published Rp975k-1.3M/head and the Rp49M/50-staff batch arithmetic",
+   "risks": [
+    "Government-subsidized free certification batches can undercut paid rounds at any time — mitigated by positioning as the service that catches those subsidies for clients",
+    "Enforcement of 50%+1 is uneven; if licensing audits stay lax, urgency drops to nice-to-have",
+    "Low ACV means ~15-20 properties needed for meaningful income; must run as a portfolio business",
+    "LSP cooperation could turn to disintermediation if they build employer-side account management"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-19",
+   "name": "White-Label Preventive Maintenance Program for Villa Portfolios",
+   "one_liner": "Turns villa management companies' reactive break-fix chaos into a per-villa preventive maintenance program — asset registers, PM calendars, vetted-vendor dispatch, and photo-verified at-cost billing reports that win back distrustful absentee owners.",
+   "target_segment": "Villa management companies (20-200 villas) in Canggu/Uluwatu/Seminyak",
+   "buyer": "VMC owner / head of operations (uses transparency as a sales weapon against documented owner distrust)",
+   "business_model": "A 2-3 person program office, no in-house technicians: asset register per villa (AC units, pool pump/filter, water pump, genset, corrosion points), PM calendar tuned to salt-air decay rates, pre-negotiated rates with vetted trade vendors (AC cleaning Rp75-150k/unit, pool, electrical), dispatch and QC via WhatsApp with mandatory photo proof, monthly owner-facing report showing at-cost invoices plus a year-3-5 capex forecast per villa. Sold white-label so the VMC presents it as their own upgraded service. Spreadsheets + WhatsApp + shared drive.",
+   "revenue_model": "Per-villa monthly program fee (Rp600k-1.2M) charged to the VMC + one-off onboarding audit fee per villa (Rp1.5-2.5M); vendor rates passed through at cost, no hidden markup (that is the product)",
+   "evidence_ids": [
+    "E-072",
+    "E-073",
+    "E-074",
+    "E-075",
+    "E-083",
+    "E-085"
+   ],
+   "existing_competitors": "Mr Fixit / The Bali Handyman (reactive break-fix, premium expat pricing), fragmented one-crew AC/pool vendors (no records), pool-service subscriptions at IDR 1.5-2M/month (single trade), CMMS software (UpKeep/Limble — no field network, near-zero SME adoption), VMCs' own in-house handymen.",
+   "differentiation": "No provider combines multi-trade PM scheduling, asset history and owner-grade transparent reporting; software vendors have no field layer, field vendors have no records layer. Converts maintenance from a distrust liability (E-085) into a client-retention feature during the oversupply shakeout, at a fee far below one staff engineer per 20 villas.",
+   "pilot_shape_30d": "10-villa pilot with one VMC, Rp15-25M: weeks 1-2 on-site asset audit and register per villa (phone camera + spreadsheet template); week 3 PM calendar + pre-negotiated vendor rate card; week 4 first PM cycle dispatched and first owner-facing photo report pack delivered. Success metric: report pack shown to 2-3 real villa owners by the VMC.",
+   "est_startup_cost_usd": 5000,
+   "est_monthly_price_usd": "USD 37-75 per villa/month (Rp600k-1.2M); a 20-villa VMC pays USD 740-1,500/month; anchored to published pool-service subscriptions of IDR 1.5-2M/villa/month for a single trade and the 5-10%-of-revenue maintenance budgets VMCs already administer",
+   "risks": [
+    "VMCs that profit from opaque repair markups are structurally hostile — the buyable market is the honest/ambitious subset",
+    "Technician scarcity (E-083) applies to the vendor bench; QC failures land on our brand",
+    "VMCs may copy the templates in-house after year one — mitigate via the vendor rate card and cross-portfolio failure data they can't replicate",
+    "Travel time outside the dense Canggu-Seminyak corridor erodes margin",
+    "Villa oversupply shakeout can shrink or bankrupt client portfolios mid-contract"
+   ],
+   "reject_flags": [],
+   "merged_from": []
+  },
+  {
+   "id": "C-20",
+   "name": "Technical Trades Bench — verified engineering & kitchen-tech hiring desk",
+   "one_liner": "Success-fee hiring desk for the roles Bali hotels chronically cannot fill or vet — AC/refrigeration/electrical technicians and kitchen technical staff — differentiated by hands-on practical trade tests instead of CV screening, at the market-standard one-month-salary fee.",
+   "target_segment": "Independent boutique hotels and small resorts (engineering-dependent, no corporate HR) in Badung/Ubud, plus pre-opening properties",
+   "buyer": "Chief engineer / HR manager / owner",
+   "business_model": "A 2-person desk: continuously source technicians via HHRMA boards, Facebook trade groups and tukang networks; run each candidate through a standardized practical assessment (rented workshop corner with AC split unit, wiring board, pump rig — ~USD 2k of test kit) plus reference and certificate checks; present hotels a shortlist with scored trade-test results. Phase 1 legally structured as screening/assessment consulting (client posts the job and makes the hire; we assess) to defer LPTKS placement licensing; the license is obtained as revenue proves out. Optional retainer: 72-hour vetted temp cover from a freelancer bench for equipment-down emergencies.",
+   "revenue_model": "Success fee = 1 month gross salary per verified hire (market standard) + optional monthly bench retainer (Rp1-2M) for priority temp cover",
+   "evidence_ids": [
+    "E-083",
+    "E-067",
+    "E-057",
+    "E-071",
+    "E-155"
+   ],
+   "existing_competitors": "Free HHRMA boards and Facebook groups (the default, zero screening), Bali Talent Hunters and similar generalist agencies (1-month-salary fee, no technical assessment capability), RecruitABLE (app matching, rank-and-file F&B focus), in-house poaching with 20-35% premiums.",
+   "differentiation": "Every incumbent screens paper; none can tell a hotel whether a 'technician' can actually diagnose a tripping compressor. The practical trade test attacks mis-hire cost (replacement 50-200% of annual salary, E-067) rather than pretending to fix the labor shortage, and justifies the same fee generalists charge for unscreened CVs. Engineering roles are poached less by cruise lines, so placements stick longer.",
+   "pilot_shape_30d": "Two hotels with open engineering vacancies (found on HHRMA today), success-fee terms signed in week 1; weeks 2-3 source and trade-test 10-15 candidates; week 4 shortlists delivered, 2-3 hires closed at Rp3.5-7M fee each (~USD 650-1,300 pilot revenue). Test rig is a rented corner of a partner AC workshop — no premises.",
+   "est_startup_cost_usd": 4000,
+   "est_monthly_price_usd": "USD 215-430 per hire (Rp3.5-7M = one month of the technician salary band); a hotel filling ~6 technical roles/year ≈ USD 110-215/month equivalent, plus USD 60-125/month bench retainer where sold; anchored to Bali Talent Hunters' published 1-month-salary pricing",
+   "risks": [
+    "The root constraint is candidate supply, not matching — if the bench can't be filled, the model starves (strongest failure risk in the staffing lane)",
+    "Free channels anchor willingness-to-pay near zero for easy roles; must stay strictly in hard technical niches",
+    "HR budgets are the first cut in downturns (2025 austerity shock)",
+    "Guarantee expectations (free replacement if hire quits) compress effective margins"
+   ],
+   "reject_flags": [
+    "grey-zone-licensed-sector: success-fee-per-hire is job placement in substance, a Manpower-licensed activity (LPTKS); the phase-1 'assessment consulting' structuring is a generator-admitted workaround that PP 28/2025's sanction toolkit could treat as unlicensed placement"
+   ],
+   "merged_from": []
+  }
+ ],
+ "judgeResults": [
+  {
+   "judge": "veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)",
+   "scores": [
+    {
+     "concept_id": "C-01",
+     "pain_severity": 16,
+     "wtp_roi": 14,
+     "recurring_revenue": 10,
+     "margin_capital": 11,
+     "pilot_30d": 7,
+     "access_sales": 6,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 72,
+     "reject_flags": [],
+     "comment": "Owners already fund purchasing headcount (E-001) and quietly suspect kickbacks — a buyer-side desk with invoice-provable savings sells. But purchasing staff will sabotage, and savings fade after the first retender; year-two renewal is the fight. Solid concept, route economics fragile."
+    },
+    {
+     "concept_id": "C-02",
+     "pain_severity": 13,
+     "wtp_roi": 11,
+     "recurring_revenue": 9,
+     "margin_capital": 12,
+     "pilot_30d": 4,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 62,
+     "reject_flags": [],
+     "comment": "Real pain (E-115) but dozens of true groups exist, owners are secretive, and collecting 90 days of invoices under NDA in two weeks is fantasy. Distributors will rebate members directly to break the pool. GPO logic is sound; Bali sociology isn't. Pilot slips past 30 days."
+    },
+    {
+     "concept_id": "C-03",
+     "pain_severity": 17,
+     "wtp_roi": 15,
+     "recurring_revenue": 12,
+     "margin_capital": 12,
+     "pilot_30d": 9,
+     "access_sales": 8,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 81,
+     "reject_flags": [],
+     "comment": "Theft and pour-cost bleed keep beach-club owners awake; 100+ live cost-control vacancies (E-018) are buying intent you can call today. Outsider counts beat a poachable, corruptible FTE; priced against salaries, the audit pilot closes fast with expat owners. Some contracts die when findings hit the chef."
+    },
+    {
+     "concept_id": "C-04",
+     "pain_severity": 13,
+     "wtp_roi": 11,
+     "recurring_revenue": 7,
+     "margin_capital": 10,
+     "pilot_30d": 3,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 56,
+     "reject_flags": [
+      "30-day-paid-pilot-doubtful: resort-tier GM+owner+controller committees don't sign Rp20M inside 30 days without pre-warmed association intros"
+     ],
+     "comment": "Hyatt's USD 340k (E-022) borrows well, but independent-resort committees are slow, chefs take waste audits as accusations, and the monitoring retainer is thin. A program business, not a compounding one — and savings attribution gets noisy with occupancy swings."
+    },
+    {
+     "concept_id": "C-05",
+     "pain_severity": 12,
+     "wtp_roi": 10,
+     "recurring_revenue": 9,
+     "margin_capital": 9,
+     "pilot_30d": 6,
+     "access_sales": 6,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 60,
+     "reject_flags": [],
+     "comment": "One VMC buyer covering 60 villas is the right wedge, but utilities are owner-paid pass-throughs, savings are behavioral, villa staff won't WhatsApp meter readings reliably, and SIPA registration triggers taxes clients prefer to dodge (E-080). Energy+water+compliance+trust in one pitch dies in the ops meeting."
+    },
+    {
+     "concept_id": "C-06",
+     "pain_severity": 16,
+     "wtp_roi": 13,
+     "recurring_revenue": 10,
+     "margin_capital": 8,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 2,
+     "total": 64,
+     "reject_flags": [
+      "licensing-unverified: recurring fee-based freight coordination may require JPT freight-forwarding licensing — chair-noted, unresolved, risks unlicensed operation in a licensed sector"
+     ],
+     "comment": "Acute verified pain (E-145/146: 5-day queues, 4x prices) and the prepaid-agent model dodges the Eden Farm receivables trap. But ~15 buyers total, weather-idle trips, port middlemen politics, government actively fixing the ferry, and open JPT question. Good wedge cash, not a durable business."
+    },
+    {
+     "concept_id": "C-07",
+     "pain_severity": 10,
+     "wtp_roi": 8,
+     "recurring_revenue": 9,
+     "margin_capital": 10,
+     "pilot_30d": 6,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 56,
+     "reject_flags": [],
+     "comment": "Shelfware is real (E-009) but it doesn't bleed like theft — owners won't pay Rp2-3M/month to babysit a Rp300k subscription, and the concept admits WTP is the least-evidenced in the cost lane. Better as a module inside C-03 than a standalone."
+    },
+    {
+     "concept_id": "C-08",
+     "pain_severity": 15,
+     "wtp_roi": 16,
+     "recurring_revenue": 10,
+     "margin_capital": 12,
+     "pilot_30d": 8,
+     "access_sales": 8,
+     "whitespace": 2,
+     "regulatory": 4,
+     "total": 75,
+     "reject_flags": [],
+     "comment": "The one lane with proven service pricing (IDR 10-60M/month, E-048) — undercutting at Rp6-9M against a Rp278M/yr hire works. But it's crowded (ZUZU, Bali Cabin, The Percentage), uplift is unprovable in a discount war with junk STR data (E-139/140), and month-to-month means low-season churn."
+    },
+    {
+     "concept_id": "C-09",
+     "pain_severity": 12,
+     "wtp_roi": 10,
+     "recurring_revenue": 9,
+     "margin_capital": 10,
+     "pilot_30d": 8,
+     "access_sales": 7,
+     "whitespace": 3,
+     "regulatory": 3,
+     "total": 62,
+     "reject_flags": [],
+     "comment": "Slow WhatsApp replies leak bookings — true — but the price anchor is a Rp4-6M reservation agent, the conversion stat is vendor-claimed (E-051), attribution fights are certain, and VMCs poach the playbook by month three. Cheap credible pilot, small ACV, real PDP homework."
+    },
+    {
+     "concept_id": "C-10",
+     "pain_severity": 18,
+     "wtp_roi": 16,
+     "recurring_revenue": 8,
+     "margin_capital": 12,
+     "pilot_30d": 10,
+     "access_sales": 8,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 79,
+     "reject_flags": [],
+     "comment": "The 1-Aug delisting (E-054) lands in three weeks — VMC WhatsApp groups are panicking right now, post-Bingin (E-109) nobody calls the bluff. Existential pain, 'stay bookable' is literal ROI, Rp750k audits close this week. Capped by the hope-based recurring tail and Bali's documented deadline-slip pattern."
+    },
+    {
+     "concept_id": "C-11",
+     "pain_severity": 12,
+     "wtp_roi": 9,
+     "recurring_revenue": 5,
+     "margin_capital": 9,
+     "pilot_30d": 6,
+     "access_sales": 6,
+     "whitespace": 2,
+     "regulatory": 2,
+     "total": 51,
+     "reject_flags": [
+      "licensing-unverified: fee-based tenancy intermediation may trigger property-brokerage registration (chair-noted, unresolved)"
+     ],
+     "comment": "Everyone wants empty villas filled; nobody pays until it happens. Success fees are lumpy pocket money (~USD 110/contract-month), long-stay demand depth is unproven, managers resent monthly-rate dilution, and Facebook does this free. Side hustle economics, plus an open brokerage-licensing question."
+    },
+    {
+     "concept_id": "C-12",
+     "pain_severity": 8,
+     "wtp_roi": 9,
+     "recurring_revenue": 8,
+     "margin_capital": 10,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 3,
+     "total": 52,
+     "reject_flags": [],
+     "comment": "Handing guest phone numbers to a third party is a trust and UU PDP hurdle GMs feel viscerally; the economics are Oaky vendor marketing (E-055, unverified); departments fumble fulfillment and blame you. Low-risk trial, low-value outcome — underexploited upsell isn't a bleeding neck."
+    },
+    {
+     "concept_id": "C-13",
+     "pain_severity": 12,
+     "wtp_roi": 13,
+     "recurring_revenue": 7,
+     "margin_capital": 12,
+     "pilot_30d": 7,
+     "access_sales": 6,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 65,
+     "reject_flags": [],
+     "comment": "Uncharged VCCs are real money — I've seen the backlog myself. But the magnitude is unquantified (the first five audits ARE the market test), handing bank statements to a stranger makes first closes slow, and clean books churn after one cycle. Great contingency wedge, questionable retainer."
+    },
+    {
+     "concept_id": "C-14",
+     "pain_severity": 8,
+     "wtp_roi": 7,
+     "recurring_revenue": 9,
+     "margin_capital": 11,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 3,
+     "total": 53,
+     "reject_flags": [
+      "weak-measurable-customer-roi: value is trust/retention, not attributable cash; pilot success metric itself is non-financial"
+     ],
+     "comment": "Independence-as-product is clever but soft: the buyer is the honest minority, ROI is unmeasurable (flagged), and no VMC hands extranet credentials to a no-name startup. The badge needs years of credibility it doesn't have. Channel hijacking (E-094) is real; this fix doesn't monetize it."
+    },
+    {
+     "concept_id": "C-15",
+     "pain_severity": 7,
+     "wtp_roi": 7,
+     "recurring_revenue": 5,
+     "margin_capital": 10,
+     "pilot_30d": 5,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 46,
+     "reject_flags": [
+      "unverified-customer-roi: 5-8% certified-rate premium is unverified aggregator content (E-040); certifier fees/timelines unconfirmed"
+     ],
+     "comment": "A badge with an unverified rate premium, unverified certifier costs, and a Booking.com policy that already flipped once (2024). In a margin squeeze the owner asks 'what does it pay me?' and the answer is a shrug. Project revenue, thin renewal tail, cohort assembly won't fit 30 days."
+    },
+    {
+     "concept_id": "C-16",
+     "pain_severity": 18,
+     "wtp_roi": 14,
+     "recurring_revenue": 11,
+     "margin_capital": 11,
+     "pilot_30d": 9,
+     "access_sales": 8,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 79,
+     "reject_flags": [],
+     "comment": "Best-evidenced panic in the ledger: 298 sanctioned (E-137), license-freeze/jail sanctions (E-128), trucks queued (E-138), 'no sorting no collection' live since July 1. One group buyer covers all outlets and BRCA does the fear marketing free. Risks: enforcement fizzle, and a Rp3.5M staffer copying the SOPs."
+    },
+    {
+     "concept_id": "C-17",
+     "pain_severity": 14,
+     "wtp_roi": 10,
+     "recurring_revenue": 7,
+     "margin_capital": 10,
+     "pilot_30d": 2,
+     "access_sales": 4,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 55,
+     "reject_flags": [
+      "30-day-paid-pilot-doubtful: PHRI-mediated committee of GMs voting a Rp30-50M fee is a quarter-long political sale, not 30 days"
+     ],
+     "comment": "Right pain (E-031/E-090: hotels pooling iuran), wrong sale: association committees move at banjar speed, the ops retainer only starts at machine commissioning months later, and every machine breakdown lands on your name though hotels own it. Neutral-broker positioning is genuinely smart; timing kills it."
+    },
+    {
+     "concept_id": "C-18",
+     "pain_severity": 9,
+     "wtp_roi": 9,
+     "recurring_revenue": 9,
+     "margin_capital": 10,
+     "pilot_30d": 6,
+     "access_sales": 6,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 57,
+     "reject_flags": [],
+     "comment": "The 50%+1 rule exists (E-060) but nobody I know has lost a license over it — enforcement is lax and subsidized batches undercut pricing at random. The 10-pax rate-spread margin (E-132) is real but tiny; needs 15-20 properties to pay one founder. Tidy small business, not a 24-month cash winner."
+    },
+    {
+     "concept_id": "C-19",
+     "pain_severity": 12,
+     "wtp_roi": 9,
+     "recurring_revenue": 10,
+     "margin_capital": 10,
+     "pilot_30d": 6,
+     "access_sales": 6,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 61,
+     "reject_flags": [],
+     "comment": "Salt-air decay and owner distrust are real (E-072, E-085), but VMCs profiting from opaque markups won't buy transparency, and the honest ones copy your templates after year one. Rp1M/villa/month for a calendar plus spreadsheet is a hard renewal — the lane itself says PM willingness-to-pay is unproven."
+    },
+    {
+     "concept_id": "C-20",
+     "pain_severity": 11,
+     "wtp_roi": 8,
+     "recurring_revenue": 4,
+     "margin_capital": 8,
+     "pilot_30d": 6,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 1,
+     "total": 47,
+     "reject_flags": [
+      "grey-zone-licensed-sector: success-fee-per-hire is job placement in substance (LPTKS-licensed); the 'assessment consulting' phase-1 structure is an admitted workaround exposed to PP 28/2025 sanctions"
+     ],
+     "comment": "Trade-testing beats CV screening, but you can't place technicians who don't exist — candidate supply is the binding constraint (E-083 cuts both ways). Success fees are lumpy pocket money against free HHRMA anchors, and the licensing dressing is exactly the grey zone the spec bans."
+    }
+   ]
+  },
+  {
+   "judge": "skeptical-cfo",
+   "scores": [
+    {
+     "concept_id": "C-01",
+     "pain_severity": 15,
+     "wtp_roi": 13,
+     "recurring_revenue": 10,
+     "margin_capital": 11,
+     "pilot_30d": 7,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 69,
+     "reject_flags": [],
+     "comment": "Budget exists (E-001: Rp120-250M/yr headcount) so this is a substitution sale, but the incumbent staff sabotage it (kickbacks) and savings attribution is noisy with chili +96% YoY. Route economics fragile at 6-8 hotels; margins hold ~65% if one team truly carries 8 clients."
+    },
+    {
+     "concept_id": "C-02",
+     "pain_severity": 12,
+     "wtp_roi": 9,
+     "recurring_revenue": 7,
+     "margin_capital": 12,
+     "pilot_30d": 5,
+     "access_sales": 4,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 57,
+     "reject_flags": [],
+     "comment": "Critic flagged this segment evidence-thin (one operator-side signal). Savings-share collection is a fight; free-riders quit post-tender; distributors rebate around the pool. Dozens of true groups means breakeven needs an implausible market share. Asset-light is the only redeeming line item."
+    },
+    {
+     "concept_id": "C-03",
+     "pain_severity": 16,
+     "wtp_roi": 14,
+     "recurring_revenue": 10,
+     "margin_capital": 12,
+     "pilot_30d": 9,
+     "access_sales": 7,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 75,
+     "reject_flags": [],
+     "comment": "Best cash case: 100+ live vacancies (E-018) prove budget already allocated; Rp7.5M audit converts fast; one controller at Rp6M serving 4-5 venues paying Rp5-10M each is real ~65-70% gross margin. Discount for staff-implication blowups and Canggu venue mortality."
+    },
+    {
+     "concept_id": "C-04",
+     "pain_severity": 15,
+     "wtp_roi": 12,
+     "recurring_revenue": 7,
+     "margin_capital": 10,
+     "pilot_30d": 4,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 61,
+     "reject_flags": [
+      "30-day-paid-pilot-doubtful"
+     ],
+     "comment": "Hyatt's USD 85k/property (E-022) is chain-borrowed proof, not independent-resort WTP. Resort committee sales blow the 30-day window; revenue is program-shaped, not recurring; monitoring retainer is pocket change. Throughput-limited consulting — founder time caps income around 6-8 programs/year."
+    },
+    {
+     "concept_id": "C-05",
+     "pain_severity": 13,
+     "wtp_roi": 10,
+     "recurring_revenue": 9,
+     "margin_capital": 9,
+     "pilot_30d": 7,
+     "access_sales": 6,
+     "whitespace": 4,
+     "regulatory": 3,
+     "total": 61,
+     "reject_flags": [],
+     "comment": "Behavioral savings mean gain-share disputes; $10-20/villa monitoring is tiny ACV; needs a scarce technical hire (E-083) eating margin. Badung couldn't collect Rp42.9B in water tax — my collection-risk proxy. SIPA angle sells non-compliance clients prefer to ignore. Portfolio buyer is the one strength."
+    },
+    {
+     "concept_id": "C-06",
+     "pain_severity": 16,
+     "wtp_roi": 14,
+     "recurring_revenue": 10,
+     "margin_capital": 8,
+     "pilot_30d": 7,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 2,
+     "total": 66,
+     "reject_flags": [
+      "possible-unlicensed-freight-forwarding: recurring paid freight coordination may require JPT licensing — unresolved in legal lane"
+     ],
+     "comment": "Acute, HIGH-confidence pain (5-day queues, 4x prices) and prepay kills receivables risk. But $8k startup consumes the budget, weather idles paid capacity, ~10-20 resorts cap revenue, and government ferry fixes erode the wedge. JPT licensing question unpriced."
+    },
+    {
+     "concept_id": "C-07",
+     "pain_severity": 11,
+     "wtp_roi": 8,
+     "recurring_revenue": 9,
+     "margin_capital": 10,
+     "pilot_30d": 7,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 57,
+     "reject_flags": [],
+     "comment": "Generator admits WTP is the least-evidenced in the cost lane — no Bali group pays for inventory tooling. Rp2-3M/outlet needs 30+ outlets to matter; data-ops quality depends on the same client discipline that broke the software. ESB platform risk. Slow grind to modest profit."
+    },
+    {
+     "concept_id": "C-08",
+     "pain_severity": 15,
+     "wtp_roi": 15,
+     "recurring_revenue": 9,
+     "margin_capital": 11,
+     "pilot_30d": 8,
+     "access_sales": 6,
+     "whitespace": 2,
+     "regulatory": 4,
+     "total": 70,
+     "reject_flags": [],
+     "comment": "Strongest documented WTP in the file (IDR 10-60M/month, E-048/E-096) and analyst-carries-10-properties math is genuinely profitable. But month-to-month contracts plus unprovable uplift (STR data contested, discount war) equals churn in low season, and ZUZU/BookAndLink/Bali Cabin already crowd the shelf."
+    },
+    {
+     "concept_id": "C-09",
+     "pain_severity": 12,
+     "wtp_roi": 11,
+     "recurring_revenue": 9,
+     "margin_capital": 9,
+     "pilot_30d": 8,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 62,
+     "reject_flags": [],
+     "comment": "The 65%-conversion-loss stat is vendor-unverified; Indonesia's 16.5% direct share caps upside. Attribution disputes over commission are inevitable, and a trained client poaches the playbook. Cheap fast pilot and pooled-pod economics are decent, but base fees near one local salary limit margin."
+    },
+    {
+     "concept_id": "C-10",
+     "pain_severity": 18,
+     "wtp_roi": 15,
+     "recurring_revenue": 7,
+     "margin_capital": 12,
+     "pilot_30d": 9,
+     "access_sales": 7,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 75,
+     "reject_flags": [],
+     "comment": "Existential pain with a dated trigger inside the pilot window (E-054, HIGH) — the fastest cash of the field at $3.5k in. But I'm buying a spike, not a business: enforcement slipped four times in the waste lane, monitoring retainer is thin, and the 24-month P&L depends on converting panic buyers."
+    },
+    {
+     "concept_id": "C-11",
+     "pain_severity": 11,
+     "wtp_roi": 9,
+     "recurring_revenue": 6,
+     "margin_capital": 10,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 2,
+     "total": 52,
+     "reject_flags": [
+      "possible-unlicensed-brokerage: fee-based tenancy intermediation may trigger property-brokerage registration — unresolved in legal lane"
+     ],
+     "comment": "Oversupply magnitude is single-vendor (E-139) and long-stay demand depth is untested — success-fee revenue is lumpy, collected from stressed operators, at ~$110/month per contract. Manager incentives cut against monthly rates. Cheap to try, but I can't underwrite 24-month profit on it."
+    },
+    {
+     "concept_id": "C-12",
+     "pain_severity": 9,
+     "wtp_roi": 10,
+     "recurring_revenue": 8,
+     "margin_capital": 9,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 3,
+     "total": 53,
+     "reject_flags": [],
+     "comment": "Revenue case rests on Oaky's own marketing (E-055, vendor claim, methodology unstated). Ancillary upsell is the definition of nice-to-have when occupancy drops; $200 base barely covers agent labor if attachment disappoints; PII handling adds tail risk. Rev-share alignment is the one honest feature."
+    },
+    {
+     "concept_id": "C-13",
+     "pain_severity": 11,
+     "wtp_roi": 11,
+     "recurring_revenue": 6,
+     "margin_capital": 11,
+     "pilot_30d": 7,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 59,
+     "reject_flags": [],
+     "comment": "Contingency pricing is real ROI, but recoverable leakage per hotel is unquantified — the first five audits are the market test, on my dime. Clean books churn after one cycle; OTA stonewalling stretches contingency cash; bank-statement access makes first closes slow. $2k in is the saving grace."
+    },
+    {
+     "concept_id": "C-14",
+     "pain_severity": 9,
+     "wtp_roi": 7,
+     "recurring_revenue": 8,
+     "margin_capital": 8,
+     "pilot_30d": 7,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 51,
+     "reject_flags": [
+      "weak-measurable-customer-roi: value is trust/retention, not attributable cash; pilot success metric is non-financial"
+     ],
+     "comment": "The victim (owner) isn't the buyer (manager); honest managers self-select a tiny market for a $20-25/villa fee that must cover fiddly multi-channel reconciliation labor. No cash ROI to point at when renewal comes. Cheapest concept to start, hardest to prove worth paying for."
+    },
+    {
+     "concept_id": "C-15",
+     "pain_severity": 10,
+     "wtp_roi": 10,
+     "recurring_revenue": 5,
+     "margin_capital": 10,
+     "pilot_30d": 7,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 54,
+     "reject_flags": [
+      "unverified-customer-roi: 5-8% certified-rate premium is unverified aggregator content; certifier costs/timelines unconfirmed"
+     ],
+     "comment": "The rate-premium claim is unverified and certifier costs are an admitted evidence gap — I'm selling an ROI I can't demonstrate. Project revenue with trivial renewal tail means perpetual re-selling; Booking/BeCause could subsidize the pathway to zero. CHSE precedent (protested-but-paid) is the only real anchor."
+    },
+    {
+     "concept_id": "C-16",
+     "pain_severity": 18,
+     "wtp_roi": 13,
+     "recurring_revenue": 10,
+     "margin_capital": 11,
+     "pilot_30d": 8,
+     "access_sales": 7,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 75,
+     "reject_flags": [],
+     "comment": "Best-evidenced pain in the ledger (517 inspected, 100% non-compliant, 298 sanctioned, license freezes — E-137/E-128 HIGH) and the sanction list is literally a lead list. Marked down for enforcement fizzle (44 defiant, zero closures) and Rp3.5M-staffer substitution once SOPs exist. Clean no-hauling structure."
+    },
+    {
+     "concept_id": "C-17",
+     "pain_severity": 14,
+     "wtp_roi": 10,
+     "recurring_revenue": 8,
+     "margin_capital": 10,
+     "pilot_30d": 3,
+     "access_sales": 4,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 57,
+     "reject_flags": [
+      "30-day-paid-pilot-doubtful: multi-hotel association-mediated cluster sales realistically exceed the window"
+     ],
+     "comment": "Rp30-50M fees against Rp150-400M capex is honest value, but a 5-8 GM cluster vote through PHRI in 30 days is fantasy, viable clusters number single digits, and the retainer only starts when someone else's machine works. Feasibility fees are consulting income, not a compounding business."
+    },
+    {
+     "concept_id": "C-18",
+     "pain_severity": 10,
+     "wtp_roi": 9,
+     "recurring_revenue": 9,
+     "margin_capital": 10,
+     "pilot_30d": 7,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 58,
+     "reject_flags": [],
+     "comment": "Real price anchors (Duta Rp975k-1.3M/head, E-132) but blended $140-230/month per client means 15-20 properties just to pay one founder — and government free batches can vaporize the batch margin any quarter. Enforcement of 50%+1 is unproven at audit level. Clean legal structure, thin economics."
+    },
+    {
+     "concept_id": "C-19",
+     "pain_severity": 12,
+     "wtp_roi": 10,
+     "recurring_revenue": 10,
+     "margin_capital": 10,
+     "pilot_30d": 7,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 62,
+     "reject_flags": [],
+     "comment": "Decay and distrust are documented (E-072/E-085), but Rp75k tukang anchors WTP and the lane digest says organized-PM willingness is unproven. Buyable market excludes markup-hostile VMCs; templates get copied after year one; portfolio shakeout shrinks clients mid-contract. Decent recurring shape if the honest subset is big enough."
+    },
+    {
+     "concept_id": "C-20",
+     "pain_severity": 12,
+     "wtp_roi": 11,
+     "recurring_revenue": 5,
+     "margin_capital": 8,
+     "pilot_30d": 7,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 1,
+     "total": 53,
+     "reject_flags": [
+      "grey-zone-licensed-sector: success-fee placement is LPTKS-licensable in substance; 'assessment consulting' phase-1 structuring is an admitted workaround under PP 28/2025"
+     ],
+     "comment": "Fee anchor is real (Bali Talent Hunters, 1 month salary) but revenue is transactional, HR budgets die first in downturns (2025 austerity), candidate supply is the admitted binding constraint, and the licensing workaround is exactly the grey zone the spec bans. Pilot cash of $1,300 doesn't fund a business."
+    }
+   ]
+  },
+  {
+   "judge": "conservative-investor",
+   "scores": [
+    {
+     "concept_id": "C-01",
+     "pain_severity": 16,
+     "wtp_roi": 14,
+     "recurring_revenue": 10,
+     "margin_capital": 11,
+     "pilot_30d": 6,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 3,
+     "total": 69,
+     "reject_flags": [],
+     "comment": "Substitutes salaries hotels demonstrably pay (E-001/E-098) and E-008's 15.77% leakage is real. But purchasing-staff kickback resistance makes the sale political, savings attribution is noisy in a +96% chili market, and the rebuilt price file is capturable — churn risk after year one."
+    },
+    {
+     "concept_id": "C-02",
+     "pain_severity": 12,
+     "wtp_roi": 11,
+     "recurring_revenue": 8,
+     "margin_capital": 12,
+     "pilot_30d": 5,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 3,
+     "total": 60,
+     "reject_flags": [],
+     "comment": "Asset-light GPO structure correctly avoids the Eden Farm trap, but the segment is critic-flagged evidence-thin (E-115 is a 2016 interview), TAM is dozens of groups, free-riders and distributor counter-rebates are unsolved, and getting invoices under NDA from 3-4 groups in two weeks is optimistic."
+    },
+    {
+     "concept_id": "C-03",
+     "pain_severity": 17,
+     "wtp_roi": 15,
+     "recurring_revenue": 11,
+     "margin_capital": 11,
+     "pilot_30d": 8,
+     "access_sales": 7,
+     "whitespace": 3,
+     "regulatory": 3,
+     "total": 75,
+     "reject_flags": [],
+     "comment": "Best boring-cash profile in the field: 100+ live cost-control vacancies (E-018) are a warm target list, leakage is quantified (E-008, E-016), and the Rp7.5M audit converts fast. Docked for ESB's cheap software push, Canggu venue churn, and hands-on delivery needing an Indonesian structure."
+    },
+    {
+     "concept_id": "C-04",
+     "pain_severity": 14,
+     "wtp_roi": 11,
+     "recurring_revenue": 6,
+     "margin_capital": 10,
+     "pilot_30d": 3,
+     "access_sales": 4,
+     "whitespace": 3,
+     "regulatory": 3,
+     "total": 54,
+     "reject_flags": [
+      "30-day-paid-pilot-doubtful"
+     ],
+     "comment": "Hyatt's USD 340k saving (E-022) is chain-tier borrowed ROI; independents' WTP is unproven. Resort GM+owner+controller sales cycles exceed 30 days by the generator's own admission, savings attribution swings with occupancy, and the recurring tail is a thin Rp monitoring fee."
+    },
+    {
+     "concept_id": "C-05",
+     "pain_severity": 12,
+     "wtp_roi": 9,
+     "recurring_revenue": 9,
+     "margin_capital": 9,
+     "pilot_30d": 5,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 3,
+     "total": 56,
+     "reject_flags": [],
+     "comment": "Real costs (E-077 tariffs, E-078 water) but split incentives kill it: the VMC buyer passes bills to owners, savings are behavioral, and SIPA registration triggers new groundwater tax clients may prefer avoiding (E-080/E-081). Needs a scarce technical hire (E-083). Too many moving parts for a 1-3 team."
+    },
+    {
+     "concept_id": "C-06",
+     "pain_severity": 16,
+     "wtp_roi": 13,
+     "recurring_revenue": 11,
+     "margin_capital": 8,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 2,
+     "total": 65,
+     "reject_flags": [
+      "possible-JPT-freight-licensing-unverified"
+     ],
+     "comment": "Freshest acute pain in the base (E-145/E-146, June 2026) under a 2-4x price umbrella, and prepay-agent avoids working capital. But ~10-20 resorts total, weather idles margin, government is actively adding ferry capacity, desa adat port politics, and the freight-licensing question is unresolved."
+    },
+    {
+     "concept_id": "C-07",
+     "pain_severity": 12,
+     "wtp_roi": 9,
+     "recurring_revenue": 8,
+     "margin_capital": 10,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 57,
+     "reject_flags": [],
+     "comment": "Shelfware failure is documented once, in Surabaya (E-09), and WTP for software-adjacent service is self-admittedly the least-evidenced in the cost lane. Platform dependence on ESB, low ACV needing 30+ outlets, and data-ops inheriting the same client-discipline failure one layer up."
+    },
+    {
+     "concept_id": "C-08",
+     "pain_severity": 15,
+     "wtp_roi": 15,
+     "recurring_revenue": 11,
+     "margin_capital": 12,
+     "pilot_30d": 8,
+     "access_sales": 7,
+     "whitespace": 2,
+     "regulatory": 4,
+     "total": 74,
+     "reject_flags": [],
+     "comment": "The one lane with hard WTP anchors (E-048/E-096: IDR 10-60M/month consulting) and a live intent list (E-047 job ads); mostly-remote delivery eases the legal profile. Docked hard on whitespace — ZUZU, Bali Cabin, ServiceKu crowd the space — and RevPAR uplift is contestable with unreliable STR data (E-139/E-140)."
+    },
+    {
+     "concept_id": "C-09",
+     "pain_severity": 12,
+     "wtp_roi": 11,
+     "recurring_revenue": 10,
+     "margin_capital": 9,
+     "pilot_30d": 7,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 3,
+     "total": 61,
+     "reject_flags": [],
+     "comment": "Pain documented (E-051/E-052) and the 5% vs 20% OTA arithmetic is clean, but Indonesia's 16.5% direct ceiling (E-046) caps upside, attribution disputes are baked in, 16h/day pod labor precedes revenue, and a trained client poaches the playbook. PDP guest-data exposure is real."
+    },
+    {
+     "concept_id": "C-10",
+     "pain_severity": 17,
+     "wtp_roi": 15,
+     "recurring_revenue": 7,
+     "margin_capital": 12,
+     "pilot_30d": 9,
+     "access_sales": 7,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 74,
+     "reject_flags": [],
+     "comment": "Government-sourced existential deadline (E-054) three weeks out — the strongest 30-day pilot in the field, backed by Bingin precedent (E-109). But Bali's enforcement slips four times out of four; this is a windfall, not a business, unless the unproven monitoring retainer attaches. Incumbents copy portfolio pricing in weeks."
+    },
+    {
+     "concept_id": "C-11",
+     "pain_severity": 12,
+     "wtp_roi": 10,
+     "recurring_revenue": 5,
+     "margin_capital": 9,
+     "pilot_30d": 6,
+     "access_sales": 6,
+     "whitespace": 2,
+     "regulatory": 2,
+     "total": 52,
+     "reject_flags": [
+      "possible-unlicensed-brokerage-unverified"
+     ],
+     "comment": "Oversupply is directionally real but magnitude is single-vendor (E-139); long-stay demand depth is untested, success fees are lumpy and collected from stressed operators, any freelancer can copy it tomorrow, and the property-brokerage licensing question is unresolved. A hustle, not a company."
+    },
+    {
+     "concept_id": "C-12",
+     "pain_severity": 9,
+     "wtp_roi": 10,
+     "recurring_revenue": 9,
+     "margin_capital": 9,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 3,
+     "total": 54,
+     "reject_flags": [],
+     "comment": "Upsell failure rests on one vendor case study (E-055, Oaky marketing) — this is opportunity-cost pain, not a bleeding wound. Rev-share economics are unverified by the generator's own admission, guest PII handling is business-ending if fumbled, and resort fulfillment failures land on the service."
+    },
+    {
+     "concept_id": "C-13",
+     "pain_severity": 11,
+     "wtp_roi": 12,
+     "recurring_revenue": 7,
+     "margin_capital": 11,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 4,
+     "total": 60,
+     "reject_flags": [],
+     "comment": "Contingency recovery is honest pricing, but the leakage pool is unquantified — the first five audits are the market test, and I don't fund market tests. Bank-statement access makes first closes slow, OTAs stonewall disputes, and clean-book clients churn after one cycle."
+    },
+    {
+     "concept_id": "C-14",
+     "pain_severity": 9,
+     "wtp_roi": 6,
+     "recurring_revenue": 9,
+     "margin_capital": 10,
+     "pilot_30d": 5,
+     "access_sales": 5,
+     "whitespace": 4,
+     "regulatory": 3,
+     "total": 51,
+     "reject_flags": [
+      "weak-measurable-customer-roi"
+     ],
+     "comment": "Channel hijacking is a named problem (E-094) but the buyer's return is trust, not cash — the pilot's own success metric is non-financial. Self-selecting honest-manager market, chicken-and-egg badge credibility, and one mishandled credential ends the franchise. Nobody sells this, possibly because nobody buys it."
+    },
+    {
+     "concept_id": "C-15",
+     "pain_severity": 8,
+     "wtp_roi": 8,
+     "recurring_revenue": 5,
+     "margin_capital": 10,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 49,
+     "reject_flags": [
+      "unverified-customer-roi"
+     ],
+     "comment": "Booking.com badge shift (E-040) is real but the rate premium is unverified aggregator content and certifier costs/timelines are unconfirmed — selling outcomes you cannot scope. Mostly one-off project revenue, small TAM, and Booking.com already changed badge policy once. CHSE precedent (E-041) shows grudging, protested payment."
+    },
+    {
+     "concept_id": "C-16",
+     "pain_severity": 17,
+     "wtp_roi": 13,
+     "recurring_revenue": 11,
+     "margin_capital": 11,
+     "pilot_30d": 7,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 3,
+     "total": 71,
+     "reject_flags": [],
+     "comment": "Best-evidenced pain in the ledger: 298 government sanction decrees, license-freeze threats, waste uncollected for days (E-137/E-138/E-128), with verified price anchors (E-124/E-126). Docked because 44 defiant businesses face no reported closures, an Rp3.5M staffer can absorb the role once SOPs exist, and processor capacity is a promise you don't control."
+    },
+    {
+     "concept_id": "C-17",
+     "pain_severity": 15,
+     "wtp_roi": 12,
+     "recurring_revenue": 6,
+     "margin_capital": 10,
+     "pilot_30d": 3,
+     "access_sales": 4,
+     "whitespace": 4,
+     "regulatory": 3,
+     "total": 57,
+     "reject_flags": [
+      "30-day-paid-pilot-doubtful"
+     ],
+     "comment": "Hotels are genuinely pooling iuran (E-031/E-090) and every current actor is conflicted, but selling a Rp30-50M fee to a committee of GMs through PHRI within 30 days requires catching a cluster mid-decision — a lottery ticket. Ops retainer only starts at commissioning, months out, and machine failures land on your name."
+    },
+    {
+     "concept_id": "C-18",
+     "pain_severity": 10,
+     "wtp_roi": 10,
+     "recurring_revenue": 10,
+     "margin_capital": 9,
+     "pilot_30d": 7,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 58,
+     "reject_flags": [],
+     "comment": "Mandate is real (E-060) and per-head pricing verified (E-132), with a concrete 10-pax rate-spread arbitrage. But enforcement is admittedly lax, government free batches can undercut any round, and ACV is so small that 15-20 properties yield modest founder income. Honest, boring, and too tiny."
+    },
+    {
+     "concept_id": "C-19",
+     "pain_severity": 13,
+     "wtp_roi": 10,
+     "recurring_revenue": 11,
+     "margin_capital": 9,
+     "pilot_30d": 6,
+     "access_sales": 5,
+     "whitespace": 3,
+     "regulatory": 4,
+     "total": 61,
+     "reject_flags": [],
+     "comment": "Decay and capex-wall pain is well documented (E-072/E-074) but the lane's own failure analysis says WTP for organized PM over cheap tukang is unproven, markup-profiting VMCs are structurally hostile (E-085), vendor QC failures land on your brand, and templates get copied in-house after year one."
+    },
+    {
+     "concept_id": "C-20",
+     "pain_severity": 13,
+     "wtp_roi": 10,
+     "recurring_revenue": 4,
+     "margin_capital": 8,
+     "pilot_30d": 6,
+     "access_sales": 6,
+     "whitespace": 3,
+     "regulatory": 1,
+     "total": 51,
+     "reject_flags": [
+      "grey-zone-licensed-sector"
+     ],
+     "comment": "Technician scarcity is real (E-083) and the trade-test wedge is clever, but success-fee-per-hire is job placement in substance — the 'assessment consulting' structuring is an admitted workaround for LPTKS licensing, which this spec auto-rejects. Candidate supply, not matching, is the binding constraint; revenue is lumpy and non-recurring."
+    }
+   ]
+  }
+ ],
+ "ranking": [
+  {
+   "id": "C-03",
+   "name": "CostControl Bureau — fractional food & beverage cost controller for beach clubs and high-volume restaurants",
+   "avg": 77,
+   "judgeTotals": [
+    81,
+    75,
+    75
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Theft and pour-cost bleed keep beach-club owners awake; 100+ live cost-control vacancies (E-018) are buying intent you can call today. Outsider counts beat a poachable, corruptible FTE; priced against salaries, the audit pilot closes fast with expat owners. Some contracts die when findings hit the chef.",
+    "[skeptical-cfo] Best cash case: 100+ live vacancies (E-018) prove budget already allocated; Rp7.5M audit converts fast; one controller at Rp6M serving 4-5 venues paying Rp5-10M each is real ~65-70% gross margin. Discount for staff-implication blowups and Canggu venue mortality.",
+    "[conservative-investor] Best boring-cash profile in the field: 100+ live cost-control vacancies (E-018) are a warm target list, leakage is quantified (E-008, E-016), and the Rp7.5M audit converts fast. Docked for ESB's cheap software push, Canggu venue churn, and hands-on delivery needing an Indonesian structure."
+   ]
+  },
+  {
+   "id": "C-10",
+   "name": "Relist & Defend — portfolio licensing health-check, OTA delisting rescue and permit-watch for villa management companies",
+   "avg": 76,
+   "judgeTotals": [
+    79,
+    75,
+    74
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] The 1-Aug delisting (E-054) lands in three weeks — VMC WhatsApp groups are panicking right now, post-Bingin (E-109) nobody calls the bluff. Existential pain, 'stay bookable' is literal ROI, Rp750k audits close this week. Capped by the hope-based recurring tail and Bali's documented deadline-slip pattern.",
+    "[skeptical-cfo] Existential pain with a dated trigger inside the pilot window (E-054, HIGH) — the fastest cash of the field at $3.5k in. But I'm buying a spike, not a business: enforcement slipped four times in the waste lane, monitoring retainer is thin, and the 24-month P&L depends on converting panic buyers.",
+    "[conservative-investor] Government-sourced existential deadline (E-054) three weeks out — the strongest 30-day pilot in the field, backed by Bingin precedent (E-109). But Bali's enforcement slips four times out of four; this is a windfall, not a business, unless the unproven monitoring retainer attaches. Incumbents copy portfolio pricing in weeks."
+   ]
+  },
+  {
+   "id": "C-16",
+   "name": "Waste Compliance Officer-as-a-Service for restaurant groups",
+   "avg": 75,
+   "judgeTotals": [
+    79,
+    75,
+    71
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Best-evidenced panic in the ledger: 298 sanctioned (E-137), license-freeze/jail sanctions (E-128), trucks queued (E-138), 'no sorting no collection' live since July 1. One group buyer covers all outlets and BRCA does the fear marketing free. Risks: enforcement fizzle, and a Rp3.5M staffer copying the SOPs.",
+    "[skeptical-cfo] Best-evidenced pain in the ledger (517 inspected, 100% non-compliant, 298 sanctioned, license freezes — E-137/E-128 HIGH) and the sanction list is literally a lead list. Marked down for enforcement fizzle (44 defiant, zero closures) and Rp3.5M-staffer substitution once SOPs exist. Clean no-hauling structure.",
+    "[conservative-investor] Best-evidenced pain in the ledger: 298 government sanction decrees, license-freeze threats, waste uncollected for days (E-137/E-138/E-128), with verified price anchors (E-124/E-126). Docked because 44 defiant businesses face no reported closures, an Rp3.5M staffer can absorb the role once SOPs exist, and processor capacity is a promise you don't control."
+   ]
+  },
+  {
+   "id": "C-08",
+   "name": "RevDesk Bali — fractional revenue-management desk for boutique hotels",
+   "avg": 73,
+   "judgeTotals": [
+    75,
+    70,
+    74
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] The one lane with proven service pricing (IDR 10-60M/month, E-048) — undercutting at Rp6-9M against a Rp278M/yr hire works. But it's crowded (ZUZU, Bali Cabin, The Percentage), uplift is unprovable in a discount war with junk STR data (E-139/140), and month-to-month means low-season churn.",
+    "[skeptical-cfo] Strongest documented WTP in the file (IDR 10-60M/month, E-048/E-096) and analyst-carries-10-properties math is genuinely profitable. But month-to-month contracts plus unprovable uplift (STR data contested, discount war) equals churn in low season, and ZUZU/BookAndLink/Bali Cabin already crowd the shelf.",
+    "[conservative-investor] The one lane with hard WTP anchors (E-048/E-096: IDR 10-60M/month consulting) and a live intent list (E-047 job ads); mostly-remote delivery eases the legal profile. Docked hard on whitespace — ZUZU, Bali Cabin, ServiceKu crowd the space — and RevPAR uplift is contestable with unreliable STR data (E-139/E-140)."
+   ]
+  },
+  {
+   "id": "C-01",
+   "name": "PurchasingDesk Bali — fractional purchasing manager for boutique hotels",
+   "avg": 70,
+   "judgeTotals": [
+    72,
+    69,
+    69
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Owners already fund purchasing headcount (E-001) and quietly suspect kickbacks — a buyer-side desk with invoice-provable savings sells. But purchasing staff will sabotage, and savings fade after the first retender; year-two renewal is the fight. Solid concept, route economics fragile.",
+    "[skeptical-cfo] Budget exists (E-001: Rp120-250M/yr headcount) so this is a substitution sale, but the incumbent staff sabotage it (kickbacks) and savings attribution is noisy with chili +96% YoY. Route economics fragile at 6-8 hotels; margins hold ~65% if one team truly carries 8 clients.",
+    "[conservative-investor] Substitutes salaries hotels demonstrably pay (E-001/E-098) and E-008's 15.77% leakage is real. But purchasing-staff kickback resistance makes the sale political, savings attribution is noisy in a +96% chili market, and the rebuilt price file is capturable — churn risk after year one."
+   ]
+  },
+  {
+   "id": "C-06",
+   "name": "Penida Supply Line — consolidated procurement runs for Nusa Penida resorts",
+   "avg": 65,
+   "judgeTotals": [
+    64,
+    66,
+    65
+   ],
+   "allFlags": [
+    "licensing-unverified: recurring fee-based freight coordination may require JPT freight-forwarding licensing — chair-noted, unresolved, risks unlicensed operation in a licensed sector",
+    "possible-unlicensed-freight-forwarding: recurring paid freight coordination may require JPT licensing — unresolved in legal lane",
+    "possible-JPT-freight-licensing-unverified"
+   ],
+   "hardReject": true,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Acute verified pain (E-145/146: 5-day queues, 4x prices) and the prepaid-agent model dodges the Eden Farm receivables trap. But ~15 buyers total, weather-idle trips, port middlemen politics, government actively fixing the ferry, and open JPT question. Good wedge cash, not a durable business.",
+    "[skeptical-cfo] Acute, HIGH-confidence pain (5-day queues, 4x prices) and prepay kills receivables risk. But $8k startup consumes the budget, weather idles paid capacity, ~10-20 resorts cap revenue, and government ferry fixes erode the wedge. JPT licensing question unpriced.",
+    "[conservative-investor] Freshest acute pain in the base (E-145/E-146, June 2026) under a 2-4x price umbrella, and prepay-agent avoids working capital. But ~10-20 resorts total, weather idles margin, government is actively adding ferry capacity, desa adat port politics, and the freight-licensing question is unresolved."
+   ]
+  },
+  {
+   "id": "C-09",
+   "name": "Direct Desk — after-hours WhatsApp booking-conversion pod for villa managers",
+   "avg": 61.7,
+   "judgeTotals": [
+    62,
+    62,
+    61
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Slow WhatsApp replies leak bookings — true — but the price anchor is a Rp4-6M reservation agent, the conversion stat is vendor-claimed (E-051), attribution fights are certain, and VMCs poach the playbook by month three. Cheap credible pilot, small ACV, real PDP homework.",
+    "[skeptical-cfo] The 65%-conversion-loss stat is vendor-unverified; Indonesia's 16.5% direct share caps upside. Attribution disputes over commission are inevitable, and a trained client poaches the playbook. Cheap fast pilot and pooled-pod economics are decent, but base fees near one local salary limit margin.",
+    "[conservative-investor] Pain documented (E-051/E-052) and the 5% vs 20% OTA arithmetic is clean, but Indonesia's 16.5% direct ceiling (E-046) caps upside, attribution disputes are baked in, 16h/day pod labor precedes revenue, and a trained client poaches the playbook. PDP guest-data exposure is real."
+   ]
+  },
+  {
+   "id": "C-13",
+   "name": "Leak Audit — OTA commission, parity and VCC receivables recovery for boutique hotels",
+   "avg": 61.3,
+   "judgeTotals": [
+    65,
+    59,
+    60
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Uncharged VCCs are real money — I've seen the backlog myself. But the magnitude is unquantified (the first five audits ARE the market test), handing bank statements to a stranger makes first closes slow, and clean books churn after one cycle. Great contingency wedge, questionable retainer.",
+    "[skeptical-cfo] Contingency pricing is real ROI, but recoverable leakage per hotel is unquantified — the first five audits are the market test, on my dime. Clean books churn after one cycle; OTA stonewalling stretches contingency cash; bank-statement access makes first closes slow. $2k in is the saving grace.",
+    "[conservative-investor] Contingency recovery is honest pricing, but the leakage pool is unquantified — the first five audits are the market test, and I don't fund market tests. Bank-statement access makes first closes slow, OTAs stonewall disputes, and clean-book clients churn after one cycle."
+   ]
+  },
+  {
+   "id": "C-19",
+   "name": "White-Label Preventive Maintenance Program for Villa Portfolios",
+   "avg": 61.3,
+   "judgeTotals": [
+    61,
+    62,
+    61
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Salt-air decay and owner distrust are real (E-072, E-085), but VMCs profiting from opaque markups won't buy transparency, and the honest ones copy your templates after year one. Rp1M/villa/month for a calendar plus spreadsheet is a hard renewal — the lane itself says PM willingness-to-pay is unproven.",
+    "[skeptical-cfo] Decay and distrust are documented (E-072/E-085), but Rp75k tukang anchors WTP and the lane digest says organized-PM willingness is unproven. Buyable market excludes markup-hostile VMCs; templates get copied after year one; portfolio shakeout shrinks clients mid-contract. Decent recurring shape if the honest subset is big enough.",
+    "[conservative-investor] Decay and capex-wall pain is well documented (E-072/E-074) but the lane's own failure analysis says WTP for organized PM over cheap tukang is unproven, markup-profiting VMCs are structurally hostile (E-085), vendor QC failures land on your brand, and templates get copied in-house after year one."
+   ]
+  },
+  {
+   "id": "C-02",
+   "name": "Bali F&B Buying Club — group purchasing organization for restaurant groups",
+   "avg": 59.7,
+   "judgeTotals": [
+    62,
+    57,
+    60
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Real pain (E-115) but dozens of true groups exist, owners are secretive, and collecting 90 days of invoices under NDA in two weeks is fantasy. Distributors will rebate members directly to break the pool. GPO logic is sound; Bali sociology isn't. Pilot slips past 30 days.",
+    "[skeptical-cfo] Critic flagged this segment evidence-thin (one operator-side signal). Savings-share collection is a fight; free-riders quit post-tender; distributors rebate around the pool. Dozens of true groups means breakeven needs an implausible market share. Asset-light is the only redeeming line item.",
+    "[conservative-investor] Asset-light GPO structure correctly avoids the Eden Farm trap, but the segment is critic-flagged evidence-thin (E-115 is a 2016 interview), TAM is dozens of groups, free-riders and distributor counter-rebates are unsolved, and getting invoices under NDA from 3-4 groups in two weeks is optimistic."
+   ]
+  },
+  {
+   "id": "C-05",
+   "name": "UtilityGuard — portfolio energy & water cost-reduction and utility-compliance service for villa management companies",
+   "avg": 59,
+   "judgeTotals": [
+    60,
+    61,
+    56
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] One VMC buyer covering 60 villas is the right wedge, but utilities are owner-paid pass-throughs, savings are behavioral, villa staff won't WhatsApp meter readings reliably, and SIPA registration triggers taxes clients prefer to dodge (E-080). Energy+water+compliance+trust in one pitch dies in the ops meeting.",
+    "[skeptical-cfo] Behavioral savings mean gain-share disputes; $10-20/villa monitoring is tiny ACV; needs a scarce technical hire (E-083) eating margin. Badung couldn't collect Rp42.9B in water tax — my collection-risk proxy. SIPA angle sells non-compliance clients prefer to ignore. Portfolio buyer is the one strength.",
+    "[conservative-investor] Real costs (E-077 tariffs, E-078 water) but split incentives kill it: the VMC buyer passes bills to owners, savings are behavioral, and SIPA registration triggers new groundwater tax clients may prefer avoiding (E-080/E-081). Needs a scarce technical hire (E-083). Too many moving parts for a 1-3 team."
+   ]
+  },
+  {
+   "id": "C-18",
+   "name": "BNSP 50%+1 Certification Compliance Manager for boutique hotels",
+   "avg": 57.7,
+   "judgeTotals": [
+    57,
+    58,
+    58
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] The 50%+1 rule exists (E-060) but nobody I know has lost a license over it — enforcement is lax and subsidized batches undercut pricing at random. The 10-pax rate-spread margin (E-132) is real but tiny; needs 15-20 properties to pay one founder. Tidy small business, not a 24-month cash winner.",
+    "[skeptical-cfo] Real price anchors (Duta Rp975k-1.3M/head, E-132) but blended $140-230/month per client means 15-20 properties just to pay one founder — and government free batches can vaporize the batch margin any quarter. Enforcement of 50%+1 is unproven at audit level. Clean legal structure, thin economics.",
+    "[conservative-investor] Mandate is real (E-060) and per-head pricing verified (E-132), with a concrete 10-pax rate-spread arbitrage. But enforcement is admittedly lax, government free batches can undercut any round, and ACV is so small that 15-20 properties yield modest founder income. Honest, boring, and too tiny."
+   ]
+  },
+  {
+   "id": "C-04",
+   "name": "PlateMargin — food-waste-to-profit program for independent resorts",
+   "avg": 57,
+   "judgeTotals": [
+    56,
+    61,
+    54
+   ],
+   "allFlags": [
+    "30-day-paid-pilot-doubtful: generator-admitted risk that resort-tier multi-stakeholder sales cycles exceed the pilot window unless association introductions are already warm",
+    "30-day-paid-pilot-doubtful: resort-tier GM+owner+controller committees don't sign Rp20M inside 30 days without pre-warmed association intros",
+    "30-day-paid-pilot-doubtful"
+   ],
+   "hardReject": true,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Hyatt's USD 340k (E-022) borrows well, but independent-resort committees are slow, chefs take waste audits as accusations, and the monitoring retainer is thin. A program business, not a compounding one — and savings attribution gets noisy with occupancy swings.",
+    "[skeptical-cfo] Hyatt's USD 85k/property (E-022) is chain-borrowed proof, not independent-resort WTP. Resort committee sales blow the 30-day window; revenue is program-shaped, not recurring; monitoring retainer is pocket change. Throughput-limited consulting — founder time caps income around 6-8 programs/year.",
+    "[conservative-investor] Hyatt's USD 340k saving (E-022) is chain-tier borrowed ROI; independents' WTP is unproven. Resort GM+owner+controller sales cycles exceed 30 days by the generator's own admission, savings attribution swings with occupancy, and the recurring tail is a thin Rp monitoring fee."
+   ]
+  },
+  {
+   "id": "C-07",
+   "name": "StockTrue — inventory-system implementation and data-ops bureau for restaurant groups",
+   "avg": 56.7,
+   "judgeTotals": [
+    56,
+    57,
+    57
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Shelfware is real (E-009) but it doesn't bleed like theft — owners won't pay Rp2-3M/month to babysit a Rp300k subscription, and the concept admits WTP is the least-evidenced in the cost lane. Better as a module inside C-03 than a standalone.",
+    "[skeptical-cfo] Generator admits WTP is the least-evidenced in the cost lane — no Bali group pays for inventory tooling. Rp2-3M/outlet needs 30+ outlets to matter; data-ops quality depends on the same client discipline that broke the software. ESB platform risk. Slow grind to modest profit.",
+    "[conservative-investor] Shelfware failure is documented once, in Surabaya (E-09), and WTP for software-adjacent service is self-admittedly the least-evidenced in the cost lane. Platform dependence on ESB, low ACV needing 30+ outlets, and data-ops inheriting the same client-discipline failure one layer up."
+   ]
+  },
+  {
+   "id": "C-17",
+   "name": "Organics Cluster Broker & Hub Operator for hotel clusters",
+   "avg": 56.3,
+   "judgeTotals": [
+    55,
+    57,
+    57
+   ],
+   "allFlags": [
+    "30-day-paid-pilot-doubtful: generator-admitted dependence on catching a PHRI cluster already mid-decision; multi-hotel association-mediated group sales realistically exceed the 30-day window",
+    "30-day-paid-pilot-doubtful: PHRI-mediated committee of GMs voting a Rp30-50M fee is a quarter-long political sale, not 30 days",
+    "30-day-paid-pilot-doubtful: multi-hotel association-mediated cluster sales realistically exceed the window",
+    "30-day-paid-pilot-doubtful"
+   ],
+   "hardReject": true,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Right pain (E-031/E-090: hotels pooling iuran), wrong sale: association committees move at banjar speed, the ops retainer only starts at machine commissioning months later, and every machine breakdown lands on your name though hotels own it. Neutral-broker positioning is genuinely smart; timing kills it.",
+    "[skeptical-cfo] Rp30-50M fees against Rp150-400M capex is honest value, but a 5-8 GM cluster vote through PHRI in 30 days is fantasy, viable clusters number single digits, and the retainer only starts when someone else's machine works. Feasibility fees are consulting income, not a compounding business.",
+    "[conservative-investor] Hotels are genuinely pooling iuran (E-031/E-090) and every current actor is conflicted, but selling a Rp30-50M fee to a committee of GMs through PHRI within 30 days requires catching a cluster mid-decision — a lottery ticket. Ops retainer only starts at commissioning, months out, and machine failures land on your name."
+   ]
+  },
+  {
+   "id": "C-12",
+   "name": "Arrival Upsell Desk — done-for-you pre-arrival ancillary sales for independent resorts",
+   "avg": 53,
+   "judgeTotals": [
+    52,
+    53,
+    54
+   ],
+   "allFlags": [],
+   "hardReject": false,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Handing guest phone numbers to a third party is a trust and UU PDP hurdle GMs feel viscerally; the economics are Oaky vendor marketing (E-055, unverified); departments fumble fulfillment and blame you. Low-risk trial, low-value outcome — underexploited upsell isn't a bleeding neck.",
+    "[skeptical-cfo] Revenue case rests on Oaky's own marketing (E-055, vendor claim, methodology unstated). Ancillary upsell is the definition of nice-to-have when occupancy drops; $200 base barely covers agent labor if attachment disappoints; PII handling adds tail risk. Rev-share alignment is the one honest feature.",
+    "[conservative-investor] Upsell failure rests on one vendor case study (E-055, Oaky marketing) — this is opportunity-cost pain, not a bleeding wound. Rev-share economics are unverified by the generator's own admission, guest PII handling is business-ending if fumbled, and resort fulfillment failures land on the service."
+   ]
+  },
+  {
+   "id": "C-11",
+   "name": "30-Night Desk — long-stay conversion service for oversupplied villa portfolios",
+   "avg": 51.7,
+   "judgeTotals": [
+    51,
+    52,
+    52
+   ],
+   "allFlags": [
+    "licensing-unverified: fee-based tenancy intermediation may trigger property-brokerage registration (chair-noted, unresolved)",
+    "possible-unlicensed-brokerage: fee-based tenancy intermediation may trigger property-brokerage registration — unresolved in legal lane",
+    "possible-unlicensed-brokerage-unverified"
+   ],
+   "hardReject": true,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Everyone wants empty villas filled; nobody pays until it happens. Success fees are lumpy pocket money (~USD 110/contract-month), long-stay demand depth is unproven, managers resent monthly-rate dilution, and Facebook does this free. Side hustle economics, plus an open brokerage-licensing question.",
+    "[skeptical-cfo] Oversupply magnitude is single-vendor (E-139) and long-stay demand depth is untested — success-fee revenue is lumpy, collected from stressed operators, at ~$110/month per contract. Manager incentives cut against monthly rates. Cheap to try, but I can't underwrite 24-month profit on it.",
+    "[conservative-investor] Oversupply is directionally real but magnitude is single-vendor (E-139); long-stay demand depth is untested, success fees are lumpy and collected from stressed operators, any freelancer can copy it tomorrow, and the property-brokerage licensing question is unresolved. A hustle, not a company."
+   ]
+  },
+  {
+   "id": "C-14",
+   "name": "Owner-Trust Audit — independent booking-revenue verification for villa managers",
+   "avg": 51.7,
+   "judgeTotals": [
+    53,
+    51,
+    51
+   ],
+   "allFlags": [
+    "weak-measurable-customer-roi: the value delivered is trust/owner-retention, not directly attributable cash; even the pilot's success metric is non-financial — closest of the field to tripping the 'no measurable customer ROI' criterion",
+    "weak-measurable-customer-roi: value is trust/retention, not attributable cash; pilot success metric itself is non-financial",
+    "weak-measurable-customer-roi: value is trust/retention, not attributable cash; pilot success metric is non-financial",
+    "weak-measurable-customer-roi"
+   ],
+   "hardReject": true,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Independence-as-product is clever but soft: the buyer is the honest minority, ROI is unmeasurable (flagged), and no VMC hands extranet credentials to a no-name startup. The badge needs years of credibility it doesn't have. Channel hijacking (E-094) is real; this fix doesn't monetize it.",
+    "[skeptical-cfo] The victim (owner) isn't the buyer (manager); honest managers self-select a tiny market for a $20-25/villa fee that must cover fiddly multi-channel reconciliation labor. No cash ROI to point at when renewal comes. Cheapest concept to start, hardest to prove worth paying for.",
+    "[conservative-investor] Channel hijacking is a named problem (E-094) but the buyer's return is trust, not cash — the pilot's own success metric is non-financial. Self-selecting honest-manager market, chicken-and-egg badge credibility, and one mishandled credential ends the franchise. Nobody sells this, possibly because nobody buys it."
+   ]
+  },
+  {
+   "id": "C-20",
+   "name": "Technical Trades Bench — verified engineering & kitchen-tech hiring desk",
+   "avg": 50.3,
+   "judgeTotals": [
+    47,
+    53,
+    51
+   ],
+   "allFlags": [
+    "grey-zone-licensed-sector: success-fee-per-hire is job placement in substance, a Manpower-licensed activity (LPTKS); the phase-1 'assessment consulting' structuring is a generator-admitted workaround that PP 28/2025's sanction toolkit could treat as unlicensed placement",
+    "grey-zone-licensed-sector: success-fee-per-hire is job placement in substance (LPTKS-licensed); the 'assessment consulting' phase-1 structure is an admitted workaround exposed to PP 28/2025 sanctions",
+    "grey-zone-licensed-sector: success-fee placement is LPTKS-licensable in substance; 'assessment consulting' phase-1 structuring is an admitted workaround under PP 28/2025",
+    "grey-zone-licensed-sector"
+   ],
+   "hardReject": true,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Trade-testing beats CV screening, but you can't place technicians who don't exist — candidate supply is the binding constraint (E-083 cuts both ways). Success fees are lumpy pocket money against free HHRMA anchors, and the licensing dressing is exactly the grey zone the spec bans.",
+    "[skeptical-cfo] Fee anchor is real (Bali Talent Hunters, 1 month salary) but revenue is transactional, HR budgets die first in downturns (2025 austerity), candidate supply is the admitted binding constraint, and the licensing workaround is exactly the grey zone the spec bans. Pilot cash of $1,300 doesn't fund a business.",
+    "[conservative-investor] Technician scarcity is real (E-083) and the trade-test wedge is clever, but success-fee-per-hire is job placement in substance — the 'assessment consulting' structuring is an admitted workaround for LPTKS licensing, which this spec auto-rejects. Candidate supply, not matching, is the binding constraint; revenue is lumpy and non-recurring."
+   ]
+  },
+  {
+   "id": "C-15",
+   "name": "Badge Sherpa — OTA sustainability-certification sprints for boutique hotels",
+   "avg": 49.7,
+   "judgeTotals": [
+    46,
+    54,
+    49
+   ],
+   "allFlags": [
+    "unverified-customer-roi: the 5-8% certified-rate-premium claim is unverified aggregator content and certifier costs/timelines are unconfirmed — revenue-side ROI rests on badge/filter visibility (E-040) rather than a quantified uplift, brushing the 'no measurable customer ROI' criterion",
+    "unverified-customer-roi: 5-8% certified-rate premium is unverified aggregator content (E-040); certifier fees/timelines unconfirmed",
+    "unverified-customer-roi: 5-8% certified-rate premium is unverified aggregator content; certifier costs/timelines unconfirmed",
+    "unverified-customer-roi"
+   ],
+   "hardReject": true,
+   "comments": [
+    "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] A badge with an unverified rate premium, unverified certifier costs, and a Booking.com policy that already flipped once (2024). In a margin squeeze the owner asks 'what does it pay me?' and the answer is a shrug. Project revenue, thin renewal tail, cohort assembly won't fit 30 days.",
+    "[skeptical-cfo] The rate-premium claim is unverified and certifier costs are an admitted evidence gap — I'm selling an ROI I can't demonstrate. Project revenue with trivial renewal tail means perpetual re-selling; Booking/BeCause could subsidize the pathway to zero. CHSE precedent (protested-but-paid) is the only real anchor.",
+    "[conservative-investor] Booking.com badge shift (E-040) is real but the rate premium is unverified aggregator content and certifier costs/timelines are unconfirmed — selling outcomes you cannot scope. Mostly one-off project revenue, small TAM, and Booking.com already changed badge policy once. CHSE precedent (E-041) shows grudging, protested payment."
+   ]
+  }
+ ],
+ "top5": [
+  "C-03",
+  "C-10",
+  "C-16",
+  "C-08",
+  "C-01"
+ ],
+ "skepticResults": [
+  {
+   "concept_id": "C-03",
+   "evidence_checks": [
+    {
+     "claim": "E-018: 100+ live cost-control vacancies in Bali prove buying intent and provide a warm target list",
+     "result": "PARTLY_CONFIRMED",
+     "source_url": "https://id.indeed.com/q-cost-control-l-bali-lowongan.html",
+     "notes": "Live check July 2026: Indeed pages showing '100+ Cost Control Jobs' for Bali/Denpasar exist and are current, and named F&B vacancies are real (Grand Hyatt, Payogan Villa Resort via HHRMA, Lolas Cantina per ledger). BUT the 100+ is a loose keyword aggregate spanning hotel accounting/finance/purchasing roles across industries; curated board BeBee lists only 6-7 cost-control roles in Bali (bebee.com/id/jobs/role/cost-control/bali). Sustained hiring demand: real. 'Call 100 venues today': inflated roughly 10x. Also many advertisers are chain hotels (Hyatt) outside the target segment who will never outsource."
+    },
+    {
+     "claim": "Substitute anchor: full-time Bali cost controller costs Rp5-7M/month, so Rp5-10M/outlet retainer prices at/below the substitute",
+     "result": "PARTLY_CONFIRMED",
+     "source_url": "https://gajiberkala.com/gaji-cost-control-hotel-kunci-sukses-penghematan-biaya-di-hotel/",
+     "notes": "The lane digest itself admits the Rp4-8M band is 'my estimate, unverified'. Live sources: salary blog cites Rp7-15M/month for hotel cost control; BeBee estimates Rp114.7-182.3M/year (Rp9.5-15M/month) for Bali; Indeed salary page blocked (403). No verified figure for what a standalone Canggu restaurant pays (likely Rp4-6M for a junior). Error direction mostly favors the concept — the substitute may cost MORE than assumed — but the price ceiling for small venues is genuinely unverified, and fully-loaded cost (BPJS, THR) of the venture's own controllers (~Rp7.5-9M) narrows margin if clients only pay Rp5M."
+    },
+    {
+     "claim": "No recurring fractional cost-control or bar-inventory-audit competitor operates in Bali (Sculpture Hospitality/Bevinco absent; local consultants are project-based)",
+     "result": "CONFIRMED",
+     "source_url": "https://www.sculpturehospitality.com/",
+     "notes": "Live searches found only project-based Bali consultants (The Cakap Group, Richard Gillet, Asen, Elevation Canggu, Sugar Head) — none advertise recurring weekly counts/variance retainers. Sculpture Hospitality (370+ franchise offices, 33-35 countries) shows no Indonesia/Bali presence. Nearest recurring specialist found is GCC/India-based fbcostcontrol.com. Double edge: the format is proven profitable globally for 30+ years (supports viability), but zero Bali provider also means zero proof any Bali venue will pay for OUTSOURCED cost control rather than an in-house hire — the core demand assumption is untested."
+    },
+    {
+     "claim": "ESB is aggressively evangelizing this pain in Bali with cheap integrated software (Rp200-499k+/outlet/month) — the main competitive threat",
+     "result": "CONFIRMED",
+     "source_url": "https://www.esb.id/id/pricing",
+     "notes": "ESB Bali push confirmed (Kopdar Racik Bisnis F&B, Bali, 25 June 2026, with Kopi Jenar owner testimonial — which is also the concept's own E-016 leakage evidence, i.e. the flagship pain anecdote was resolved by ESB software, not by a human service). Current pricing found live: POS Lite Rp500k, Standard Rp1M, Premium Rp1.5M/outlet/month — somewhat above the concept's Rp200-499k anchor, but still ~10x below the proposed Rp5-10M retainer. ESB does not do physical counts or bottle weighing, so 'complement' positioning is credible; the risk is owner budget perception, not feature overlap."
+    },
+    {
+     "claim": "Leakage magnitude: actual food cost runs ~15% over standard at independent Bali properties (E-008), and bar losses are material",
+     "result": "PARTLY_CONFIRMED",
+     "source_url": "https://ojs-journey.pib.ac.id/index.php/art/article/download/118/144",
+     "notes": "E-008 is a single academic case study (Hotel Vila Lumbung, Seminyak; 15.77% actual-vs-standard gap; publication date UNKNOWN, MEDIUM confidence) plus parallel Politeknik theses. Directionally credible but one property, hotel not beach club, and no Bali venue anywhere quantifies its losses in IDR publicly. Bar-specific Bali shrinkage: zero direct evidence — the concept itself concedes this. E-024 (Indonesia-wide warung HPP mispricing) and E-015 (coffee bean inflation) are context padding, not demand evidence. The ROI number the pitch depends on must be manufactured in the first pilots."
+    },
+    {
+     "claim": "Beverage module premise: 40-150% duties, distributor oligopoly, and unbenchmarked price opacity create negotiable savings across SIUP-MB distributors (E-013/E-122)",
+     "result": "PARTLY_CONFIRMED",
+     "source_url": "https://ilaglobalconsulting.com/get-alcohol-license-bali-indonesia/",
+     "notes": "Duty structure (~90% wine, ~150% spirits, venue markups 200-300%) is consistently reported across vendor guides and Wine Australia's export guide — the cost pain is real. But both cited rows are vendor-sourced (MEDIUM confidence), and critically there is NO evidence of how much price dispersion exists between licensed distributors for identical SKUs; excise+duty are fixed costs all distributors pass through, so the negotiable margin may be thin. The success-fee-on-savings revenue line is speculative. Buyer-side advisory across legal channels avoids licensing traps — correctly scoped."
+    }
+   ],
+   "fatal_flaws": [
+    "CONDITIONAL ON FOUNDER STATUS: if the founder is a foreigner without existing work authorization, this concept is undeliverable within the $10k budget — the delivery IS physical presence (stock counts, receiving audits, on-site selling) in Badung, exactly what 2025-26 immigration sweeps target; PT PMA paid-up floor (~IDR 2.5bn) is ~15x budget, nominee structures are void, and E33G bars invoicing Indonesian clients. The concept only survives with an Indonesian founder (PT Perorangan, KBLI 70209) or a genuine Indonesian operating co-founder from day 1 — a structure decision, not a bolt-on fix."
+   ],
+   "nonfatal_concerns": [
+    "Zero direct evidence any Bali venue currently pays for OUTSOURCED cost control — every observed spend is on FTE hires or one-off consultants; the whitespace may partly reflect a preference to keep theft-sensitive data in-house. The Rp7.5M paid audit is the cheap test, but set a kill threshold (e.g. <3 audits sold from 30 pitches in weeks 1-4).",
+    "The judges' '100+ warm leads' framing is inflated ~10x by Indeed keyword counting; the real curated pipeline is single-digit vacancies plus cold outreach, and pitching 'don't fill your vacancy, hire us' to a venue already committed to an FTE is a harder conversion than presented.",
+    "Churn stack: Canggu/Seminyak venue mortality, engagements dying when findings implicate the chef or bar manager (judge-acknowledged), and clients absorbing the method after 6 months then downgrading. LTV likely 6-12 months; the model must make money on the audit+setup alone.",
+    "Own-staff fragility: the venture hires from the same scarce, poachable controller pool it sells against; a trained multi-venue controller is a perfect FTE hire for any client. 1-3 person team means one resignation stalls 4-5 accounts.",
+    "Variance analysis requires recipe databases and clean purchase data; venues buying via WhatsApp/cash markets without invoices degrade the product to stock-counts-only, undermining the differentiating theoretical-vs-actual report. Setup fee must genuinely cover 2-3 weeks of database build per client.",
+    "Receivables risk with stressed venues (documented Bali payment-discipline problems, e.g. Rp6bn service-charge arrears at flagship properties) — require prepaid monthly retainers.",
+    "Distributor quote-comparison savings are unproven; treat the beverage benchmarking as a differentiator and retention hook, not a success-fee revenue line, until pilot data shows real inter-distributor dispersion.",
+    "ESB budget-anchor effect: owners comparing Rp500k-1.5M software vs Rp5-10M service need the fraud-independence and labor-inclusion argument made explicitly; expect ESB to add 'stock opname service' partners if the niche proves out."
+   ],
+   "verdict": "PROCEED_WITH_CAUTION",
+   "rationale": "This concept survives genuine attack better than expected. Live checks confirm the whitespace (no recurring cost-control or bar-audit provider in Bali; the format is 30-years proven globally via Sculpture Hospitality), confirm ESB as complement-priced rather than substitute, and confirm sustained hiring demand — though the '100+ warm leads' claim is ~10x inflated keyword counting and the salary anchor is unverified (error direction favors the concept). Economics work at small scale within $10k; the 30-day paid audit is a near-free demand test. Two gates: (1) it requires a compliant Indonesian operating structure — a foreign founder without work rights cannot deliver it; (2) nobody in Bali demonstrably pays for outsourced cost control yet, so sell 3 audits before spending anything else."
+  },
+  {
+   "concept_id": "C-10",
+   "evidence_checks": [
+    {
+     "claim": "E-054: ~1,600 unlicensed accommodations delisted from nine OTAs on 1 Aug 2026 under a Kemenpar drive; list sent to OTAs 1 June",
+     "result": "CONFIRMED",
+     "notes": "Verified live via Kompas Travel, ANTARA, Liputan6, Suara, detik (May-June 2026). No postponement found as of mid-July 2026. Caveats: national list (Bali share unpublished); third deadline iteration (31 Mar -> 31 May -> 1 Aug); owners were notified via OTAs from early June, so the panic window opened ~6 weeks before this founder's pilot; government rhetoric softening ('not making business difficult').",
+     "source_url": "https://www.antaranews.com/berita/5584055/kemenpar-tindak-1600-akomodasi-tak-berizin-dari-ota-per-agustus-2026"
+    },
+    {
+     "claim": "At-risk villas can be 'rushed through compliant registration' in 2-4 weeks for Rp2-4M/villa",
+     "result": "PARTLY_CONFIRMED",
+     "notes": "True only for Indonesian-owned villas in correct tourism zoning missing paperwork (OSS NIB + self-declared sertifikat standar is fast). Refuted for the rest: pondok wisata is WNI-only (Permenpar 18/2016); foreign/leasehold villas need PT PMA + KBLI 55193 (6-12 months, IDR 10bn plan); OSS auto-rejects wrong zoning via RDTR integration since 2025 — and wrong zoning is endemic in Canggu/Pererenan/Bukit, the concept's target geography. Large share of the target book is unfixable before 1 Aug or ever.",
+     "source_url": "https://balipropertyrules.com/guides/bali-villa-licensing-foreigners/"
+    },
+    {
+     "claim": "Operators pay real money for licensing help; concept pricing (Rp750k audit, Rp2-4M package) is within market range",
+     "result": "CONFIRMED",
+     "notes": "Agent-processed pondok wisata licenses run IDR 1M to 20M+ (Emerhub, Bali Villa Realty, ownpropertyabroad); CHSE-type audits ~Rp10M anchor exists in competitors file. Concept prices sit at the low end — margin after licensed-partner fees will be thin, but willingness to pay is proven.",
+     "source_url": "https://emerhub.com/bali/pondok-wisata-bali-homestay-license/"
+    },
+    {
+     "claim": "Competitors are transactional, owner-by-owner, leaving a portfolio/monitoring gap",
+     "result": "PARTLY_CONFIRMED",
+     "notes": "Owner-by-owner package selling is accurate, and no portfolio-monitoring product surfaced. But the field is much hotter than pitched: 10+ firms (Emerhub, LS BMWI, ILA Global, LMI Consultancy, Bali Property Scout, House of Reservations, villa-management-bali.com, VillaTax, baliefata, Synergy Pro) have content-marketed this exact deadline since the original 31 March date. Differentiation is real but the first-mover panic harvest is largely gone.",
+     "source_url": "https://lsupariwisata.com/penertiban-vila-ilegal-di-bali-2026/"
+    },
+    {
+     "claim": "E-109: Bingin demolition precedent makes operators take enforcement seriously",
+     "result": "CONFIRMED",
+     "notes": "Independently corroborated in live results: 48 unpermitted Bingin Beach structures demolished from July 2025; fines from IDR 50M; deportation/blacklist risk for foreigners cited in current villa-licensing guides. Fear-of-enforcement premise holds. Counterpoint remains that OTA-delisting enforcement (unlike demolition) has slipped repeatedly.",
+     "source_url": "https://www.balipropertyscout.com/blog/bali-villa-permit-requirements-2026"
+    }
+   ],
+   "fatal_flaws": [],
+   "nonfatal_concerns": [
+    "Late entry into a harvested spike: affected owners were notified via OTAs from early June and 10+ agencies have pitched this since the March deadline; a cold-start founder reaches market ~6 weeks after the panic began, so pre-deadline rescue revenue will underdeliver versus the pilot plan",
+    "Core rescue mechanic works only for the WNI-owned, correctly-zoned subset; foreign/leasehold and green-zone villas (a large share of Canggu/Bukit portfolios) are 6-12-month or never — audits will often return 'unfixable', triggering the acknowledged ostrich effect and capping conversion to paid remediation",
+    "Payer mismatch: the VMC signs the cheap audit but individual owners fund remediation — portfolio pricing does not consolidate the real spend; every registration is still an owner-by-owner sale needing owner documents, signatures and money",
+    "Recurring tail is weak: 'delisting watch' duplicates what a VMC sees daily in its own channel manager, and the renewal calendar is copyable after one delivery; 24-month profit depends on cross-selling adjacent compliance (waste SE 9/2025, SIPA) that is not yet productized",
+    "Founder must have a compliant invoicing entity within 30 days; a foreign founder without an existing PT PMA/KITAS cannot legally deliver or invoice this — Indonesian founder or partner is effectively a prerequisite",
+    "Enforcement whiplash: deadline already slipped 31 Mar -> 31 May -> 1 Aug with softening government rhetoric; if 1 Aug is soft, urgency evaporates on day ~19 of the pilot",
+    "Bali's share of the 1,600-property list is unpublished — actual at-risk count inside target VMC portfolios is unverified and could be small",
+    "Minor evidence stretches: SIPA amnesty (E-080) expired 31 Mar 2026, and the E-035 'sorting certificate' mechanism is unverified in law — both padding the dossier checklist"
+   ],
+   "verdict": "PROCEED_WITH_CAUTION",
+   "rationale": "The trigger survived attack: the 1 Aug delisting is real, unpostponed as of mid-July, and paid demand for licensing help is proven at IDR 1-20M price points. Downside is bounded ($3.5k, variable costs). But the concept oversells the windfall: owners have been notified since 1 June and a dozen agencies have pitched since March; the fast-registration fix legally works only for WNI-owned, correctly-zoned villas — much of the target geography is slow-path or unlicensable; and the monitoring retainer is trivially internalized. Proceed only as an audit-first triage wedge with a local licensed partner and entity in place, treating the deadline as marketing and the post-Aug-1 delisted-villa rescue plus adjacent compliance cross-sell as the actual business. Kill if the first 10 paid audits don't convert to remediation."
+  },
+  {
+   "concept_id": "C-16",
+   "evidence_checks": [
+    {
+     "claim": "KLH inspected ~517 Bali HOREKA, found ~100% non-compliant, issued 298 administrative-sanction decrees by early June 2026, with license-freeze and 1-year-jail threats (E-137/E-128)",
+     "result": "CONFIRMED",
+     "source_url": "https://denpasar.kompas.com/read/2026/05/07/160732778/517-hotel-restoran-kafe-di-bali-tak-kelola-sampah-mandiri-klh-ancam-sanksi",
+     "notes": "Verified live via Kompas Denpasar, kemenlh.go.id, ANTARA and multiple outlets. 150 sanctioned Feb 6 with 3-month compliance deadline; 298 by June; horeka = 41% of Badung waste. Regulatory pain is real, current, and escalating."
+    },
+    {
+     "claim": "Island-wide mandatory sorting from July 1, 2026 with 'no sorting, no collection', plus TPA Suwung total closure Aug 1, 2026 (E-034, E-138 context)",
+     "result": "CONFIRMED",
+     "source_url": "https://kemenlh.go.id/news/detail/tegas-klhbplh-dan-pemprov-bali-wajibkan-warga-pilah-sampah-100-persen-mulai-1-juli",
+     "notes": "Both confirmed (ANTARA English, kemenlh.go.id, Xinhua; Kompas/IDN Times/Radar Badung for Suwung). Urgency peaks in the next ~3 weeks. But Kompas's own headline 'Berubah Lagi!' documents the Suwung deadline slipping repeatedly — enforcement whiplash is equally confirmed."
+    },
+    {
+     "claim": "Sanctions have escalated to actual executed license freezes or business closures — the fear that sells the retainer",
+     "result": "REFUTED",
+     "source_url": "https://bali.wartaglobal.id/2026/05/horor-di-bali-401-hotel-dan-resto-di.html",
+     "notes": "As of 2026-07-13 I found zero reports of any executed license freeze, padlocking or closure — 5 months after the first 150 decrees (whose 3-month deadlines expired ~May 6) and with 44 businesses still openly defiant. Everything remains decree + threat. Meanwhile Kemenpar (June 10) is lobbying for FREE pendampingan/coaching instead of sanctions, and KLH's own three official compliance paths include free technical assistance — a free government substitute for the concept's core offer."
+    },
+    {
+     "claim": "Market price anchors: Urban Compost Rp200-300k/month restaurant tier; operators pay meaningful recurring waste fees (E-124/E-126)",
+     "result": "PARTLY_CONFIRMED",
+     "source_url": "https://www.detik.com/bali/berita/d-8440799/urban-compost-bali-tawarkan-olah-sampah-organik-biaya-rp-200-ribu-per-bulan",
+     "notes": "Urban Compost Rp200-300k/month confirmed via Detik. But a real customer (Threads @agnespur) pays Urban Compost ~Rp250k + ecoBali ~Rp200k = ~Rp450k/month TOTAL per site for full physical service. E-126 (FoodCycle Rp750k) is Jakarta-centric with no confirmed Bali operations — citing it for Bali WTP is a stretch. The concept's Rp1.5-2.5M/outlet retainer is 3-5x the entire observed physical-service spend, for a paperwork layer on top of vendor fees the client still pays separately."
+    },
+    {
+     "claim": "Nobody sells vendor-neutral compliance orchestration to the mid-market (differentiation claim), and operators will pay retainers for it",
+     "result": "PARTLY_CONFIRMED",
+     "source_url": "https://astamanahliang.com/2026/01/27/solusi-sampah-hotel-bali-2026/",
+     "notes": "Whitespace is real — no compliance-orchestration consultancy found. But zero evidence anyone pays for compliance documentation as a standalone service at ANY price: all verified WTP is physical collection (Rp115-750k/mo). Haulers (Astamanah Liang, ecoBali/Waste4Change RWTL) already bundle reporting with hauling, the province runs a free SIPADAS platform, and KLH steers sanctioned firms to 'government-VERIFIED third-party waste managers' — a list incumbents will own and the founder cannot join (consultants aren't waste managers)."
+    }
+   ],
+   "fatal_flaws": [],
+   "nonfatal_concerns": [
+    "NEAR-FATAL AS PRICED — substitution math is inverted against the chosen segment: the retainer is per-outlet (Rp1.5-2.5M) but the substitute (one Rp3.53M UMK admin, or an existing group ops staffer at marginal cost) is per-GROUP. At 2 outlets the FTE already beats the retainer; at 5 outlets it's 3x cheaper. The bigger the group, the worse the value case — must reprice per-group (cutting revenue/client ~60%) or add non-copyable value (inspection representation, owned processor allocations).",
+    "NEAR-FATAL FOR 24-MONTH PROFIT — demand decay: deadlines slipped 4+ times, 44 defiant businesses face no reported consequence, zero closures in 5 months, Kemenpar pushing free coaching, 100k free composters and collective schemes proposed. Realistic revenue window is the Jul-Dec 2026 panic; retainers churn once SOPs exist and no guillotine falls. Expect client lifetime of 4-8 months, not 24.",
+    "Compliance promise not controllable: Badung's mandate reads 'pilah-OLAH sampah SENDIRI' (process your own waste, on-site) — off-site processor contracts may not satisfy it for land-poor Kuta/Seminyak outlets; processor capacity is tiny (Magi Farm ~12t/quarter; Urban Compost demand +25%) and 'verified' status of processors is a government list the founder doesn't influence. Sell best-efforts documentation and representation, never guarantee 'your license survives'.",
+    "Target-segment evidence gap: the ledger's own critic flags restaurant groups (2+ outlets) as the weakest-evidenced segment (1 weak operator-side signal); the panic evidence is hotel-heavy (PHRI, BHA). Buyer existence is inferred, not observed.",
+    "Foreign-founder execution is blocked without a work KITAS/Indonesian partner (known constraint, unresolved).",
+    "Pilot revenue is modest in USD terms (Rp15-25M ≈ USD 950-1,550); a 2-3 person team realistically caps at ~25-35 outlet-visits/month, so even full capacity at repriced group-level fees yields roughly USD 3-5k/month gross before two salaries."
+   ],
+   "verdict": "PROCEED_WITH_CAUTION",
+   "rationale": "The pain is genuinely the ledger's best: 298 sanction decrees, July 1 sorting mandate, Suwung closes Aug 1 — all verified live, and the sanction list is a free lead list, so a paid 30-day pilot at ~$1-2k cost is credible right now. But I could not kill it only because the pilot is cheap: no license has actually been frozen as of July 13; the government is pivoting to free assistance; observed market WTP is Rp450k/month/site for physical service versus a Rp1.5-2.5M paper-layer retainer; and one shared Rp3.53M staffer undercuts per-outlet pricing for every group ≥2 outlets. Proceed only as: per-group pricing, no compliance guarantees, kill-switch if no real license freeze is reported by October 2026."
+  },
+  {
+   "concept_id": "C-08",
+   "evidence_checks": [
+    {
+     "claim": "Bali revenue-management consulting is priced IDR 10-60M/month (boutique villas 10-20M, boutique hotels 20-35M) — the WTP anchor for the Rp6-9M gap (E-048/E-096)",
+     "result": "CONFIRMED",
+     "notes": "Live search reproduces the exact figures from dijiwa.asia (page itself 403-blocked, figures surfaced verbatim in search index July 2026). Caveat: single source, and it is Dijiwa's own content marketing — a management company with incentive to make consulting look expensive. No transacted invoices or second independent price source found. The anchor exists as published rack rates, not proven boutique-hotel spend.",
+     "source_url": "https://dijiwa.asia/en/insight/hotel-consultant-cost-bali-revenue-guest-experience-hma"
+    },
+    {
+     "claim": "Boutique hotels/villas are actively trying to hire revenue managers (live intent list, E-047)",
+     "result": "CONFIRMED",
+     "notes": "HHRMA shows a live Revenue Manager vacancy dated 9 July 2026 (The Seminyak Beach Resort & Spa), with repeat postings Mar/Apr/Jul 2026 — consistent with the 4-6-month-vacancy talent-scarcity story. Glassdoor lists ~100 revenue-manager jobs in Bali (May 2026). Caveat: the most visible ads are 4-5-star resorts, not the 10-40-room boutiques the concept targets; E-047's boutique examples (Awwa Canggu, Hideaway Ubud) were mostly e-commerce roles.",
+     "source_url": "https://hhrmahotelbali.com/tag/revenue-manager"
+    },
+    {
+     "claim": "The alternative in-house hire costs ~IDR 278M/yr fully loaded (sell-against anchor)",
+     "result": "PARTLY_CONFIRMED",
+     "notes": "Glassdoor Bali shows IDR 23,717,758/month for a Revenue Manager — but explicitly based on ONE anonymous submission, likely a chain resort. A 10-40-room boutique would realistically hire at IDR 8-15M/month, so the honest sell-against anchor is ~IDR 100-180M/yr, not 278M. The retainer is still 40-60% cheaper than any real hire, so the pitch survives, weakened.",
+     "source_url": "https://www.glassdoor.com/Job/bali-revenue-manager-jobs-SRCH_IL.0,4_IS4968_KO5,20.htm"
+    },
+    {
+     "claim": "ZUZU has documented Capterra lock-in complaints, making 'no lock-in' a differentiator",
+     "result": "PARTLY_CONFIRMED",
+     "notes": "Negative Capterra review confirmed (promised ranking/sales uplift not delivered; weak technical support) but NO lock-in/contract complaints surfaced in live search; Capterra page itself 403-blocked. Worse for the concept: ZUZU markets NO fixed fees — pay-per-reservation — with Bali described as one of its biggest markets and 3,000+ SEA hotels. The differentiation claim is stretched, and ZUZU's zero-fixed-cost model is a harder comparison than the concept admits.",
+     "source_url": "https://zuzuhospitality.com/blog/what-does-zuzu-hospitality-do"
+    },
+    {
+     "claim": "The Rp1.1M-10M/month price band is unoccupied whitespace between channel-manager software and consultants",
+     "result": "PARTLY_CONFIRMED",
+     "notes": "No competitor with PUBLISHED flat IDR pricing in the band was found — that specific slot is open. But the band is functionally contested by commission models with zero fixed fee: ZUZU (pay-per-booking, hotels), Bali Management Villas' 9%-of-published-rate digital-marketing package, Cabo Bali 13%+Rp2.5M, ServiceKu 'virtual e-commerce team' (opaque, quote-based). A cash-tight owner in a discount war can buy the same function while paying only on results.",
+     "source_url": "https://balimanagement.villas/pricing/"
+    }
+   ],
+   "fatal_flaws": [
+    "CONDITIONAL ON FOUNDER STATUS: the concept's stated legal path — 'KBLI 70209 via local PT / PT Perorangan' — is only lawful for an Indonesian founder. A foreigner cannot own a local PT or PT Perorangan without a nominee (void under Law 25/2007 Art. 33; auto-reject), PT PMA is budget-incompatible, and the promised 'monthly on-site bilingual RevPAR review' performed by a foreign founder without a work-authorizing KITAS is deportable under active 2025-26 enforcement. If the founder is foreign and unwilling to restructure (Indonesian co-founder holding the entity legitimately, or founder employed by a partner entity), this concept is dead as specified. If the founder is Indonesian, this flaw vanishes entirely."
+   ],
+   "nonfatal_concerns": [
+    "WTP anchor is one vendor's content marketing: the IDR 10-60M/month benchmark traces solely to dijiwa.asia (a hotel management company selling against consultants). No transacted price for a 10-40-room boutique paying a fixed retainer was found anywhere. True boutique WTP may cluster near the Rp269k-1.1M software anchor — the Rp5M pilot is the test, but expect pilot-to-retainer conversion well below plan.",
+    "Zero-fixed-fee substitutes undercut the retainer psychology: ZUZU (Bali one of its biggest markets) charges nothing fixed and takes a cut per booking; villa-side, 9%-commission marketing packages exist with no monthly fee. In a discount war, 'pay only on results' beats 'pay Rp7M/month regardless' for scared owners. RevDesk's real counter (works on your existing stack, no platform migration, no revenue share) must lead the pitch.",
+    "Churn engine in down markets: month-to-month contracts + success bonus benchmarked to same-month-last-year is actively self-harming when the market is down 6-21% YoY and STR benchmarks are junk (AirDNA 47% occ vs Airbtics 65% — confirmed contradictory). Reposition as labor replacement (vs the IDR 100-278M hire) with activity/parity KPIs, not uplift guarantees; expect low-season churn of 20-40% regardless.",
+    "Key-person delivery risk: one analyst carries 8-12 properties; one resignation (into the very talent shortage being monetized) collapses service for the whole book. Margins allow paying 20-30% above market — do it from day one and cross-train the founder on every account.",
+    "Sell-against anchor overstated: Glassdoor's IDR 23.7M/month is n=1 and resort-tier; boutique hires run IDR 8-15M/month, so price the retainer against a ~IDR 100-180M/yr alternative, which compresses the credible ceiling toward Rp5-7M rather than Rp9M.",
+    "Visible hiring intent (HHRMA/Glassdoor ads) skews to 4-5-star resorts outside the target segment; the 10-40-room boutique demand pool is inferred, not directly evidenced — the first 10 sales conversations are the real market test.",
+    "Buyer capture: villa/hotel management companies at 15-25% revenue share already own the revenue decision for many absentee-owner properties, shrinking the independently-purchasing addressable base in exactly the areas targeted."
+   ],
+   "verdict": "PROCEED_WITH_CAUTION",
+   "rationale": "This concept survives adversarial checking better than most: live 2026 verification confirms the consultant price umbrella (IDR 10-60M/month), a still-running revenue-manager hiring shortage, and fat analyst-pool unit economics; downside is capped by a Rp5M/30-day pilot and ~$4k startup cost. But three claims were stretched: ZUZU 'lock-in complaints' are unverified while ZUZU's zero-fixed-fee model is a harsher competitor than admitted; the WTP anchor is one vendor's blog, not transacted prices; and the named legal path (local PT/PT Perorangan) is illegal for a foreign founder — resolve entity/visa status BEFORE spending anything. Gate: 3+ paid pilots in 45 days and one pilot-to-retainer conversion at ≥Rp6M, else kill."
+  },
+  {
+   "concept_id": "C-01",
+   "evidence_checks": [
+    {
+     "claim": "Bali boutique hotels continuously fund Purchasing/Cost Control headcount (E-001/E-098)",
+     "result": "CONFIRMED",
+     "source_url": "https://hhrmahotelbali.com/2025/09/new-kuta-hotel-pecatu.html",
+     "notes": "Live HHRMA listings verified: New Kuta Hotel Pecatu (Sep 2025), Further Hotel Pererenan Canggu (Mar 2026), Horison Kuta, Padma Resort Ubud. Budget line is real. But ads cluster at 4-star/chain-adjacent properties; evidence proves hotels pay for labor, not that they will substitute it with a fractional desk."
+    },
+    {
+     "claim": "Service price (Rp7-12M/mo) undercuts the purchasing FTE hotels already pay (Rp4-10M/mo)",
+     "result": "PARTLY_CONFIRMED",
+     "source_url": "https://kantorku.id/blog/gaji-hotel-staff/",
+     "notes": "Rp4-10M/mo range exists for purchasing departments, but salary guides put hotel purchasing STAFF base pay at Rp2.5-5.2M/mo. At the 10-30-room end, the retainer costs MORE than the single clerk employed, and the desk cannot replace daily ordering/receiving anyway - so it is an add-on ROI sale, not the claimed substitution sale. The '2-4 FTEs per property' framing fits bigger hotels than the stated target."
+    },
+    {
+     "claim": "No neutral buyer-side purchasing service exists in Bali; Ventara is a margin-based distributor (E-087)",
+     "result": "PARTLY_CONFIRMED",
+     "source_url": "https://ventara.co.id/",
+     "notes": "Ventara confirmed via search snippets (site 403s) as a 2023 distributor monetizing margin, claiming unverified 15-20% savings. Searches for outsourced purchasing services returned only FF&E/furniture sourcing agents (Sourcing Asia, Bali Pro Sourcing), not recurring F&B buyer-side desks. Whitespace supported by absence of evidence - which may equally indicate absent demand; zero proof any Bali hotel has ever paid for this."
+    },
+    {
+     "claim": "15.77% procurement-control leakage at a Seminyak boutique hotel (E-008)",
+     "result": "PARTLY_CONFIRMED",
+     "source_url": "https://ojs-journey.pib.ac.id/index.php/art/article/view/118",
+     "notes": "Study exists (Journey journal, 2022). But data period is Jul-Dec 2021 (COVID trading) at one property, and the actual-vs-standard variance includes waste, portioning, FIFO/storage failures - only a fraction is capturable by price retendering. Using 15.77% as the addressable savings pool is stretched; realistic price-side savings are likely 3-6% of F&B spend."
+    },
+    {
+     "claim": "MarketMan at $199-249/location/month caps the software substitute",
+     "result": "CONFIRMED",
+     "source_url": "https://dishcost.com/blog/dishcost-vs-marketman",
+     "notes": "Pricing confirmed ($199 Starter / $249 Growth, 12-month lock-in). However the locally relevant software anchor is ESB at ~Rp200-300k/outlet/month (~$15), which anchors Bali software WTP far lower; the real comparison remains headcount, not MarketMan."
+    },
+    {
+     "claim": "Price volatility (chili +96% YoY) makes savings attribution noisy",
+     "result": "CONFIRMED",
+     "source_url": "https://www.detik.com/bali/bisnis/d-8293782/cabai-rawit-penyumbang-inflasi-tertinggi-di-bali-dan-ntb-pada-desember-2025",
+     "notes": "Confirmed: cabai rawit top Bali/NTB inflation contributor Dec 2025 (~96%); price swung Rp75k to Rp38k/kg within weeks (Kompas/Katadata). Any savings memo vs a 3-month-old baseline is contestable in both directions; the 10%-of-savings bonus fee will generate disputes. Kickback prevalence in Indonesian procurement also confirmed as a general pattern (KPK: ~90% of cases involve kickbacks), supporting the insider-sabotage risk."
+    }
+   ],
+   "fatal_flaws": [
+    "CONDITIONAL: if the founder is foreign with no Indonesian co-founder who genuinely owns the operating entity, there is no legal path to deliver this hands-on, on-site service within $10k - PT PMA needs ~IDR 2.5bn paid-up, nominee structures are void (Law 25/2007 Art. 33), and pitching/auditing on a visit visa is deportable under active 2025-26 Bali sweeps. The concept assumes away this gate; unresolved, it kills the venture before the first pilot."
+   ],
+   "nonfatal_concerns": [
+    "The headline premise is wrong for half the stated segment: at 10-30 rooms the Rp7-12M retainer exceeds the Rp2.5-5M clerk it cannot even replace (daily ordering/receiving remains in-house). Must reposition as an ROI add-on and target only 30-50-room, F&B-heavy properties with roughly Rp150M+/month spend where 4-6% price savings exceed the fee - shrinking per-zone TAM and straining route density.",
+    "Zero demand proof: no Bali hotel is documented paying for outsourced purchasing; the whitespace may be a graveyard. The 30-day paid pilot is the real test - set a kill-gate (e.g., 2 paid pilots from 15 pitches or stop).",
+    "Savings attribution is noisy (chili +/-50-100% in weeks) and baselines depend on invoice data controlled by the very staff whose kickbacks the service threatens; expect slow-walking, quality complaints against new suppliers, and disputed memos. Sell owner-side, but delivery still needs staff cooperation.",
+    "Structural year-2 churn: the rebuilt price file is captured after first retender; realistic client LTV 9-15 months forces continuous resale in a small market.",
+    "30-day pilot funnel friction: hotels must hand 3 months of supplier invoices to an unknown vendor - a trust hurdle that makes the free leak-check conversion slower than modeled without warm PHRI/BHA introductions.",
+    "Route economics require 6-8 clients in ONE zone; mixing Ubud and Uluwatu clients breaks the 2x/week visit model. Low-season (and current PHRI-reported downturn) cuts discretionary vendors first; 3-month minimums only soften this."
+   ],
+   "verdict": "PROCEED_WITH_CAUTION",
+   "rationale": "The budget line is real (verified continuous Purchasing/Cost Control hiring), the pain is corroborated beyond vendor marketing, no buyer-side incumbent surfaced, and downside is capped: ~$6k, mostly salaries, with a 30-day paid pilot that is itself the demand test. But the pitch as written is oversold: the retainer does not substitute headcount at the small end, addressable savings are 3-6% of F&B spend (not 15-20%), attribution is contestable in a whipsawing price market, insiders will resist, and year-2 churn is structural. Proceed only with an Indonesian founder/partner legally in place, repositioned targeting of larger F&B-heavy properties in one zone, and a hard kill-gate of 2 paid pilots from 15 owner-level pitches."
+  }
+ ],
+ "mergeNotes": "Consolidated 24 raw concepts into 20 via four merges of genuine near-duplicates; no concepts invented, none dropped. (1) 'CostControl Bureau' + 'PourCost' -> C-03: identical segment (high-volume standalone restaurants & beach clubs), identical buyer, identical mechanics (outsider stock counts, variance vs POS, menu recosting, Rp5-10M/month retainer); PourCost's generator itself noted it 'pairs naturally' with the sibling — beverage became a service tier, evidence unioned (adds E-013/E-122). (2) 'UtilityGuard' + 'Utility Watchdog' -> C-05: same service logic (baseline audit, meter logging, leak-hunting, tariff checks, gain-share on verified savings) aimed at two adjacent buyers; kept UtilityGuard's villa-management-company targeting as the single segment because one buyer covering 20-150 villas defeats the long-tail CAC problem the failure-risk lane documents, and folded in Watchdog's unique components (SIPA well-permit/groundwater-tax upkeep, blackout readiness) as bundled services; the boutique-hotel retainer is noted as the second market, not a co-equal segment, to respect the one-segment constraint. (3) 'Relist & Defend' + 'Villa License Health-Check & Permit Dossier Service' -> C-10: both sell portfolio-scale villa licensing audits to VMCs with licensed partners doing regulated filings plus a monitoring retainer; kept Relist & Defend's distribution-first framing and 1-Aug-2026 deadline wedge (lands ~3 weeks from today, inside the pilot window) and the Health-Check's traffic-light full-dossier checklist as the durable post-deadline product; evidence unioned. (4) 'Badge Sprint' + 'OTA Sustainability Badge Sherpa' -> C-15: near-verbatim duplicates (same segment, buyer, model, core evidence E-040/E-041/E-032); kept the cohort delivery and budget-stacking framing, unioned evidence, widened the price band to span both variants (Rp12-45M). Reject flags were set strictly from the evidence base and the generators' own admissions: C-04 and C-17 flagged 30-day-paid-pilot-doubtful (resort multi-stakeholder and PHRI-cluster group sales cycles, both generator-admitted); C-15 flagged unverified-customer-roi (rate-premium claim and certifier costs both unverified per the digest's explicit gaps); C-14 flagged weak-measurable-roi (trust/retention value, non-financial pilot metric); C-20 flagged grey-zone-licensed-sector (success-fee placement without LPTKS, generator-admitted licensing gap). The universal foreign-founder constraint (hands-on delivery requires an Indonesian-founder local PT / PT Perorangan or employment structure per the legal lane; PT PMA is budget-incompatible) applies to all 20 and is carried in risks rather than flags since every concept can start via a compliant local structure. All 93 distinct evidence IDs cited across the field were verified to exist in pain_signals.csv; key claims (E-040, E-054, E-109, E-077/078/079, E-129, E-132, E-145/146) were spot-checked against ledger text and the lane digests."
+}

@@ -1,0 +1,99 @@
+{
+ "concept": {
+  "id": "C-16",
+  "name": "Waste Compliance Officer-as-a-Service for restaurant groups",
+  "one_liner": "Outsourced waste-compliance department for multi-outlet restaurant groups in Badung/Denpasar: sorting SOPs, licensed-processor contracts, weigh logs and an inspection-ready monthly dossier — so the group's licenses survive the KLH/Badung crackdown.",
+  "target_segment": "Restaurant groups (2+ outlets) in Badung/Denpasar (Canggu, Seminyak, Kuta corridors)",
+  "buyer": "Group owner / group operations director (holder of the NIB and license risk)",
+  "business_model": "Managed service by a 2-3 person team (compliance lead + field assistant): per-outlet baseline waste audit, 3-4-stream sorting station setup and staff training, contracting licensed organic processors (Urban Compost, Magi Farm, ecoBali/Waste4Change) on the client's behalf, monthly weigh/manifest logging in spreadsheets, WhatsApp escalation line, and a monthly compliance dossier formatted for KLH/Satpol PP/Badung inspections. Founder never hauls or processes waste (no KBLI 38xxx license needed); operates under KBLI 70209 consulting via a local PT/PT Perorangan.",
+  "revenue_model": "Setup fee (~Rp5M/outlet) + monthly retainer per outlet (Rp1.5-2.5M); optional inspection-day representation add-on",
+  "evidence_ids": [
+   "E-117",
+   "E-128",
+   "E-137",
+   "E-034",
+   "E-124",
+   "E-126",
+   "E-127",
+   "E-036",
+   "E-138"
+  ],
+  "existing_competitors": "ecoBali/Waste4Change (hauling + reporting, opaque B2B pricing), Urban Compost and Magi Farm (organic offtake only, capacity-constrained), Astamanah Liang (hauler content-marketing compliance), Eco-Mantra (luxury-tier consultancy), informal/banjar haulers at Rp200-500k/pickup now non-compliant by default.",
+  "differentiation": "Nobody sells vendor-neutral compliance orchestration to the mid-market: haulers sell trucks, Eco-Mantra sells luxury consulting, associations only warn. We sit on the client's side — verifying where waste actually goes (E-127's trust gap), keeping the paper trail KLH inspectors ask for, covering all outlets under one contract with one buyer.",
+  "pilot_shape_30d": "One group with 3-5 outlets, Rp15-25M: week 1 waste audit + gap report per outlet vs SE 9/2025; weeks 2-3 sorting stations, printed SOPs, staff training, processor contracts signed; week 4 first monthly compliance dossier (photos, weigh logs, manifests, processor certificates) delivered to the owner. WhatsApp + Google Sheets + a Rp500k hanging scale per outlet.",
+  "est_startup_cost_usd": 4000,
+  "est_monthly_price_usd": "USD 275-460 per group/month (3 outlets x Rp1.5-2.5M) plus ~USD 300/outlet setup; anchored between existing hauler fees (Rp200-750k) and one compliance FTE (Badung UMK Rp3.53M/month)",
+  "risks": [
+   "Enforcement fizzle: 44 of 298 sanctioned businesses still defiant in June 2026 with no reported closures; if sanctions soften, urgency collapses",
+   "Processor capacity bottleneck: if Urban Compost/Magi Farm waitlists grow, the compliance promise cannot be honored downstream",
+   "Desa adat/banjar collection politics can block or double-charge street by street",
+   "Client substitution: a group can assign the task to an existing Rp3.5M/month staffer once SOPs exist — mitigate by owning processor relationships and dossier format",
+   "Foreign founder cannot deliver hands-on without a work KITAS; requires Indonesian founder/co-founder structure"
+  ],
+  "reject_flags": [],
+  "merged_from": []
+ },
+ "ranking": {
+  "id": "C-16",
+  "name": "Waste Compliance Officer-as-a-Service for restaurant groups",
+  "avg": 75,
+  "judgeTotals": [
+   79,
+   75,
+   71
+  ],
+  "allFlags": [],
+  "hardReject": false,
+  "comments": [
+   "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] Best-evidenced panic in the ledger: 298 sanctioned (E-137), license-freeze/jail sanctions (E-128), trucks queued (E-138), 'no sorting no collection' live since July 1. One group buyer covers all outlets and BRCA does the fear marketing free. Risks: enforcement fizzle, and a Rp3.5M staffer copying the SOPs.",
+   "[skeptical-cfo] Best-evidenced pain in the ledger (517 inspected, 100% non-compliant, 298 sanctioned, license freezes — E-137/E-128 HIGH) and the sanction list is literally a lead list. Marked down for enforcement fizzle (44 defiant, zero closures) and Rp3.5M-staffer substitution once SOPs exist. Clean no-hauling structure.",
+   "[conservative-investor] Best-evidenced pain in the ledger: 298 government sanction decrees, license-freeze threats, waste uncollected for days (E-137/E-138/E-128), with verified price anchors (E-124/E-126). Docked because 44 defiant businesses face no reported closures, an Rp3.5M staffer can absorb the role once SOPs exist, and processor capacity is a promise you don't control."
+  ]
+ },
+ "skeptic_report": {
+  "concept_id": "C-16",
+  "evidence_checks": [
+   {
+    "claim": "KLH inspected ~517 Bali HOREKA, found ~100% non-compliant, issued 298 administrative-sanction decrees by early June 2026, with license-freeze and 1-year-jail threats (E-137/E-128)",
+    "result": "CONFIRMED",
+    "source_url": "https://denpasar.kompas.com/read/2026/05/07/160732778/517-hotel-restoran-kafe-di-bali-tak-kelola-sampah-mandiri-klh-ancam-sanksi",
+    "notes": "Verified live via Kompas Denpasar, kemenlh.go.id, ANTARA and multiple outlets. 150 sanctioned Feb 6 with 3-month compliance deadline; 298 by June; horeka = 41% of Badung waste. Regulatory pain is real, current, and escalating."
+   },
+   {
+    "claim": "Island-wide mandatory sorting from July 1, 2026 with 'no sorting, no collection', plus TPA Suwung total closure Aug 1, 2026 (E-034, E-138 context)",
+    "result": "CONFIRMED",
+    "source_url": "https://kemenlh.go.id/news/detail/tegas-klhbplh-dan-pemprov-bali-wajibkan-warga-pilah-sampah-100-persen-mulai-1-juli",
+    "notes": "Both confirmed (ANTARA English, kemenlh.go.id, Xinhua; Kompas/IDN Times/Radar Badung for Suwung). Urgency peaks in the next ~3 weeks. But Kompas's own headline 'Berubah Lagi!' documents the Suwung deadline slipping repeatedly — enforcement whiplash is equally confirmed."
+   },
+   {
+    "claim": "Sanctions have escalated to actual executed license freezes or business closures — the fear that sells the retainer",
+    "result": "REFUTED",
+    "source_url": "https://bali.wartaglobal.id/2026/05/horor-di-bali-401-hotel-dan-resto-di.html",
+    "notes": "As of 2026-07-13 I found zero reports of any executed license freeze, padlocking or closure — 5 months after the first 150 decrees (whose 3-month deadlines expired ~May 6) and with 44 businesses still openly defiant. Everything remains decree + threat. Meanwhile Kemenpar (June 10) is lobbying for FREE pendampingan/coaching instead of sanctions, and KLH's own three official compliance paths include free technical assistance — a free government substitute for the concept's core offer."
+   },
+   {
+    "claim": "Market price anchors: Urban Compost Rp200-300k/month restaurant tier; operators pay meaningful recurring waste fees (E-124/E-126)",
+    "result": "PARTLY_CONFIRMED",
+    "source_url": "https://www.detik.com/bali/berita/d-8440799/urban-compost-bali-tawarkan-olah-sampah-organik-biaya-rp-200-ribu-per-bulan",
+    "notes": "Urban Compost Rp200-300k/month confirmed via Detik. But a real customer (Threads @agnespur) pays Urban Compost ~Rp250k + ecoBali ~Rp200k = ~Rp450k/month TOTAL per site for full physical service. E-126 (FoodCycle Rp750k) is Jakarta-centric with no confirmed Bali operations — citing it for Bali WTP is a stretch. The concept's Rp1.5-2.5M/outlet retainer is 3-5x the entire observed physical-service spend, for a paperwork layer on top of vendor fees the client still pays separately."
+   },
+   {
+    "claim": "Nobody sells vendor-neutral compliance orchestration to the mid-market (differentiation claim), and operators will pay retainers for it",
+    "result": "PARTLY_CONFIRMED",
+    "source_url": "https://astamanahliang.com/2026/01/27/solusi-sampah-hotel-bali-2026/",
+    "notes": "Whitespace is real — no compliance-orchestration consultancy found. But zero evidence anyone pays for compliance documentation as a standalone service at ANY price: all verified WTP is physical collection (Rp115-750k/mo). Haulers (Astamanah Liang, ecoBali/Waste4Change RWTL) already bundle reporting with hauling, the province runs a free SIPADAS platform, and KLH steers sanctioned firms to 'government-VERIFIED third-party waste managers' — a list incumbents will own and the founder cannot join (consultants aren't waste managers)."
+   }
+  ],
+  "fatal_flaws": [],
+  "nonfatal_concerns": [
+   "NEAR-FATAL AS PRICED — substitution math is inverted against the chosen segment: the retainer is per-outlet (Rp1.5-2.5M) but the substitute (one Rp3.53M UMK admin, or an existing group ops staffer at marginal cost) is per-GROUP. At 2 outlets the FTE already beats the retainer; at 5 outlets it's 3x cheaper. The bigger the group, the worse the value case — must reprice per-group (cutting revenue/client ~60%) or add non-copyable value (inspection representation, owned processor allocations).",
+   "NEAR-FATAL FOR 24-MONTH PROFIT — demand decay: deadlines slipped 4+ times, 44 defiant businesses face no reported consequence, zero closures in 5 months, Kemenpar pushing free coaching, 100k free composters and collective schemes proposed. Realistic revenue window is the Jul-Dec 2026 panic; retainers churn once SOPs exist and no guillotine falls. Expect client lifetime of 4-8 months, not 24.",
+   "Compliance promise not controllable: Badung's mandate reads 'pilah-OLAH sampah SENDIRI' (process your own waste, on-site) — off-site processor contracts may not satisfy it for land-poor Kuta/Seminyak outlets; processor capacity is tiny (Magi Farm ~12t/quarter; Urban Compost demand +25%) and 'verified' status of processors is a government list the founder doesn't influence. Sell best-efforts documentation and representation, never guarantee 'your license survives'.",
+   "Target-segment evidence gap: the ledger's own critic flags restaurant groups (2+ outlets) as the weakest-evidenced segment (1 weak operator-side signal); the panic evidence is hotel-heavy (PHRI, BHA). Buyer existence is inferred, not observed.",
+   "Foreign-founder execution is blocked without a work KITAS/Indonesian partner (known constraint, unresolved).",
+   "Pilot revenue is modest in USD terms (Rp15-25M ≈ USD 950-1,550); a 2-3 person team realistically caps at ~25-35 outlet-visits/month, so even full capacity at repriced group-level fees yields roughly USD 3-5k/month gross before two salaries."
+  ],
+  "verdict": "PROCEED_WITH_CAUTION",
+  "rationale": "The pain is genuinely the ledger's best: 298 sanction decrees, July 1 sorting mandate, Suwung closes Aug 1 — all verified live, and the sanction list is a free lead list, so a paid 30-day pilot at ~$1-2k cost is credible right now. But I could not kill it only because the pilot is cheap: no license has actually been frozen as of July 13; the government is pivoting to free assistance; observed market WTP is Rp450k/month/site for physical service versus a Rp1.5-2.5M paper-layer retainer; and one shared Rp3.53M staffer undercuts per-outlet pricing for every group ≥2 outlets. Proceed only as: per-group pricing, no compliance guarantees, kill-switch if no real license freeze is reported by October 2026."
+ }
+}

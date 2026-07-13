@@ -1,0 +1,104 @@
+{
+ "concept": {
+  "id": "C-10",
+  "name": "Relist & Defend — portfolio licensing health-check, OTA delisting rescue and permit-watch for villa management companies",
+  "one_liner": "Portfolio-scale service that audits every villa's permit stack (PBG/SLF, zoning, NIB/KBLI, UKL-UPL/SPPL, SIPA, waste plan, pondok wisata), rushes at-risk villas through compliant registration before the 1-August-2026 nine-platform delisting of ~1,600 unlicensed accommodations, then monitors listings and renewals monthly so distribution never silently dies.",
+  "target_segment": "Villa management companies (Canggu/Pererenan/Umalas, the Bukit) whose portfolios contain unlicensed or partially-licensed villas",
+  "buyer": "Villa management company CEO/ops director (accountable to owners for OTA revenue and portfolio risk)",
+  "business_model": "Two-speed managed paperwork + monitoring service: (1) urgent pre-deadline triage — audit each listing's licensing status against the Kemenpar/OTA compliance drive and run registrations through OSS in partnership with a licensed Indonesian notary/licensing bureau (they do the regulated work; we do triage, data assembly and OTA-side verification); (2) full traffic-light permit dossier per villa against a fixed checklist, with remediation quotes from licensed partners, then a monthly retainer: 'delisting watch' checking every listing stays live and bookable across the nine OTAs, renewal calendar, regulation-change alerts, re-verification after works. Spreadsheet + document scans; zero software build; KBLI 70209-compatible.",
+  "revenue_model": "Fixed per-villa audit fee + registration/remediation package fees (margin above partner notary/OSS costs, referrals disclosed) + monthly portfolio monitoring retainer after the deadline",
+  "evidence_ids": [
+   "E-054",
+   "E-092",
+   "E-045",
+   "E-109",
+   "E-100",
+   "E-141",
+   "E-035",
+   "E-080",
+   "E-128"
+  ],
+  "existing_competitors": "Emerhub, Synergy Pro, balivisa.co and similar licensing consultancies — transactional, package-on-request pricing, selling owner-by-owner rather than portfolio-scale, stopping at the permit without verifying the OTA listing outcome or offering monitoring; notaris/PPAT offices; VMCs' ad-hoc lawyer relationships.",
+  "differentiation": "Distribution-first framing: the deliverable is 'your villa stays bookable on Booking/Airbnb/Traveloka', verified monthly — not just a certificate. Fixed per-listing pricing and portfolio economics (one contract covers 30-100 villas where incumbents quote each owner separately). Post-Bingin, 'our portfolio is dossier-verified' is a marketable claim to owners and OTAs; the productized audit (fixed checklist, 10 villas in two weeks) is unlike bespoke consulting.",
+  "pilot_shape_30d": "Immediately monetizable because the deadline lands inside the window (~3 weeks out): Rp750k/villa rapid compliance audit across 2-3 managers' portfolios in weeks 1-2; urgent OSS registration filings for at-risk villas in weeks 2-4 (Rp2-4M/villa package incl. partner notary fees); free delisting-watch through August as the conversion hook to the monitoring retainer. Larger full-dossier engagements (10 villas, Rp40-60M) follow for portfolios wanting complete permit stacks.",
+  "est_startup_cost_usd": 3500,
+  "est_monthly_price_usd": "USD 150-460/villa one-off depending on scope (delisting triage vs full permit dossier) + USD 12-25/villa/month monitoring (a 30-villa portfolio ≈ USD 370-750/month recurring); anchored against Emerhub/Synergy Pro package pricing and the ~Rp10M CHSE-type property audit precedent",
+  "risks": [
+   "Enforcement whiplash is Bali's documented pattern (waste deadlines slipped 4 times) — if the delisting is postponed or soft, urgency evaporates and the business falls back on the monitoring retainer",
+   "Demand is episodic around the deadline; 24-month profit requires converting rescue clients into monitoring + adjacent services",
+   "Some villas are unlicensable (zoning violations) — scope engagements to avoid paid failures; never promise outcomes; ostrich effect (VMCs may prefer not to document problems they can't fix)",
+   "Regulated legal/notarial work must sit with licensed Indonesian professionals; the service is triage + project management, and a foreign founder needs a compliant local structure",
+   "Licensing consultancies could copy portfolio pricing quickly — window advantage is weeks, not quarters"
+  ],
+  "reject_flags": [],
+  "merged_from": [
+   "Relist & Defend — OTA delisting-rescue and distribution-compliance service",
+   "Villa License Health-Check & Permit Dossier Service"
+  ]
+ },
+ "ranking": {
+  "id": "C-10",
+  "name": "Relist & Defend — portfolio licensing health-check, OTA delisting rescue and permit-watch for villa management companies",
+  "avg": 76,
+  "judgeTotals": [
+   79,
+   75,
+   74
+  ],
+  "allFlags": [],
+  "hardReject": false,
+  "comments": [
+   "[veteran_bali_operator (15yr boutique hotels & beach clubs, Seminyak/Canggu/Ubud)] The 1-Aug delisting (E-054) lands in three weeks — VMC WhatsApp groups are panicking right now, post-Bingin (E-109) nobody calls the bluff. Existential pain, 'stay bookable' is literal ROI, Rp750k audits close this week. Capped by the hope-based recurring tail and Bali's documented deadline-slip pattern.",
+   "[skeptical-cfo] Existential pain with a dated trigger inside the pilot window (E-054, HIGH) — the fastest cash of the field at $3.5k in. But I'm buying a spike, not a business: enforcement slipped four times in the waste lane, monitoring retainer is thin, and the 24-month P&L depends on converting panic buyers.",
+   "[conservative-investor] Government-sourced existential deadline (E-054) three weeks out — the strongest 30-day pilot in the field, backed by Bingin precedent (E-109). But Bali's enforcement slips four times out of four; this is a windfall, not a business, unless the unproven monitoring retainer attaches. Incumbents copy portfolio pricing in weeks."
+  ]
+ },
+ "skeptic_report": {
+  "concept_id": "C-10",
+  "evidence_checks": [
+   {
+    "claim": "E-054: ~1,600 unlicensed accommodations delisted from nine OTAs on 1 Aug 2026 under a Kemenpar drive; list sent to OTAs 1 June",
+    "result": "CONFIRMED",
+    "notes": "Verified live via Kompas Travel, ANTARA, Liputan6, Suara, detik (May-June 2026). No postponement found as of mid-July 2026. Caveats: national list (Bali share unpublished); third deadline iteration (31 Mar -> 31 May -> 1 Aug); owners were notified via OTAs from early June, so the panic window opened ~6 weeks before this founder's pilot; government rhetoric softening ('not making business difficult').",
+    "source_url": "https://www.antaranews.com/berita/5584055/kemenpar-tindak-1600-akomodasi-tak-berizin-dari-ota-per-agustus-2026"
+   },
+   {
+    "claim": "At-risk villas can be 'rushed through compliant registration' in 2-4 weeks for Rp2-4M/villa",
+    "result": "PARTLY_CONFIRMED",
+    "notes": "True only for Indonesian-owned villas in correct tourism zoning missing paperwork (OSS NIB + self-declared sertifikat standar is fast). Refuted for the rest: pondok wisata is WNI-only (Permenpar 18/2016); foreign/leasehold villas need PT PMA + KBLI 55193 (6-12 months, IDR 10bn plan); OSS auto-rejects wrong zoning via RDTR integration since 2025 — and wrong zoning is endemic in Canggu/Pererenan/Bukit, the concept's target geography. Large share of the target book is unfixable before 1 Aug or ever.",
+    "source_url": "https://balipropertyrules.com/guides/bali-villa-licensing-foreigners/"
+   },
+   {
+    "claim": "Operators pay real money for licensing help; concept pricing (Rp750k audit, Rp2-4M package) is within market range",
+    "result": "CONFIRMED",
+    "notes": "Agent-processed pondok wisata licenses run IDR 1M to 20M+ (Emerhub, Bali Villa Realty, ownpropertyabroad); CHSE-type audits ~Rp10M anchor exists in competitors file. Concept prices sit at the low end — margin after licensed-partner fees will be thin, but willingness to pay is proven.",
+    "source_url": "https://emerhub.com/bali/pondok-wisata-bali-homestay-license/"
+   },
+   {
+    "claim": "Competitors are transactional, owner-by-owner, leaving a portfolio/monitoring gap",
+    "result": "PARTLY_CONFIRMED",
+    "notes": "Owner-by-owner package selling is accurate, and no portfolio-monitoring product surfaced. But the field is much hotter than pitched: 10+ firms (Emerhub, LS BMWI, ILA Global, LMI Consultancy, Bali Property Scout, House of Reservations, villa-management-bali.com, VillaTax, baliefata, Synergy Pro) have content-marketed this exact deadline since the original 31 March date. Differentiation is real but the first-mover panic harvest is largely gone.",
+    "source_url": "https://lsupariwisata.com/penertiban-vila-ilegal-di-bali-2026/"
+   },
+   {
+    "claim": "E-109: Bingin demolition precedent makes operators take enforcement seriously",
+    "result": "CONFIRMED",
+    "notes": "Independently corroborated in live results: 48 unpermitted Bingin Beach structures demolished from July 2025; fines from IDR 50M; deportation/blacklist risk for foreigners cited in current villa-licensing guides. Fear-of-enforcement premise holds. Counterpoint remains that OTA-delisting enforcement (unlike demolition) has slipped repeatedly.",
+    "source_url": "https://www.balipropertyscout.com/blog/bali-villa-permit-requirements-2026"
+   }
+  ],
+  "fatal_flaws": [],
+  "nonfatal_concerns": [
+   "Late entry into a harvested spike: affected owners were notified via OTAs from early June and 10+ agencies have pitched this since the March deadline; a cold-start founder reaches market ~6 weeks after the panic began, so pre-deadline rescue revenue will underdeliver versus the pilot plan",
+   "Core rescue mechanic works only for the WNI-owned, correctly-zoned subset; foreign/leasehold and green-zone villas (a large share of Canggu/Bukit portfolios) are 6-12-month or never — audits will often return 'unfixable', triggering the acknowledged ostrich effect and capping conversion to paid remediation",
+   "Payer mismatch: the VMC signs the cheap audit but individual owners fund remediation — portfolio pricing does not consolidate the real spend; every registration is still an owner-by-owner sale needing owner documents, signatures and money",
+   "Recurring tail is weak: 'delisting watch' duplicates what a VMC sees daily in its own channel manager, and the renewal calendar is copyable after one delivery; 24-month profit depends on cross-selling adjacent compliance (waste SE 9/2025, SIPA) that is not yet productized",
+   "Founder must have a compliant invoicing entity within 30 days; a foreign founder without an existing PT PMA/KITAS cannot legally deliver or invoice this — Indonesian founder or partner is effectively a prerequisite",
+   "Enforcement whiplash: deadline already slipped 31 Mar -> 31 May -> 1 Aug with softening government rhetoric; if 1 Aug is soft, urgency evaporates on day ~19 of the pilot",
+   "Bali's share of the 1,600-property list is unpublished — actual at-risk count inside target VMC portfolios is unverified and could be small",
+   "Minor evidence stretches: SIPA amnesty (E-080) expired 31 Mar 2026, and the E-035 'sorting certificate' mechanism is unverified in law — both padding the dossier checklist"
+  ],
+  "verdict": "PROCEED_WITH_CAUTION",
+  "rationale": "The trigger survived attack: the 1 Aug delisting is real, unpostponed as of mid-July, and paid demand for licensing help is proven at IDR 1-20M price points. Downside is bounded ($3.5k, variable costs). But the concept oversells the windfall: owners have been notified since 1 June and a dozen agencies have pitched since March; the fast-registration fix legally works only for WNI-owned, correctly-zoned villas — much of the target geography is slow-path or unlicensable; and the monitoring retainer is trivially internalized. Proceed only as an audit-first triage wedge with a local licensed partner and entity in place, treating the deadline as marketing and the post-Aug-1 delisted-villa rescue plus adjacent compliance cross-sell as the actual business. Kill if the first 10 paid audits don't convert to remediation."
+ }
+}

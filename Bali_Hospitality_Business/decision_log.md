@@ -101,4 +101,47 @@ than receiving pasted context, to keep evidence verbatim and auditable.
 
 ---
 
+## D-005 — Idea tournament completed; top three selected
+
+**Date:** 2026-07-13
+**Method:** 3 generator agents (24 raw concepts) → tournament chair merged to a
+field of 20 distinct concepts (C-01..C-20) → 3 independent judges (veteran Bali
+operator, skeptical CFO, conservative investor) scored the spec's weighted
+100-point rubric → 5 fresh-context skeptic agents attacked the top 5 with live
+web re-verification. First run lost 3 agents to a session usage limit; resumed
+from cache after reset so all 12 agents completed — every concept has all three
+judge scores. Full data: `idea_tournament.csv`, raw in `research/phase2_raw.json`.
+
+**Ranking (judge average):** C-03 CostControl Bureau 77.0 · C-10 Relist & Defend
+76.0 · C-16 Waste Compliance Officer-as-a-Service 75.0 · C-08 RevDesk 73.0 ·
+C-01 PurchasingDesk 70.0 · (15 others 49.7–65.0).
+
+**Auto-reject filter:** 6 concepts tripped spec rejection criteria and were flagged
+in the CSV (C-20 grey-zone unlicensed job placement; C-06/C-11 unresolved licensed-
+sector risk; C-04/C-17 no credible 30-day paid pilot; C-15/C-14 unmeasurable ROI).
+None of the top 5 tripped any criterion.
+
+**Skeptic outcomes:** all five top concepts received PROCEED_WITH_CAUTION; zero
+KILL verdicts. Material caveats carried into Phase 3 validation as mandatory
+verification items:
+- C-03: founder-status conditionality (on-site delivery requires work-authorized
+  structure); "100+ vacancies" lead-count was ~10x inflated keyword counting;
+  cost-controller salary anchor unverified; ESB software (Rp200-499k/outlet/mo)
+  is the price-umbrella threat from below.
+- C-10: enforcement trigger (Aug 1, 2026 OTA delisting of ~1,600 properties)
+  CONFIRMED live, but windfall oversold — owners notified since June 1, agencies
+  pitching since March; fast re-registration path only works for WNI-owned,
+  correctly-zoned villas; monitoring-retainer recurring layer weak.
+- C-16: pain evidence is the ledger's strongest (298 KLH sanction decrees, July 1
+  sorting mandate, Suwung closure) and all CONFIRMED live, but no license freeze
+  has actually been executed as of Jul 13; government pivoting toward free
+  assistance; observed WTP (Rp450k/mo physical service) vs proposed Rp1.5-2.5M
+  paper-layer retainer is an unresolved pricing gap.
+
+**Decision:** advance C-03, C-10, C-16 to top-three validation (spec order: the
+three highest scores; all cleared skeptic review). C-08 and C-01 are documented
+alternates if a fatal flaw emerges in validation.
+
+---
+
 (Entries continue as the project progresses.)
